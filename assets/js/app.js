@@ -218,7 +218,7 @@
 
         <!-- Mobile Navigation Drawer -->
         <aside class="mobile-nav-drawer" id="mobileNavDrawer" aria-label="Mobile Navigation">
-          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; padding-bottom:14px; border-bottom:1px solid var(--border-subtle);">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; padding-bottom:10px; margin-bottom:2px; border-bottom:1px solid var(--border-subtle);">
             <a href="index.html" style="display:flex; align-items:center; gap:10px; min-width:0;">
               <img src="rd-logo-header.png" alt="R. D. Jewellers" width="864" height="848" style="height:38px; width:auto; object-fit:contain; flex-shrink:0; filter:drop-shadow(0 1px 4px rgba(61, 9, 18, 0.14));">
               <span class="brand-text" style="min-width:0;">
