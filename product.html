@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Design Dossier — R. D. Jewellers</title>
+  <meta name="description" content="Inspect gold, silver, and diamond specifications, craftsmanship details, and on-model views at R. D. Jewellers, Rajkot.">
+  <meta name="theme-color" content="#3d0912">
+  <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+  <link rel="shortcut icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <meta property="og:image" content="rd-og.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="announcement-bar">
+    <span class="ann-brand"><span class="ann-gold">R. D. JEWELLERS</span> &bull; </span><span class="ann-pillars">Trust &bull; Purity &bull; Elegance &bull; </span><span class="ann-motto"><span class="ann-gold">&ldquo;Because Every Detail Deserves to Shine&rdquo;</span></span><span class="ann-city"> &bull; Rajkot</span>
+  </div>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <button type="button" class="icon-btn mobile-menu-btn" id="openMobileNav" aria-label="Open menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <nav class="nav-group nav-left" aria-label="Primary Navigation Left">
+        <div class="nav-item"><a href="catalogue.html?filter=latest" class="nav-link">Latest</a></div>
+        <div class="nav-item"><a href="catalogue.html?metal=gold" class="nav-link">Gold</a></div>
+        <div class="nav-item"><a href="catalogue.html?metal=silver" class="nav-link">Silver</a></div>
+        <div class="nav-item"><a href="catalogue.html?metal=diamond" class="nav-link">Diamonds</a></div>
+        <div class="nav-item"><a href="mens-kids.html" class="nav-link">Men &amp; Kids</a></div>
+      </nav>
+      <a href="index.html" class="brand-logo header-brand-center" aria-label="R. D. Jewellers Home">
+        <img src="rd-logo-header.png" alt="R. D. Jewellers" class="header-crest-img" width="864" height="848">
+      </a>
+      <div class="header-right-slot">
+        <nav class="nav-group nav-right" aria-label="Primary Navigation Right">
+          <div class="nav-item">
+            <a href="catalogue.html" class="nav-link active">Catalogue</a>
+            <div class="mega-dropdown">
+              <div class="mega-col">
+                <h4>Precious Metals</h4>
+                <a href="catalogue.html?filter=latest">New &amp; Latest Arrivals</a>
+                <a href="catalogue.html?metal=gold">22K &amp; 18K Hallmarked Gold</a>
+                <a href="catalogue.html?metal=silver">925 Sterling Silver &amp; Vermeil</a>
+                <a href="catalogue.html?metal=diamond">IGI Certified Natural Diamonds</a>
+                <a href="catalogue.html?occasion=Bridal">Royal Bridal Trousseau</a>
+              </div>
+              <div class="mega-col">
+                <h4>Jewellery Categories</h4>
+                <a href="catalogue.html?category=Necklaces">Necklaces &amp; Chokers</a>
+                <a href="catalogue.html?category=Rings">Solitaire &amp; Band Rings</a>
+                <a href="catalogue.html?category=Earrings">Jhumkas, Drops &amp; Hoops</a>
+                <a href="catalogue.html?category=Bangles%20%26%20Bracelets">Kadas &amp; Bracelets</a>
+                <a href="mens-kids.html">Men's &amp; Kids' Jewellery</a>
+              </div>
+            </div>
+          </div>
+          <div class="nav-item"><a href="bespoke.html" class="nav-link">Bespoke</a></div>
+          <div class="nav-item"><a href="about.html" class="nav-link">About</a></div>
+          <div class="nav-item"><a href="contact.html" class="nav-link">Contact</a></div>
+        </nav>
+        <div class="header-actions">
+          <div class="header-search">
+            <input type="search" id="globalSearchInput" placeholder="Search..." autocomplete="off" aria-label="Search catalogue">
+            <span class="search-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </span>
+            <div class="search-results-dropdown" id="globalSearchResults"></div>
+          </div>
+          <a href="tel:9998403173" class="btn btn-primary btn-sm header-cta">Call Now</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="section-sm">
+    <div class="container">
+      <div class="breadcrumbs" style="color:var(--ink-muted); margin-bottom:24px;">
+        <a href="index.html">Home</a> <span>/</span>
+        <a href="catalogue.html">Catalogue</a> <span>/</span>
+        <span id="pdpBreadcrumb">Piece</span>
+      </div>
+
+      <div id="pdpContainer"></div>
+
+      <section class="section" style="padding-bottom:20px;">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Explore Further</span>
+            <h2 class="section-title">Complementary Designs</h2>
+          </div>
+          <a href="catalogue.html" class="text-link">Browse Full Catalogue →</a>
+        </div>
+        <div class="product-grid" id="relatedGrid"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="brand-logo" style="margin-bottom: 16px;">
+            <img src="rd-mark.png" alt="R. D. Jewellers" class="brand-monogram-img" width="44" height="44">
+            <span class="brand-text">
+              <span class="brand-name" style="color: #fff;">R. D. JEWELLERS</span>
+              <span class="brand-tagline" style="color: var(--gold-light);">Trust &bull; Purity &bull; Elegance</span>
+            </span>
+          </a>
+          <p style="font-size: 0.9rem; max-width: 36ch; line-height: 1.7; margin-bottom: 14px;">
+            &ldquo;Because Every Detail Deserves to Shine&rdquo; &mdash; All Kind of Gold, Silver &amp; Diamond Jewellery crafted in Rajkot with timeless artistry and assured hallmark quality.
+          </p>
+          <p style="font-size: 0.82rem; color: rgba(250, 248, 245, 0.78); line-height: 1.6; margin-bottom: 10px;">
+            <strong style="color: var(--gold-light);">SHASHWAT WORLD</strong>, The Commercial Space, Shop No. 1, Shiv Bhawani Chowk, Kothariya Main Road, Kothariya, Rajkot - 360004
+          </p>
+          <p style="font-size: 0.84rem; color: var(--gold-light);">
+            Mihir V. Gadhiya: <a href="tel:9998403173" style="text-decoration: underline;">+91 9998403173</a> &bull;
+            Kalpesh R. Rangani: <a href="tel:9998403174" style="text-decoration: underline;">+91 9998403174</a>
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Precious Metals</h4>
+          <ul>
+            <li><a href="catalogue.html?metal=gold">22K &amp; 18K Gold</a></li>
+            <li><a href="catalogue.html?metal=silver">925 Sterling Silver</a></li>
+            <li><a href="catalogue.html?metal=diamond">Certified Diamonds</a></li>
+            <li><a href="catalogue.html?occasion=Bridal">Bridal Trousseau</a></li>
+            <li><a href="catalogue.html?occasion=Gifting">Milestone Creations</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="catalogue.html?category=Necklaces">Necklaces &amp; Chokers</a></li>
+            <li><a href="catalogue.html?category=Rings">Solitaire &amp; Band Rings</a></li>
+            <li><a href="catalogue.html?category=Earrings">Jhumkas &amp; Hoops</a></li>
+            <li><a href="catalogue.html?category=Bangles%20%26%20Bracelets">Kadas &amp; Bracelets</a></li>
+            <li><a href="mens-kids.html">Men's &amp; Kids' Jewellery</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>R. D. Jewellers</h4>
+          <ul>
+            <li><a href="catalogue.html?filter=latest">New &amp; Latest Arrivals</a></li>
+            <li><a href="bespoke.html">Bespoke &amp; Gold Exchange</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="privacy.html">Privacy Policy &amp; Terms</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="copyrightYear">2026</span> R. D. Jewellers &bull; <a href="privacy.html" style="text-decoration: underline; color: var(--gold-light);">Privacy Policy</a></span>
+        <a href="https://shyamsoftware.com" target="_blank" rel="noopener" class="powered-by">
+          <span>Created by</span>
+          <img src="assets/images/shyam.png" alt="Shyam Software Logo" width="128" height="128">
+          <strong><span class="brand-shyam">Shyam</span> <span class="brand-software">Software</span></strong>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/catalog-data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>
+    (function () {
+      RD_APP.renderGlobalChrome("catalogue");
+
+      const params = new URLSearchParams(window.location.search);
+      const id = params.get("id") || window.RD_CATALOG.products[0].id;
+      const product = RD_APP.getProductById(id) || window.RD_CATALOG.products[0];
+
+      document.title = `${product.name} — R. D. Jewellers`;
+      document.getElementById("pdpBreadcrumb").textContent = product.name;
+
+      document.getElementById("pdpContainer").innerHTML = `
+        <div class="pdp-grid">
+          <div class="pdp-gallery">
+            <div class="pdp-main-img">
+              <img id="pdpMainImg" src="${product.image}" alt="${product.name}">
+            </div>
+            <div class="pdp-thumbs">
+              <button type="button" class="pdp-thumb active" data-img="${product.image}">
+                <img src="${product.image}" alt="${product.name} studio view">
+                <div>
+                  <strong style="display:block; font-size:0.86rem;">Studio Close-Up</strong>
+                  <span style="font-size:0.75rem; color:var(--ink-muted);">Craft & stone detail</span>
+                </div>
+              </button>
+              <button type="button" class="pdp-thumb" data-img="${product.modelImage}">
+                <img src="${product.modelImage}" alt="${product.name} worn on model">
+                <div>
+                  <strong style="display:block; font-size:0.86rem;">On Model View</strong>
+                  <span style="font-size:0.75rem; color:var(--ink-muted);">Scale & drape preview</span>
+                </div>
+              </button>
+            </div>
+          </div>
+
+          <div>
+            <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+              <span class="badge-pill ${product.metal}">${product.metalLabel}</span>
+              <span class="eyebrow">${product.purity}</span>
+            </div>
+            <h1 class="section-title" style="margin-top:10px;">${product.name}</h1>
+            <div style="display:flex; align-items:center; gap:14px; flex-wrap:wrap; margin:10px 0 18px; font-size:0.86rem; color:var(--ink-secondary);">
+              <span>Design Code: <strong>${product.sku}</strong></span>
+              <span>•</span>
+              <span>Category: <strong>${product.category}</strong></span>
+              <span>•</span>
+              <span>Occasion: <strong>${product.occasion}</strong></span>
+            </div>
+
+            <p style="color:var(--ink-secondary); margin-bottom:22px; font-size:1rem;">${product.description}</p>
+
+            <div style="margin-bottom:18px;">
+              <div style="font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em;">Available Metal Finishes</div>
+              <div class="option-chips" id="pdpFinishes">
+                ${product.finishes
+                  .map((f, idx) => `<button type="button" class="option-chip ${idx === 0 ? "active" : ""}" data-finish="${f}">${f}</button>`)
+                  .join("")}
+              </div>
+            </div>
+
+            <div style="margin-bottom:24px;">
+              <div style="font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em;">Crafted Proportions & Sizing</div>
+              <div class="option-chips" id="pdpSizes">
+                ${product.sizes
+                  .map((s, idx) => `<button type="button" class="option-chip ${idx === 0 ? "active" : ""}" data-size="${s}">${s}</button>`)
+                  .join("")}
+              </div>
+            </div>
+
+            <div style="display:flex; gap:12px; flex-wrap:wrap; margin-bottom:26px;">
+              <a href="contact.html?piece=${encodeURIComponent(product.name + " (" + product.sku + ")")}" class="btn btn-primary" style="flex:1; min-width:220px;">Request Showroom Viewing</a>
+              <a href="catalogue.html?metal=${product.metal}" class="btn btn-outline">More ${product.metalLabel} Designs</a>
+            </div>
+
+            <div class="promise-list" style="margin:0 0 22px;">
+              <div class="promise-box">
+                <h4>Purity Certification</h4>
+                <p>${product.certification}</p>
+              </div>
+              <div class="promise-box">
+                <h4>Gross / Net Weight</h4>
+                <p>${product.weightGrams}</p>
+              </div>
+            </div>
+
+            <div class="breakup-card">
+              <strong style="font-family:var(--font-serif); font-size:1.25rem; display:block; margin-bottom:8px;">Craftsmanship & Specification Dossier</strong>
+              <div class="breakup-row"><span>Precious Metal Purity</span><span>${product.purity}</span></div>
+              <div class="breakup-row"><span>Artisan Technique</span><span>${product.craftStyle}</span></div>
+              <div class="breakup-row"><span>Hallmark & Grading</span><span>${product.certification}</span></div>
+              <div class="breakup-row"><span>Reference Weight</span><span>${product.weightGrams}</span></div>
+            </div>
+
+            <ul style="margin-top:20px; display:flex; flex-direction:column; gap:8px;">
+              ${product.highlights
+                .map((h) => `<li style="font-size:0.88rem; color:var(--ink-secondary);">✓ ${h}</li>`)
+                .join("")}
+            </ul>
+          </div>
+        </div>
+      `;
+
+      /* Gallery Switcher */
+      const mainImg = document.getElementById("pdpMainImg");
+      document.querySelectorAll(".pdp-thumb").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          mainImg.src = btn.getAttribute("data-img");
+          document.querySelectorAll(".pdp-thumb").forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+        });
+      });
+
+      /* Finish & Size Visual Selection */
+      document.querySelectorAll("#pdpFinishes [data-finish]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll("#pdpFinishes .option-chip").forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+        });
+      });
+
+      document.querySelectorAll("#pdpSizes [data-size]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll("#pdpSizes .option-chip").forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+        });
+      });
+
+      /* Related designs */
+      const related = window.RD_CATALOG.products.filter((p) => p.id !== product.id).slice(0, 4);
+      document.getElementById("relatedGrid").innerHTML = related.map((p) => RD_APP.createProductCardHTML(p, { modelFirst: true })).join("");
+    })();
+  </script>
+</body>
+</html>

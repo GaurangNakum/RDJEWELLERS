@@ -1,740 +1,600 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>R. D. Jewellers | Gold, Silver &amp; Diamond Jewellery — Rajkot</title>
-  <meta name="description" content="R. D. Jewellers, Rajkot — All Kind of Gold, Silver &amp; Diamond Jewellery at Shashwat World The Commercial Space, Shop No. 1, Shiv Bhawani Chowk, Kothariya Main Road, Kothariya, Rajkot-360004." />
-  <meta name="theme-color" content="#0b0907" />
-
-  <!-- Browser Tab Logo (Favicon) -->
-  <link rel="icon" type="image/png" sizes="64x64" href="favicon.png" />
-  <link rel="shortcut icon" type="image/png" href="favicon.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
-
-  <!-- Social & Link Preview (Open Graph / Twitter) -->
-  <meta property="og:title" content="R. D. Jewellers — All Kind of Gold, Silver &amp; Diamond Jewellery" />
-  <meta property="og:description" content="Shashwat World The Commercial Space, Shop No. 1, Shiv Bhawani Chowk, Kothariya Main Road, Kothariya, Rajkot-360004." />
-  <meta property="og:type" content="website" />
-  <meta property="og:image" content="rd-og.png" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="R. D. Jewellers — Trust • Purity • Elegance" />
-  <meta name="twitter:description" content="All Kind of Gold, Silver &amp; Diamond Jewellery. Visit R. D. Jewellers, Kothariya Main Road, Rajkot-360004." />
-  <meta name="twitter:image" content="rd-og.png" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --bg-obsidian: #0b0907;
-      --bg-card: #15110d;
-      --bg-card-hover: #1b150f;
-      --gold-1: #f5df9c;
-      --gold-2: #d4af37;
-      --gold-3: #99741c;
-      --text-cream: #f8f3e6;
-      --text-muted: #c8bea7;
-      --border-gold: rgba(212, 175, 55, 0.3);
-      --border-gold-strong: rgba(245, 223, 156, 0.55);
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      background:
-        radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.16), transparent 52%),
-        radial-gradient(circle at 12% 38%, rgba(212, 175, 55, 0.06), transparent 36%),
-        radial-gradient(circle at 88% 62%, rgba(212, 175, 55, 0.06), transparent 36%),
-        var(--bg-obsidian);
-      color: var(--text-cream);
-      min-height: 100vh;
-      line-height: 1.6;
-    }
-
-    .container {
-      width: min(1080px, 92%);
-      margin: 0 auto;
-    }
-
-    /* Header */
-    header {
-      border-bottom: 1px solid var(--border-gold);
-      background: rgba(11, 9, 7, 0.9);
-      backdrop-filter: blur(10px);
-      position: sticky;
-      top: 0;
-      z-index: 20;
-    }
-
-    .nav {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 12px 0;
-      gap: 16px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      text-decoration: none;
-      color: var(--text-cream);
-    }
-
-    .brand-logo {
-      height: 50px;
-      width: 50px;
-      object-fit: contain;
-      border-radius: 50%;
-      display: block;
-      filter: drop-shadow(0 2px 10px rgba(212, 175, 55, 0.25));
-      transition: transform 0.25s ease;
-    }
-
-    .brand:hover .brand-logo {
-      transform: scale(1.04);
-    }
-
-    .brand-text {
-      display: flex;
-      flex-direction: column;
-      line-height: 1.15;
-    }
-
-    .brand-name {
-      font-family: 'Cinzel', serif;
-      font-size: 1.14rem;
-      font-weight: 600;
-      letter-spacing: 0.14em;
-      color: var(--gold-1);
-    }
-
-    .brand-sub {
-      font-size: 0.65rem;
-      letter-spacing: 0.24em;
-      text-transform: uppercase;
-      color: var(--text-muted);
-      margin-top: 2px;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 24px;
-      font-size: 0.92rem;
-    }
-
-    .nav-links a {
-      color: var(--text-muted);
-      text-decoration: none;
-      transition: color 0.2s ease;
-    }
-
-    .nav-links a:hover {
-      color: var(--gold-1);
-    }
-
-    .nav-cta {
-      border: 1px solid var(--border-gold);
-      padding: 7px 16px;
-      border-radius: 999px;
-      color: var(--gold-1) !important;
-      font-weight: 500;
-    }
-
-    .nav-cta:hover {
-      border-color: var(--border-gold-strong);
-      background: rgba(212, 175, 55, 0.1);
-    }
-
-    /* Hero */
-    .hero {
-      padding: 58px 0 46px;
-      text-align: center;
-    }
-
-    .hero-emblem-wrap {
-      position: relative;
-      display: inline-block;
-      margin-bottom: 20px;
-    }
-
-    .hero-emblem-wrap::before {
-      content: "";
-      position: absolute;
-      inset: -18px;
-      background: radial-gradient(circle, rgba(212, 175, 55, 0.22), transparent 68%);
-      z-index: 0;
-      pointer-events: none;
-    }
-
-    .hero-logo {
-      position: relative;
-      z-index: 1;
-      width: min(290px, 72vw);
-      height: auto;
-      display: block;
-      filter: drop-shadow(0 10px 28px rgba(212, 175, 55, 0.28));
-    }
-
-    .tagline-top {
-      font-size: 0.84rem;
-      letter-spacing: 0.28em;
-      text-transform: uppercase;
-      color: var(--gold-2);
-      margin-bottom: 10px;
-    }
-
-    h1 {
-      font-family: 'Cinzel', serif;
-      font-size: clamp(2.2rem, 5vw, 3.85rem);
-      font-weight: 600;
-      letter-spacing: 0.12em;
-      background: linear-gradient(135deg, var(--gold-1), var(--gold-2), var(--gold-3));
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      margin-bottom: 10px;
-    }
-
-    .hero-quote {
-      font-family: 'Cormorant Garamond', serif;
-      font-style: italic;
-      font-size: clamp(1.35rem, 2.8vw, 2rem);
-      color: var(--text-cream);
-      margin-bottom: 10px;
-    }
-
-    .hero-sub {
-      color: var(--text-muted);
-      max-width: 600px;
-      margin: 0 auto 30px;
-      font-size: 1rem;
-    }
-
-    .cta-row {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 14px;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 13px 26px;
-      border-radius: 999px;
-      font-weight: 600;
-      font-size: 0.94rem;
-      text-decoration: none;
-      transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
-    }
-
-    .btn svg {
-      width: 17px;
-      height: 17px;
-      flex-shrink: 0;
-    }
-
-    .btn-gold {
-      background: linear-gradient(135deg, var(--gold-1), var(--gold-2));
-      color: #161108;
-    }
-
-    .btn-outline {
-      border: 1px solid var(--gold-2);
-      color: var(--gold-1);
-      background: transparent;
-    }
-
-    .btn-outline:hover {
-      background: rgba(212, 175, 55, 0.08);
-      border-color: var(--gold-1);
-    }
-
-    .btn:hover {
-      transform: translateY(-2px);
-    }
-
-    /* Trust / Assurance Strip */
-    .trust-strip {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
-      gap: 14px;
-      margin: 10px 0 60px;
-      padding: 18px 20px;
-      border-top: 1px solid var(--border-gold);
-      border-bottom: 1px solid var(--border-gold);
-      background: rgba(21, 17, 13, 0.55);
-    }
-
-    .trust-item {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      color: var(--gold-1);
-      font-size: 0.86rem;
-      letter-spacing: 0.04em;
-      font-weight: 500;
-    }
-
-    .trust-item svg {
-      width: 20px;
-      height: 20px;
-      color: var(--gold-2);
-      flex-shrink: 0;
-    }
-
-    /* Section Headings */
-    .section-head {
-      text-align: center;
-      margin-bottom: 28px;
-    }
-
-    .section-eyebrow {
-      font-size: 0.76rem;
-      letter-spacing: 0.28em;
-      text-transform: uppercase;
-      color: var(--gold-2);
-      margin-bottom: 6px;
-    }
-
-    .section-title {
-      font-family: 'Cinzel', serif;
-      font-size: clamp(1.45rem, 3vw, 2.05rem);
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      color: var(--gold-1);
-    }
-
-    .section-divider {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      margin-top: 10px;
-    }
-
-    .section-divider span {
-      width: 48px;
-      height: 1px;
-      background: linear-gradient(90deg, transparent, var(--gold-2), transparent);
-    }
-
-    .section-divider::after {
-      content: "";
-      display: none;
-    }
-
-    .diamond-dot {
-      width: 7px;
-      height: 7px;
-      background: var(--gold-2);
-      transform: rotate(45deg);
-    }
-
-    /* Pillars */
-    .pillars-section {
-      margin-bottom: 64px;
-    }
-
-    .pillars {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 20px;
-    }
-
-    .card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-gold);
-      border-radius: 16px;
-      padding: 28px 26px;
-      transition: transform 0.22s ease, border-color 0.22s ease, background 0.22s ease;
-    }
-
-    .card:hover {
-      transform: translateY(-3px);
-      border-color: var(--border-gold-strong);
-      background: var(--bg-card-hover);
-    }
-
-    .card-icon {
-      width: 48px;
-      height: 48px;
-      border-radius: 12px;
-      border: 1px solid var(--border-gold);
-      background: linear-gradient(145deg, rgba(245, 223, 156, 0.14), rgba(153, 116, 28, 0.06));
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 16px;
-      color: var(--gold-1);
-    }
-
-    .card-icon svg {
-      width: 24px;
-      height: 24px;
-    }
-
-    .card h3 {
-      font-family: 'Cinzel', serif;
-      color: var(--gold-1);
-      font-size: 1.12rem;
-      margin-bottom: 8px;
-      letter-spacing: 0.06em;
-    }
-
-    .card p {
-      color: var(--text-muted);
-      font-size: 0.95rem;
-    }
-
-    /* Contact / Visit */
-    .visit-wrap {
-      padding-bottom: 72px;
-    }
-
-    .visit-section {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 22px;
-    }
-
-    .phone-list {
-      list-style: none;
-      margin-top: 14px;
-      display: grid;
-      gap: 14px;
-    }
-
-    .contact-person {
-      display: flex;
-      flex-direction: column;
-      gap: 3px;
-      padding: 12px 14px;
-      border-radius: 12px;
-      border: 1px solid rgba(212, 175, 55, 0.2);
-      background: rgba(11, 9, 7, 0.45);
-    }
-
-    .contact-name {
-      font-family: 'Cinzel', serif;
-      font-size: 0.96rem;
-      letter-spacing: 0.05em;
-      color: var(--text-cream);
-      font-weight: 600;
-    }
-
-    .phone-list a {
-      display: inline-flex;
-      align-items: center;
-      gap: 9px;
-      color: var(--gold-1);
-      text-decoration: none;
-      font-size: 1.08rem;
-      font-weight: 600;
-      letter-spacing: 0.04em;
-    }
-
-    .phone-list a svg {
-      width: 17px;
-      height: 17px;
-      color: var(--gold-2);
-    }
-
-    .phone-list a:hover {
-      text-decoration: underline;
-    }
-
-    address {
-      font-style: normal;
-      color: var(--text-muted);
-      margin-top: 10px;
-      font-size: 0.98rem;
-      line-height: 1.75;
-    }
-
-    address strong {
-      color: var(--gold-1);
-      letter-spacing: 0.04em;
-      font-weight: 600;
-    }
-
-    .footer-address {
-      margin-top: 6px;
-      font-size: 0.82rem;
-      color: rgba(200, 190, 167, 0.85);
-    }
-
-    /* Footer */
-    footer {
-      border-top: 1px solid var(--border-gold);
-      background: rgba(11, 9, 7, 0.72);
-      text-align: center;
-      padding: 28px 0;
-      color: var(--text-muted);
-      font-size: 0.88rem;
-    }
-
-    .footer-brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 8px;
-    }
-
-    .footer-brand img {
-      width: 34px;
-      height: 34px;
-      border-radius: 50%;
-    }
-
-    .footer-brand span {
-      font-family: 'Cinzel', serif;
-      letter-spacing: 0.14em;
-      color: var(--gold-1);
-      font-size: 0.96rem;
-    }
-
-    @media (max-width: 640px) {
-      .nav-links {
-        gap: 12px;
-        font-size: 0.84rem;
-      }
-
-      .nav-cta {
-        padding: 6px 12px;
-      }
-
-      .brand-sub {
-        display: none;
-      }
-
-      .trust-strip {
-        grid-template-columns: repeat(2, 1fr);
-        padding: 16px 12px;
-      }
-
-      .trust-item {
-        justify-content: flex-start;
-        font-size: 0.8rem;
-      }
-    }
-  </style>
+  <meta name="description" content="R. D. Jewellers, Rajkot — All Kind of Gold, Silver &amp; Diamond Jewellery at Shashwat World The Commercial Space, Shop No. 1, Shiv Bhawani Chowk, Kothariya Main Road, Kothariya, Rajkot-360004.">
+  <meta name="theme-color" content="#3d0912">
+  <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+  <link rel="shortcut icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <meta property="og:title" content="R. D. Jewellers — All Kind of Gold, Silver &amp; Diamond Jewellery">
+  <meta property="og:description" content="Shashwat World The Commercial Space, Shop No. 1, Shiv Bhawani Chowk, Kothariya Main Road, Kothariya, Rajkot-360004.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="rd-og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="R. D. Jewellers — Trust • Purity • Elegance">
+  <meta name="twitter:description" content="All Kind of Gold, Silver &amp; Diamond Jewellery. Visit R. D. Jewellers, Kothariya Main Road, Rajkot-360004.">
+  <meta name="twitter:image" content="rd-og.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/images/hero-parampara-bridal.jpg" fetchpriority="high">
+  <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
-  <header>
-    <div class="container nav">
-      <a class="brand" href="#top" aria-label="R. D. Jewellers Home">
-        <img class="brand-logo" src="rd-mark.png" alt="R. D. Jewellers Monogram Logo" width="50" height="50" />
-        <div class="brand-text">
-          <span class="brand-name">R. D. JEWELLERS</span>
-          <span class="brand-sub">Gold &bull; Silver &bull; Diamond</span>
-        </div>
-      </a>
-      <nav class="nav-links" aria-label="Primary Navigation">
-        <a href="#promises">Promises</a>
-        <a href="#visit">Visit Us</a>
-        <a class="nav-cta" href="tel:9998403173">Call Now</a>
+  <div class="announcement-bar">
+    <span class="ann-brand"><span class="ann-gold">R. D. JEWELLERS</span> &bull; </span><span class="ann-pillars">Trust &bull; Purity &bull; Elegance &bull; </span><span class="ann-motto"><span class="ann-gold">&ldquo;Because Every Detail Deserves to Shine&rdquo;</span></span><span class="ann-city"> &bull; Rajkot</span>
+  </div>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <button type="button" class="icon-btn mobile-menu-btn" id="openMobileNav" aria-label="Open menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <nav class="nav-group nav-left" aria-label="Primary Navigation Left">
+        <div class="nav-item"><a href="catalogue.html?filter=latest" class="nav-link">Latest</a></div>
+        <div class="nav-item"><a href="catalogue.html?metal=gold" class="nav-link">Gold</a></div>
+        <div class="nav-item"><a href="catalogue.html?metal=silver" class="nav-link">Silver</a></div>
+        <div class="nav-item"><a href="catalogue.html?metal=diamond" class="nav-link">Diamonds</a></div>
+        <div class="nav-item"><a href="mens-kids.html" class="nav-link">Men &amp; Kids</a></div>
       </nav>
+      <a href="index.html" class="brand-logo header-brand-center" aria-label="R. D. Jewellers Home">
+        <img src="rd-logo-header.png" alt="R. D. Jewellers" class="header-crest-img" width="864" height="848">
+      </a>
+      <div class="header-right-slot">
+        <nav class="nav-group nav-right" aria-label="Primary Navigation Right">
+          <div class="nav-item">
+            <a href="catalogue.html" class="nav-link">Catalogue</a>
+            <div class="mega-dropdown">
+              <div class="mega-col">
+                <h4>Precious Metals</h4>
+                <a href="catalogue.html?filter=latest">New &amp; Latest Arrivals</a>
+                <a href="catalogue.html?metal=gold">22K &amp; 18K Hallmarked Gold</a>
+                <a href="catalogue.html?metal=silver">925 Sterling Silver &amp; Vermeil</a>
+                <a href="catalogue.html?metal=diamond">IGI Certified Natural Diamonds</a>
+                <a href="catalogue.html?occasion=Bridal">Royal Bridal Trousseau</a>
+              </div>
+              <div class="mega-col">
+                <h4>Jewellery Categories</h4>
+                <a href="catalogue.html?category=Necklaces">Necklaces &amp; Chokers</a>
+                <a href="catalogue.html?category=Rings">Solitaire &amp; Band Rings</a>
+                <a href="catalogue.html?category=Earrings">Jhumkas, Drops &amp; Hoops</a>
+                <a href="catalogue.html?category=Bangles%20%26%20Bracelets">Kadas &amp; Bracelets</a>
+                <a href="mens-kids.html">Men's &amp; Kids' Jewellery</a>
+              </div>
+            </div>
+          </div>
+          <div class="nav-item"><a href="bespoke.html" class="nav-link">Bespoke</a></div>
+          <div class="nav-item"><a href="about.html" class="nav-link">About</a></div>
+          <div class="nav-item"><a href="contact.html" class="nav-link">Contact</a></div>
+        </nav>
+        <div class="header-actions">
+          <div class="header-search">
+            <input type="search" id="globalSearchInput" placeholder="Search..." autocomplete="off" aria-label="Search catalogue">
+            <span class="search-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </span>
+            <div class="search-results-dropdown" id="globalSearchResults"></div>
+          </div>
+          <a href="tel:9998403173" class="btn btn-primary btn-sm header-cta">Call Now</a>
+        </div>
+      </div>
     </div>
   </header>
 
-  <main id="top" class="container">
-    <section class="hero">
-      <div class="hero-emblem-wrap">
-        <img class="hero-logo" src="rd-logo-cropped.png" alt="R. D. Jewellers Royal Crown Emblem" width="896" height="880" />
+  <main>
+    <!-- Hero Poster Carousel -->
+    <section class="hero-slider" aria-label="Featured Campaigns">
+      <div class="hero-slides" id="heroSlides">
+        <div class="hero-slide dark active" data-slide="0">
+          <img class="hero-bg" src="assets/images/hero-parampara-bridal.jpg" alt="Sacred Heritage, Timeless Grace" fetchpriority="high" decoding="async">
+          <div class="hero-scrim"></div>
+          <div class="container">
+            <div class="hero-content">
+              <span class="hero-pill">Parampara Bridal &bull; 22K BIS 916 Gold</span>
+              <h1 class="hero-title">Sacred Heritage, Timeless Grace</h1>
+              <p class="hero-desc">Complete 22K gold shadi trousseaus&mdash;sculpted temple chokers, layered rani haars, maang tikkas, jhumkas, and kadas crafted for the modern bride.</p>
+              <div class="hero-cta-row">
+                <a href="catalogue.html?occasion=Bridal" class="btn btn-gold">Explore Bridal Gold</a>
+                <a href="bespoke.html" class="btn btn-outline-light">Custom Bridal Orders</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-slide dark" data-slide="1">
+          <img class="hero-bg" src="assets/images/hero-bridal-gold.jpg" alt="Royal Rajwada Bridal Gold" loading="lazy">
+          <div class="hero-scrim"></div>
+          <div class="container">
+            <div class="hero-content">
+              <span class="hero-pill">22K Gold &bull; BIS 916 Hallmarked</span>
+              <h1 class="hero-title">Royal Rajwada Bridal Gold</h1>
+              <p class="hero-desc">Hand-carved 22K temple chokers, heirloom haars, and filigree jhumkas sculpted by master goldsmiths for timeless bridal grandeur.</p>
+              <div class="hero-cta-row">
+                <a href="catalogue.html?metal=gold" class="btn btn-gold">Explore 22K Gold</a>
+                <a href="catalogue.html?filter=latest" class="btn btn-outline-light">Explore New &amp; Latest</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-slide dark" data-slide="2">
+          <img class="hero-bg" src="assets/images/hero-diamond-solitaire.jpg" alt="Brilliance That Speaks Forever" loading="lazy">
+          <div class="hero-scrim"></div>
+          <div class="container">
+            <div class="hero-content">
+              <span class="hero-pill">IGI &amp; GIA Certified &bull; Natural Solitaires</span>
+              <h1 class="hero-title">Brilliance That Speaks Forever</h1>
+              <p class="hero-desc">EF-VVS natural diamonds set in 18K rose, white, and yellow gold. Every solitaire carries an independent laser-inscribed certification.</p>
+              <div class="hero-cta-row">
+                <a href="catalogue.html?metal=diamond" class="btn btn-gold">Explore Certified Diamonds</a>
+                <a href="catalogue.html?metal=diamond&amp;category=Rings" class="btn btn-outline-light">Discover Solitaires</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-slide light-theme" data-slide="3">
+          <img class="hero-bg" src="assets/images/hero-silver-everyday.jpg" alt="Everyday Silver, Effortless Glow" loading="lazy">
+          <div class="hero-scrim"></div>
+          <div class="container">
+            <div class="hero-content">
+              <span class="hero-pill">Pure 925 Sterling Silver &bull; Hypoallergenic</span>
+              <h1 class="hero-title">Everyday Silver, Effortless Glow</h1>
+              <p class="hero-desc">Featherlight rhodium-plated and 18K rose-gold vermeil 925 silver chains, rings, and hoops crafted for modern daily elegance.</p>
+              <div class="hero-cta-row">
+                <a href="catalogue.html?metal=silver" class="btn btn-primary">Explore 925 Silver</a>
+                <a href="mens-kids.html" class="btn btn-outline">Explore Men &amp; Kids</a>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
-      <div class="tagline-top">Trust &bull; Purity &bull; Elegance</div>
-      <h1>R. D. JEWELLERS</h1>
-      <p class="hero-quote">&ldquo;Because Every Detail Deserves to Shine&rdquo;</p>
-      <p class="hero-sub">
-        All Kind of Gold, Silver &amp; Diamond Jewellery &mdash; crafted in Rajkot with timeless artistry and assured hallmark quality.
-      </p>
-      <div class="cta-row">
-        <a class="btn btn-gold" href="tel:9998403173">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-          </svg>
-          Call 9998403173
+
+      <button type="button" class="hero-arrow prev" id="heroPrev" aria-label="Previous campaign">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <button type="button" class="hero-arrow next" id="heroNext" aria-label="Next campaign">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+      <div class="hero-controls" id="heroDots">
+        <button type="button" class="hero-dot active" data-dot="0" aria-label="Slide 1"></button>
+        <button type="button" class="hero-dot" data-dot="1" aria-label="Slide 2"></button>
+        <button type="button" class="hero-dot" data-dot="2" aria-label="Slide 3"></button>
+        <button type="button" class="hero-dot" data-dot="3" aria-label="Slide 4"></button>
+      </div>
+    </section>
+
+    <!-- Trust & Certification Strip -->
+    <section class="trust-strip" aria-label="R. D. Jewellers Standards">
+      <div class="container">
+        <div class="trust-grid">
+          <div class="trust-item">
+            <div class="trust-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div>
+              <h4>BIS 916 HUID Gold</h4>
+              <p>100% government hallmarked purity</p>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="6 3 18 3 22 9 12 21 2 9 6 3"/></svg>
+            </div>
+            <div>
+              <h4>IGI Certified Diamonds</h4>
+              <p>Natural EF-VVS conflict-free stones</p>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg>
+            </div>
+            <div>
+              <h4>925 Sterling Silver</h4>
+              <p>Anti-tarnish rhodium &amp; rose vermeil</p>
+            </div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l3 6 6 1-4.5 4.3 1 6.2L12 16.5l-5.5 3 1-6.2L3 9l6-1 3-6z"/></svg>
+            </div>
+            <div>
+              <h4>Heritage Karigari</h4>
+              <p>Crafted by third-generation artisans</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Circular Category Stories -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="story-strip-wrap">
+          <button type="button" class="story-nav-btn prev" id="storyPrev" aria-label="Scroll categories left">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="15 18 9 12 15 6"/></svg>
+          </button>
+          <div class="story-strip" id="categoryStories">
+            <a href="catalogue.html?filter=latest" class="story-card">
+              <div class="story-ring"><img src="assets/images/prod-gold-rani-haar.jpg" alt="New &amp; Latest" draggable="false"></div>
+              <span>New &amp; Latest</span>
+            </a>
+            <a href="catalogue.html?category=Necklaces" class="story-card">
+              <div class="story-ring"><img src="assets/images/prod-diamond-necklace.jpg" alt="Necklaces" draggable="false"></div>
+              <span>Necklaces</span>
+            </a>
+            <a href="catalogue.html?category=Rings" class="story-card">
+              <div class="story-ring"><img src="assets/images/prod-gold-ring.jpg" alt="Rings" draggable="false"></div>
+              <span>Rings</span>
+            </a>
+            <a href="catalogue.html?category=Earrings" class="story-card">
+              <div class="story-ring"><img src="assets/images/prod-gold-chandbali.jpg" alt="Earrings" draggable="false"></div>
+              <span>Earrings</span>
+            </a>
+            <a href="catalogue.html?category=Bangles%20%26%20Bracelets" class="story-card">
+              <div class="story-ring"><img src="assets/images/prod-gold-bridal-kangan.jpg" alt="Bangles &amp; Bracelets" draggable="false"></div>
+              <span>Bangles &amp; Bracelets</span>
+            </a>
+            <a href="mens-kids.html#mens" class="story-card">
+              <div class="story-ring"><img src="assets/images/prod-mens-gold-kada.jpg" alt="Men's Jewellery" draggable="false"></div>
+              <span>Men's Jewellery</span>
+            </a>
+            <a href="mens-kids.html#kids" class="story-card">
+              <div class="story-ring"><img src="assets/images/prod-silver-bracelet.jpg" alt="Kids' Jewellery" draggable="false"></div>
+              <span>Kids' Jewellery</span>
+            </a>
+            <a href="catalogue.html?metal=gold" class="story-card">
+              <div class="story-ring"><img src="assets/images/poster-gold-collection.jpg" alt="22K Gold" draggable="false"></div>
+              <span>22K Gold</span>
+            </a>
+            <a href="catalogue.html?metal=silver" class="story-card">
+              <div class="story-ring"><img src="assets/images/bold-silver-campaign.jpg" alt="925 Silver" draggable="false"></div>
+              <span>925 Silver</span>
+            </a>
+            <a href="catalogue.html?metal=diamond" class="story-card">
+              <div class="story-ring"><img src="assets/images/bold-diamond-campaign.jpg" alt="Certified Diamonds" draggable="false"></div>
+              <span>Certified Diamonds</span>
+            </a>
+            <a href="catalogue.html?occasion=Bridal" class="story-card">
+              <div class="story-ring"><img src="assets/images/model-gold-festive.jpg" alt="Bridal Gold" draggable="false"></div>
+              <span>Bridal Gold</span>
+            </a>
+          </div>
+          <button type="button" class="story-nav-btn next" id="storyNext" aria-label="Scroll categories right">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="9 18 15 12 9 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Precious Metal Campaign Posters -->
+    <section class="section section-warm">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Precious Metal Worlds</span>
+            <h2 class="section-title">Gold, Silver &amp; Certified Diamonds</h2>
+            <p class="section-subtitle">Explore every signature R. D. Jewellers line photographed on our models&mdash;from heirloom 22K bridal gold to modern 925 sterling silver.</p>
+          </div>
+          <a href="catalogue.html" class="text-link">View Full Catalogue →</a>
+        </div>
+
+        <div class="metal-trio">
+          <a href="catalogue.html?metal=gold" class="metal-poster-card">
+            <img src="assets/images/bold-gold-campaign.jpg" alt="Model wearing R. D. Jewellers 22K Gold kadas and necklace">
+            <div class="metal-poster-overlay">
+              <span class="metal-tag gold">22K &amp; 18K BIS Hallmarked</span>
+              <h3>Heritage Gold</h3>
+              <p>Temple chokers, carved kadas, filigree jhumkas &amp; delicate chains.</p>
+              <span class="btn btn-gold btn-sm">Explore Gold →</span>
+            </div>
+          </a>
+
+          <a href="catalogue.html?metal=diamond" class="metal-poster-card">
+            <img src="assets/images/model-diamond-bridal.jpg" alt="Model wearing R. D. Jewellers certified diamond riviere necklace and solitaire ring">
+            <div class="metal-poster-overlay">
+              <span class="metal-tag diamond">IGI &amp; GIA Certified</span>
+              <h3>Fine Diamonds</h3>
+              <p>Bridal solitaires, riviere necklaces, tennis bracelets &amp; halo drops.</p>
+              <span class="btn btn-outline-light btn-sm">Explore Diamonds →</span>
+            </div>
+          </a>
+
+          <a href="catalogue.html?metal=silver" class="metal-poster-card">
+            <img src="assets/images/model-silver-modern.jpg" alt="Model wearing R. D. Jewellers 925 sterling silver jhumkas, pendant and bracelet">
+            <div class="metal-poster-overlay">
+              <span class="metal-tag silver">925 Sterling Silver</span>
+              <h3>Everyday Silver</h3>
+              <p>Featherlight rhodium &amp; 18K rose-gold plated pendants, hoops &amp; rings.</p>
+              <span class="btn btn-outline-light btn-sm">Explore Silver →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bold Full-Bleed Statement Campaign Posters -->
+    <section aria-label="Statement Campaign Posters">
+      <div class="bold-campaign-split">
+        <a href="catalogue.html?occasion=Bridal" class="bold-campaign-panel">
+          <img src="assets/images/hero-bridal-gold.jpg" alt="Bold bridal model wearing 22K gold choker, haar, and jhumkas">
+          <div class="bold-campaign-caption">
+            <span class="eyebrow">22K Bridal Statement</span>
+            <h3>Command Every Ceremony</h3>
+            <p style="color:rgba(250,248,245,0.82); font-size:0.92rem; max-width:42ch; margin-bottom:16px;">Architectural temple kundan chokers and layered heritage haars crafted to turn heads.</p>
+            <span class="btn btn-gold btn-sm">Explore Bridal Gold →</span>
+          </div>
         </a>
-        <a class="btn btn-outline" href="#visit">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
-            <circle cx="12" cy="10" r="3" />
-          </svg>
-          Store Address
+        <a href="catalogue.html?metal=diamond" class="bold-campaign-panel">
+          <img src="assets/images/poster-diamond-collection.jpg" alt="Bold glamour model portrait wearing solitaire diamond ring and halo pendant">
+          <div class="bold-campaign-caption">
+            <span class="eyebrow">After-Hours Radiance</span>
+            <h3>Unapologetic Diamond Fire</h3>
+            <p style="color:rgba(250,248,245,0.82); font-size:0.92rem; max-width:42ch; margin-bottom:16px;">High-clarity EF-VVS solitaires and riviere lines sculpted for luminous evening presence.</p>
+            <span class="btn btn-outline-light btn-sm">Explore Fine Diamonds →</span>
+          </div>
         </a>
       </div>
     </section>
 
-    <section class="trust-strip" aria-label="Brand Assurances">
-      <div class="trust-item">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-          <path d="m9 12 2 2 4-4" />
-        </svg>
-        <span>Hallmark Assured</span>
-      </div>
-      <div class="trust-item">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M6 3h12l4 6-10 13L2 9z" />
-          <path d="M2 9h20" />
-        </svg>
-        <span>Timeless Craftsmanship</span>
-      </div>
-      <div class="trust-item">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8l-6.2 4.5 2.4-7.4L2 9.4h7.6z" />
-        </svg>
-        <span>Gold, Silver &amp; Diamond</span>
-      </div>
-      <div class="trust-item">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <circle cx="12" cy="12" r="9" />
-          <path d="m9 12 2 2 4-4" />
-        </svg>
-        <span>100% Transparency</span>
+    <!-- Curated Styles Mosaic -->
+    <section class="section section-blush">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Curated Styles &bull; Campaign Posters</span>
+            <h2 class="section-title">Styled on Real Silhouettes</h2>
+            <p class="section-subtitle">Experience the drape, scale, and natural luminosity of R. D. Jewellers craftsmanship across every category.</p>
+          </div>
+          <a href="catalogue.html" class="btn btn-primary btn-sm">Explore Full Catalogue →</a>
+        </div>
+
+        <div class="lookbook-grid">
+          <a href="catalogue.html?occasion=Bridal" class="lookbook-tile tall">
+            <img src="assets/images/model-gold-festive.jpg" alt="Bridal model wearing R. D. Jewellers 22K gold choker, rani haar, and chandbalis">
+            <div class="lookbook-caption">
+              <span>Royal Bridal 2026</span>
+              <h3>The Maharani 22K Trousseau</h3>
+            </div>
+          </a>
+
+          <a href="catalogue.html?category=Necklaces" class="lookbook-tile">
+            <img src="assets/images/model-necklaces.jpg" alt="Model wearing delicate solitaire diamond pendant necklace">
+            <div class="lookbook-caption">
+              <span>Collarbone Glow</span>
+              <h3>Pendants &amp; Chains</h3>
+            </div>
+          </a>
+
+          <a href="catalogue.html?category=Rings" class="lookbook-tile">
+            <img src="assets/images/model-rings.jpg" alt="Model hand wearing gold and diamond rings">
+            <div class="lookbook-caption">
+              <span>Promised Forever</span>
+              <h3>Solitaires &amp; Bands</h3>
+            </div>
+          </a>
+
+          <a href="catalogue.html?category=Earrings" class="lookbook-tile">
+            <img src="assets/images/model-earrings.jpg" alt="Model wearing gold and diamond drop earrings">
+            <div class="lookbook-caption">
+              <span>Framing Elegance</span>
+              <h3>Jhumkas &amp; Drops</h3>
+            </div>
+          </a>
+
+          <a href="catalogue.html?category=Bangles%20%26%20Bracelets" class="lookbook-tile">
+            <img src="assets/images/model-bangles.jpg" alt="Model wrist wearing gold kadas and diamond tennis bracelet">
+            <div class="lookbook-caption">
+              <span>Articulated Grace</span>
+              <h3>Kadas &amp; Bracelets</h3>
+            </div>
+          </a>
+        </div>
       </div>
     </section>
 
-    <section id="promises" class="pillars-section" aria-labelledby="promises-heading">
-      <div class="section-head">
-        <div class="section-eyebrow">Our Promise</div>
-        <h2 id="promises-heading" class="section-title">Crafted with Heritage &amp; Assurance</h2>
-        <div class="section-divider" aria-hidden="true">
-          <span></span>
-          <i class="diamond-dot"></i>
-          <span></span>
+    <!-- Craftsmanship Pillars -->
+    <section class="section section-warm">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="eyebrow">Trust &bull; Purity &bull; Elegance</span>
+          <h2 class="section-title">Three Pillars of R. D. Jewellers</h2>
         </div>
-      </div>
-
-      <div class="pillars">
-        <article class="card">
-          <div class="card-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M5 17h14l-2-8H7l-2 8z" />
-              <path d="M3 20h18" />
-              <path d="M12 3v3M7.5 5l1.5 2M16.5 5L15 7" />
-            </svg>
-          </div>
-          <h3>Gold, Silver &amp; Diamond</h3>
-          <p>Handpicked gold, silver, and diamond jewellery designed for weddings, festivals, and everyday milestones.</p>
-        </article>
-
-        <article class="card">
-          <div class="card-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-              <path d="m9 12 2 2 4-4" />
-            </svg>
-          </div>
-          <h3>Hallmark Assured</h3>
-          <p>Transparent purity standards you can rely on with confidence for every purchase.</p>
-        </article>
-
-        <article class="card">
-          <div class="card-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M6 3h12l4 6-10 13L2 9z" />
-              <path d="M11 3 8 9l4 13 4-13-3-6" />
-              <path d="M2 9h20" />
-            </svg>
-          </div>
-          <h3>Elegant Designs</h3>
-          <p>Refined traditional and contemporary pieces where every detail is made to shine.</p>
-        </article>
+        <div class="reviews-grid" id="craftPillarsGrid">
+          <article class="review-card">
+            <span class="eyebrow">01 &bull; Purity Verified</span>
+            <h3 style="font-family:var(--font-serif); font-size:1.55rem; color:var(--ink-primary);">BIS 916 &amp; Karatmeter Precision</h3>
+            <p>Every 22K and 18K gold piece carries a traceable HUID hallmark, verified at our Rajkot showroom.</p>
+          </article>
+          <article class="review-card">
+            <span class="eyebrow">02 &bull; Ethical Radiance</span>
+            <h3 style="font-family:var(--font-serif); font-size:1.55rem; color:var(--ink-primary);">IGI &amp; GIA Graded Diamonds</h3>
+            <p>Our natural solitaires and riviere creations are hand-selected for EF-VVS brilliance and accompanied by laser-inscribed independent dossiers.</p>
+          </article>
+          <article class="review-card">
+            <span class="eyebrow">03 &bull; Modern Craft</span>
+            <h3 style="font-family:var(--font-serif); font-size:1.55rem; color:var(--ink-primary);">925 Sterling Silver Finishing</h3>
+            <p>Hypoallergenic 92.5% sterling silver sculpted with 2-micron rhodium and 18K rose-gold vermeil seals for lasting everyday lustre.</p>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section id="visit" class="visit-wrap" aria-labelledby="visit-heading">
-      <div class="section-head">
-        <div class="section-eyebrow">Visit Us</div>
-        <h2 id="visit-heading" class="section-title">Experience Our Showroom</h2>
-        <div class="section-divider" aria-hidden="true">
-          <span></span>
-          <i class="diamond-dot"></i>
-          <span></span>
-        </div>
-      </div>
-
-      <div class="visit-section">
-        <div class="card">
-          <div class="card-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
-              <circle cx="12" cy="10" r="3" />
-            </svg>
+    <!-- Rajkot Showroom Invitation Banner -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="newsletter-banner">
+          <div>
+            <span class="eyebrow">Trust &bull; Purity &bull; Elegance</span>
+            <h2 class="section-title" style="color:#fff; font-size:2.1rem;">Experience R. D. Jewellers in Rajkot</h2>
+            <p style="font-family:var(--font-serif); font-style:italic; color:var(--gold-light); font-size:1.15rem; margin-top:4px;">&ldquo;Because Every Detail Deserves to Shine&rdquo;</p>
+            <p style="color:rgba(250,248,245,0.8); font-size:0.92rem; margin-top:8px; max-width:58ch;">
+              Shashwat World, The Commercial Space, Shop No. 1, Shiv Bhawani Chowk, Kothariya Main Road, Kothariya, Rajkot - 360004
+            </p>
           </div>
-          <h3>Showroom Address</h3>
-          <address>
-            <strong>SHASHWAT WORLD</strong><br />
-            The Commercial Space<br />
-            Shop No. 1, Shiv Bhawani Chowk,<br />
-            Kothariya Main Road, Kothariya,<br />
-            Rajkot - 360004
-          </address>
-        </div>
-
-        <div class="card">
-          <div class="card-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-            </svg>
+          <div style="display:flex; flex-wrap:wrap; gap:12px; flex-shrink:0;">
+            <a href="tel:9998403173" class="btn btn-gold">Call +91 9998403173</a>
+            <a href="contact.html" class="btn btn-outline-light">Showroom &amp; Contact</a>
           </div>
-          <h3>Direct Contact</h3>
-          <p>Speak with our team for inquiries, appointments, and jewellery collections:</p>
-          <ul class="phone-list">
-            <li class="contact-person">
-              <span class="contact-name">Mihir V. Gadhiya</span>
-              <a href="tel:9998403173">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-                </svg>
-                +91 9998403173
-              </a>
-            </li>
-            <li class="contact-person">
-              <span class="contact-name">Kalpesh R. Rangani</span>
-              <a href="tel:9998403174">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-                </svg>
-                +91 9998403174
-              </a>
-            </li>
-          </ul>
         </div>
       </div>
     </section>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <div class="container">
-      <div class="footer-brand">
-        <img src="rd-mark.png" alt="R. D. Jewellers" width="34" height="34" />
-        <span>R. D. JEWELLERS</span>
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="brand-logo" style="margin-bottom: 16px;">
+            <img src="rd-mark.png" alt="R. D. Jewellers" class="brand-monogram-img" width="44" height="44">
+            <span class="brand-text">
+              <span class="brand-name" style="color: #fff;">R. D. JEWELLERS</span>
+              <span class="brand-tagline" style="color: var(--gold-light);">Trust &bull; Purity &bull; Elegance</span>
+            </span>
+          </a>
+          <p style="font-size: 0.9rem; max-width: 36ch; line-height: 1.7; margin-bottom: 14px;">
+            &ldquo;Because Every Detail Deserves to Shine&rdquo; &mdash; All Kind of Gold, Silver &amp; Diamond Jewellery crafted in Rajkot with timeless artistry and assured hallmark quality.
+          </p>
+          <p style="font-size: 0.82rem; color: rgba(250, 248, 245, 0.78); line-height: 1.6; margin-bottom: 10px;">
+            <strong style="color: var(--gold-light);">SHASHWAT WORLD</strong>, The Commercial Space, Shop No. 1, Shiv Bhawani Chowk, Kothariya Main Road, Kothariya, Rajkot - 360004
+          </p>
+          <p style="font-size: 0.84rem; color: var(--gold-light);">
+            Mihir V. Gadhiya: <a href="tel:9998403173" style="text-decoration: underline;">+91 9998403173</a> &bull;
+            Kalpesh R. Rangani: <a href="tel:9998403174" style="text-decoration: underline;">+91 9998403174</a>
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Precious Metals</h4>
+          <ul>
+            <li><a href="catalogue.html?metal=gold">22K &amp; 18K Gold</a></li>
+            <li><a href="catalogue.html?metal=silver">925 Sterling Silver</a></li>
+            <li><a href="catalogue.html?metal=diamond">Certified Diamonds</a></li>
+            <li><a href="catalogue.html?occasion=Bridal">Bridal Trousseau</a></li>
+            <li><a href="catalogue.html?occasion=Gifting">Milestone Creations</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="catalogue.html?category=Necklaces">Necklaces &amp; Chokers</a></li>
+            <li><a href="catalogue.html?category=Rings">Solitaire &amp; Band Rings</a></li>
+            <li><a href="catalogue.html?category=Earrings">Jhumkas &amp; Hoops</a></li>
+            <li><a href="catalogue.html?category=Bangles%20%26%20Bracelets">Kadas &amp; Bracelets</a></li>
+            <li><a href="mens-kids.html">Men's &amp; Kids' Jewellery</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>R. D. Jewellers</h4>
+          <ul>
+            <li><a href="catalogue.html?filter=latest">New &amp; Latest Arrivals</a></li>
+            <li><a href="bespoke.html">Bespoke &amp; Gold Exchange</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="privacy.html">Privacy Policy &amp; Terms</a></li>
+          </ul>
+        </div>
       </div>
-      <div>&copy; <span id="yr">2026</span> R. D. Jewellers &bull; All Kind of Gold, Silver &amp; Diamond Jewellery</div>
-      <div class="footer-address">Shashwat World The Commercial Space, Shop No. 1, Shiv Bhawani Chowk, Kothariya Main Road, Kothariya, Rajkot - 360004</div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="copyrightYear">2026</span> R. D. Jewellers &bull; <a href="privacy.html" style="text-decoration: underline; color: var(--gold-light);">Privacy Policy</a></span>
+        <a href="https://shyamsoftware.com" target="_blank" rel="noopener" class="powered-by">
+          <span>Created by</span>
+          <img src="assets/images/shyam.png" alt="Shyam Software Logo" width="128" height="128">
+          <strong><span class="brand-shyam">Shyam</span> <span class="brand-software">Software</span></strong>
+        </a>
+      </div>
     </div>
   </footer>
 
+  <script src="assets/js/catalog-data.js"></script>
+  <script src="assets/js/app.js"></script>
   <script>
-    document.getElementById('yr').textContent = new Date().getFullYear();
+    (function () {
+      RD_APP.renderGlobalChrome("home");
+
+      /* Hero Slider Controls */
+      let activeSlide = 0;
+      const slides = Array.from(document.querySelectorAll(".hero-slide"));
+      const dots = Array.from(document.querySelectorAll(".hero-dot"));
+
+      function goToSlide(idx) {
+        activeSlide = (idx + slides.length) % slides.length;
+        slides.forEach((el, i) => el.classList.toggle("active", i === activeSlide));
+        dots.forEach((el, i) => el.classList.toggle("active", i === activeSlide));
+      }
+
+      document.getElementById("heroPrev").addEventListener("click", () => goToSlide(activeSlide - 1));
+      document.getElementById("heroNext").addEventListener("click", () => goToSlide(activeSlide + 1));
+      dots.forEach((dot) => dot.addEventListener("click", () => goToSlide(Number(dot.dataset.dot))));
+
+      let heroTimer = setInterval(() => goToSlide(activeSlide + 1), 6500);
+      const heroSlider = document.querySelector(".hero-slider");
+      heroSlider.addEventListener("mouseenter", () => clearInterval(heroTimer));
+      heroSlider.addEventListener("mouseleave", () => {
+        heroTimer = setInterval(() => goToSlide(activeSlide + 1), 6500);
+      });
+
+      /* Circular Story Strip Desktop Scroll & Drag */
+      const storyStrip = document.getElementById("categoryStories");
+      const storyPrev = document.getElementById("storyPrev");
+      const storyNext = document.getElementById("storyNext");
+
+      function updateStoryNav() {
+        if (!storyStrip || !storyPrev || !storyNext) return;
+        const maxScroll = storyStrip.scrollWidth - storyStrip.clientWidth;
+        const canScroll = maxScroll > 4;
+        storyPrev.classList.toggle("is-hidden", !canScroll || storyStrip.scrollLeft <= 4);
+        storyNext.classList.toggle("is-hidden", !canScroll || storyStrip.scrollLeft >= maxScroll - 4);
+      }
+
+      storyPrev?.addEventListener("click", () => {
+        storyStrip.scrollBy({ left: -360, behavior: "smooth" });
+      });
+      storyNext?.addEventListener("click", () => {
+        storyStrip.scrollBy({ left: 360, behavior: "smooth" });
+      });
+      storyStrip.addEventListener("scroll", updateStoryNav, { passive: true });
+      window.addEventListener("resize", updateStoryNav);
+      window.addEventListener("load", updateStoryNav);
+
+      let isDraggingStory = false;
+      let storyStartX = 0;
+      let storyStartScroll = 0;
+      let storyDragged = false;
+
+      storyStrip.addEventListener("mousedown", (e) => {
+        if (window.innerWidth <= 900 || e.button !== 0) return;
+        isDraggingStory = true;
+        storyDragged = false;
+        storyStartX = e.pageX;
+        storyStartScroll = storyStrip.scrollLeft;
+        storyStrip.classList.add("is-dragging");
+      });
+
+      window.addEventListener("mousemove", (e) => {
+        if (!isDraggingStory) return;
+        const dx = e.pageX - storyStartX;
+        if (Math.abs(dx) > 5) storyDragged = true;
+        storyStrip.scrollLeft = storyStartScroll - dx;
+      });
+
+      window.addEventListener("mouseup", () => {
+        if (!isDraggingStory) return;
+        isDraggingStory = false;
+        storyStrip.classList.remove("is-dragging");
+      });
+
+      storyStrip.addEventListener("click", (e) => {
+        if (storyDragged) {
+          e.preventDefault();
+          storyDragged = false;
+        }
+      });
+
+      updateStoryNav();
+    })();
   </script>
 </body>
 </html>

@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jewellery Catalogue — R. D. Jewellers | Gold, Silver &amp; Diamonds</title>
+  <meta name="description" content="Explore the R. D. Jewellers curated brand catalogue featuring 22K &amp; 18K Gold, 925 Sterling Silver, and IGI Certified Diamond necklaces, rings, earrings, and bracelets.">
+  <meta name="theme-color" content="#3d0912">
+  <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+  <link rel="shortcut icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <meta property="og:image" content="rd-og.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="announcement-bar">
+    <span class="ann-brand"><span class="ann-gold">R. D. JEWELLERS</span> &bull; </span><span class="ann-pillars">Trust &bull; Purity &bull; Elegance &bull; </span><span class="ann-motto"><span class="ann-gold">&ldquo;Because Every Detail Deserves to Shine&rdquo;</span></span><span class="ann-city"> &bull; Rajkot</span>
+  </div>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <button type="button" class="icon-btn mobile-menu-btn" id="openMobileNav" aria-label="Open menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+      <nav class="nav-group nav-left" aria-label="Primary Navigation Left">
+        <div class="nav-item"><a href="catalogue.html?filter=latest" class="nav-link">Latest</a></div>
+        <div class="nav-item"><a href="catalogue.html?metal=gold" class="nav-link">Gold</a></div>
+        <div class="nav-item"><a href="catalogue.html?metal=silver" class="nav-link">Silver</a></div>
+        <div class="nav-item"><a href="catalogue.html?metal=diamond" class="nav-link">Diamonds</a></div>
+        <div class="nav-item"><a href="mens-kids.html" class="nav-link">Men &amp; Kids</a></div>
+      </nav>
+      <a href="index.html" class="brand-logo header-brand-center" aria-label="R. D. Jewellers Home">
+        <img src="rd-logo-header.png" alt="R. D. Jewellers" class="header-crest-img" width="864" height="848">
+      </a>
+      <div class="header-right-slot">
+        <nav class="nav-group nav-right" aria-label="Primary Navigation Right">
+          <div class="nav-item">
+            <a href="catalogue.html" class="nav-link active">Catalogue</a>
+            <div class="mega-dropdown">
+              <div class="mega-col">
+                <h4>Precious Metals</h4>
+                <a href="catalogue.html?filter=latest">New &amp; Latest Arrivals</a>
+                <a href="catalogue.html?metal=gold">22K &amp; 18K Hallmarked Gold</a>
+                <a href="catalogue.html?metal=silver">925 Sterling Silver &amp; Vermeil</a>
+                <a href="catalogue.html?metal=diamond">IGI Certified Natural Diamonds</a>
+                <a href="catalogue.html?occasion=Bridal">Royal Bridal Trousseau</a>
+              </div>
+              <div class="mega-col">
+                <h4>Jewellery Categories</h4>
+                <a href="catalogue.html?category=Necklaces">Necklaces &amp; Chokers</a>
+                <a href="catalogue.html?category=Rings">Solitaire &amp; Band Rings</a>
+                <a href="catalogue.html?category=Earrings">Jhumkas, Drops &amp; Hoops</a>
+                <a href="catalogue.html?category=Bangles%20%26%20Bracelets">Kadas &amp; Bracelets</a>
+                <a href="mens-kids.html">Men's &amp; Kids' Jewellery</a>
+              </div>
+            </div>
+          </div>
+          <div class="nav-item"><a href="bespoke.html" class="nav-link">Bespoke</a></div>
+          <div class="nav-item"><a href="about.html" class="nav-link">About</a></div>
+          <div class="nav-item"><a href="contact.html" class="nav-link">Contact</a></div>
+        </nav>
+        <div class="header-actions">
+          <div class="header-search">
+            <input type="search" id="globalSearchInput" placeholder="Search..." autocomplete="off" aria-label="Search catalogue">
+            <span class="search-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            </span>
+            <div class="search-results-dropdown" id="globalSearchResults"></div>
+          </div>
+          <a href="tel:9998403173" class="btn btn-primary btn-sm header-cta">Call Now</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero-mini">
+    <div class="container">
+      <div class="breadcrumbs">
+        <a href="index.html">Home</a> <span>/</span> <span id="crumbCurrent">Catalogue</span>
+      </div>
+      <h1 class="section-title" id="catalogueTitle" style="color:#fff;">R. D. Jewellers Fine &amp; Demi-Fine Catalogue</h1>
+      <p class="section-subtitle" id="catalogueSubtitle" style="color:rgba(250,248,245,0.78);">
+        Browse hallmarked 22K & 18K Gold, 925 Sterling Silver, and IGI Certified Diamonds—hover any creation to preview how it sits on our models.
+      </p>
+    </div>
+  </section>
+
+  <main class="section-sm">
+    <div class="container">
+      <div class="shop-layout">
+        <!-- Sidebar Filters -->
+        <aside class="filter-sidebar" id="filterSidebar" aria-label="Filter Catalogue">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:16px;">
+            <strong style="font-family:var(--font-serif); font-size:1.35rem;">Refine Selection</strong>
+            <div style="display:flex; align-items:center; gap:12px;">
+              <button type="button" id="resetFiltersBtn" class="text-link" style="font-size:0.8rem;">Reset All</button>
+              <button type="button" id="closeFiltersBtn" class="icon-btn mobile-filter-close" aria-label="Close filters">✕</button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <h4>Highlights</h4>
+            <label class="filter-check">
+              <span><input type="checkbox" name="latest" value="latest"> New &amp; Latest Arrivals</span>
+              <span id="countLatest">0</span>
+            </label>
+          </div>
+
+          <div class="filter-group">
+            <h4>Precious Metal</h4>
+            <label class="filter-check">
+              <span><input type="checkbox" name="metal" value="gold"> 22K & 18K Gold</span>
+              <span id="countGold">0</span>
+            </label>
+            <label class="filter-check">
+              <span><input type="checkbox" name="metal" value="silver"> 925 Sterling Silver</span>
+              <span id="countSilver">0</span>
+            </label>
+            <label class="filter-check">
+              <span><input type="checkbox" name="metal" value="diamond"> Certified Diamonds</span>
+              <span id="countDiamond">0</span>
+            </label>
+          </div>
+
+          <div class="filter-group">
+            <h4>Category</h4>
+            <label class="filter-check"><span><input type="checkbox" name="category" value="Necklaces"> Necklaces & Chokers</span></label>
+            <label class="filter-check"><span><input type="checkbox" name="category" value="Rings"> Rings & Solitaires</span></label>
+            <label class="filter-check"><span><input type="checkbox" name="category" value="Earrings"> Earrings & Jhumkas</span></label>
+            <label class="filter-check"><span><input type="checkbox" name="category" value="Bangles & Bracelets"> Bangles & Bracelets</span></label>
+            <label class="filter-check"><span><input type="checkbox" name="category" value="Men's Jewellery"> Men's Jewellery</span></label>
+            <label class="filter-check"><span><input type="checkbox" name="category" value="Kids' Jewellery"> Kids' Jewellery</span></label>
+          </div>
+
+          <div class="filter-group">
+            <h4>Occasion</h4>
+            <label class="filter-check"><span><input type="checkbox" name="occasion" value="Bridal"> Bridal Trousseau</span></label>
+            <label class="filter-check"><span><input type="checkbox" name="occasion" value="Festive"> Festive & Wedding</span></label>
+            <label class="filter-check"><span><input type="checkbox" name="occasion" value="Daily Wear"> Everyday Elegance</span></label>
+            <label class="filter-check"><span><input type="checkbox" name="occasion" value="Gifting"> Milestone Creations</span></label>
+          </div>
+
+          <div class="mobile-filter-apply">
+            <button type="button" id="applyFiltersCloseBtn" class="btn btn-primary" style="width:100%;">Show <span id="drawerResultsCount">0</span> Designs</button>
+          </div>
+        </aside>
+
+        <!-- Showcase Catalogue Grid -->
+        <div>
+          <div class="shop-toolbar">
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; flex:1 1 auto;">
+              <div>
+                <strong id="resultsCount">0</strong> <span style="color:var(--ink-secondary); font-size:0.9rem;">signature designs in view</span>
+              </div>
+              <button type="button" class="btn btn-outline btn-sm mobile-filter-trigger" id="openFiltersBtn" aria-expanded="false" aria-controls="filterSidebar">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><line x1="7" y1="12" x2="17" y2="12"/><line x1="10" y1="18" x2="14" y2="18"/></svg>
+                <span>Filters</span>
+                <span class="filter-count-badge" id="activeFilterCount" hidden>0</span>
+              </button>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; align-items:center; gap:12px;">
+              <div class="view-mode-switch" id="catalogueViewSwitch" role="group" aria-label="Image view mode">
+                <button type="button" class="view-mode-btn active" data-view-mode="model">On Model</button>
+                <button type="button" class="view-mode-btn" data-view-mode="studio">Studio Detail</button>
+              </div>
+              <div style="display:flex; align-items:center; gap:8px;">
+                <label for="sortSelect" style="font-size:0.84rem; color:var(--ink-secondary);">Arrange by:</label>
+                <select id="sortSelect" class="sort-select">
+                  <option value="featured">Curated Order</option>
+                  <option value="metal">Precious Metal</option>
+                  <option value="alpha">Design Name (A–Z)</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-grid product-grid-3" id="catalogueGrid"></div>
+          <div id="emptyCatalogueState" style="display:none; text-align:center; padding:60px 20px; background:var(--bg-surface); border-radius:var(--radius-md); border:1px solid var(--border-subtle);">
+            <h3 style="font-family:var(--font-serif); font-size:1.7rem; margin-bottom:8px;">No designs match all selected filters</h3>
+            <p style="color:var(--ink-secondary); margin-bottom:18px;">Clear one filter or view all Gold, Silver, and Diamond creations.</p>
+            <button type="button" class="btn btn-primary" id="emptyResetBtn">View All Creations</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="brand-logo" style="margin-bottom: 16px;">
+            <img src="rd-mark.png" alt="R. D. Jewellers" class="brand-monogram-img" width="44" height="44">
+            <span class="brand-text">
+              <span class="brand-name" style="color: #fff;">R. D. JEWELLERS</span>
+              <span class="brand-tagline" style="color: var(--gold-light);">Trust &bull; Purity &bull; Elegance</span>
+            </span>
+          </a>
+          <p style="font-size: 0.9rem; max-width: 36ch; line-height: 1.7; margin-bottom: 14px;">
+            &ldquo;Because Every Detail Deserves to Shine&rdquo; &mdash; All Kind of Gold, Silver &amp; Diamond Jewellery crafted in Rajkot with timeless artistry and assured hallmark quality.
+          </p>
+          <p style="font-size: 0.82rem; color: rgba(250, 248, 245, 0.78); line-height: 1.6; margin-bottom: 10px;">
+            <strong style="color: var(--gold-light);">SHASHWAT WORLD</strong>, The Commercial Space, Shop No. 1, Shiv Bhawani Chowk, Kothariya Main Road, Kothariya, Rajkot - 360004
+          </p>
+          <p style="font-size: 0.84rem; color: var(--gold-light);">
+            Mihir V. Gadhiya: <a href="tel:9998403173" style="text-decoration: underline;">+91 9998403173</a> &bull;
+            Kalpesh R. Rangani: <a href="tel:9998403174" style="text-decoration: underline;">+91 9998403174</a>
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Precious Metals</h4>
+          <ul>
+            <li><a href="catalogue.html?metal=gold">22K &amp; 18K Gold</a></li>
+            <li><a href="catalogue.html?metal=silver">925 Sterling Silver</a></li>
+            <li><a href="catalogue.html?metal=diamond">Certified Diamonds</a></li>
+            <li><a href="catalogue.html?occasion=Bridal">Bridal Trousseau</a></li>
+            <li><a href="catalogue.html?occasion=Gifting">Milestone Creations</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="catalogue.html?category=Necklaces">Necklaces &amp; Chokers</a></li>
+            <li><a href="catalogue.html?category=Rings">Solitaire &amp; Band Rings</a></li>
+            <li><a href="catalogue.html?category=Earrings">Jhumkas &amp; Hoops</a></li>
+            <li><a href="catalogue.html?category=Bangles%20%26%20Bracelets">Kadas &amp; Bracelets</a></li>
+            <li><a href="mens-kids.html">Men's &amp; Kids' Jewellery</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>R. D. Jewellers</h4>
+          <ul>
+            <li><a href="catalogue.html?filter=latest">New &amp; Latest Arrivals</a></li>
+            <li><a href="bespoke.html">Bespoke &amp; Gold Exchange</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="privacy.html">Privacy Policy &amp; Terms</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="copyrightYear">2026</span> R. D. Jewellers &bull; <a href="privacy.html" style="text-decoration: underline; color: var(--gold-light);">Privacy Policy</a></span>
+        <a href="https://shyamsoftware.com" target="_blank" rel="noopener" class="powered-by">
+          <span>Created by</span>
+          <img src="assets/images/shyam.png" alt="Shyam Software Logo" width="128" height="128">
+          <strong><span class="brand-shyam">Shyam</span> <span class="brand-software">Software</span></strong>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/catalog-data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>
+    (function () {
+      RD_APP.renderGlobalChrome("catalogue");
+      const products = window.RD_CATALOG.products;
+
+      document.getElementById("countLatest").textContent = products.filter((p) => p.isLatest).length;
+      document.getElementById("countGold").textContent = products.filter((p) => p.metal === "gold").length;
+      document.getElementById("countSilver").textContent = products.filter((p) => p.metal === "silver").length;
+      document.getElementById("countDiamond").textContent = products.filter((p) => p.metal === "diamond").length;
+
+      const params = new URLSearchParams(window.location.search);
+      const initialFilter = params.get("filter");
+      const initialMetal = params.get("metal");
+      const initialCat = params.get("category");
+      const initialOccasion = params.get("occasion");
+
+      if (initialFilter === "latest") {
+        document.querySelectorAll('input[name="latest"]').forEach((cb) => {
+          if (cb.value === "latest") cb.checked = true;
+        });
+      }
+
+      if (initialMetal) {
+        document.querySelectorAll('input[name="metal"]').forEach((cb) => {
+          if (cb.value === initialMetal) cb.checked = true;
+        });
+      }
+      if (initialCat) {
+        document.querySelectorAll('input[name="category"]').forEach((cb) => {
+          if (cb.value === initialCat) cb.checked = true;
+        });
+      }
+      if (initialOccasion) {
+        document.querySelectorAll('input[name="occasion"]').forEach((cb) => {
+          if (cb.value === initialOccasion) cb.checked = true;
+        });
+      }
+
+      const metalHeadings = {
+        gold: ["22K & 18K Hallmarked Gold", "Royal temple chokers, carved kadas, filigree jhumkas, and everyday chains."],
+        silver: ["925 Sterling Silver & Vermeil", "Hypoallergenic, anti-tarnish silver creations crafted for daily grace."],
+        diamond: ["IGI Certified Natural Diamonds", "EF-VVS solitaires, riviere necklaces, halo drops, and tennis bracelets in 18K gold."]
+      };
+
+      function updateBannerTitle(metals, onlyLatest) {
+        const titleEl = document.getElementById("catalogueTitle");
+        const subEl = document.getElementById("catalogueSubtitle");
+        const crumbEl = document.getElementById("crumbCurrent");
+        if (onlyLatest && metals.length === 0) {
+          titleEl.textContent = "New & Latest Arrivals";
+          subEl.textContent = "Explore the newest Gold, Silver, Diamond, Bridal, Men's & Kids' designs at R. D. Jewellers.";
+          crumbEl.textContent = "New & Latest";
+        } else if (metals.length === 1 && metalHeadings[metals[0]]) {
+          titleEl.textContent = metalHeadings[metals[0]][0];
+          subEl.textContent = metalHeadings[metals[0]][1];
+          crumbEl.textContent = metalHeadings[metals[0]][0];
+        } else {
+          titleEl.textContent = "R. D. Jewellers Fine & Demi-Fine Catalogue";
+          subEl.textContent = "Browse hallmarked 22K & 18K Gold, 925 Sterling Silver, and IGI Certified Diamonds.";
+          crumbEl.textContent = "Catalogue";
+        }
+      }
+
+      let catalogueModelFirst = true;
+
+      function applyFilters() {
+        const onlyLatest = Array.from(document.querySelectorAll('input[name="latest"]:checked')).length > 0;
+        const metals = Array.from(document.querySelectorAll('input[name="metal"]:checked')).map((i) => i.value);
+        const cats = Array.from(document.querySelectorAll('input[name="category"]:checked')).map((i) => i.value);
+        const occs = Array.from(document.querySelectorAll('input[name="occasion"]:checked')).map((i) => i.value);
+        const sortBy = document.getElementById("sortSelect").value;
+
+        updateBannerTitle(metals, onlyLatest);
+
+        let list = products.filter((p) => {
+          if (onlyLatest && !p.isLatest) return false;
+          if (metals.length && !metals.includes(p.metal)) return false;
+          if (cats.length && !cats.includes(p.category)) return false;
+          if (occs.length && !occs.includes(p.occasion)) return false;
+          return true;
+        });
+
+        if (sortBy === "metal") list.sort((a, b) => a.metalLabel.localeCompare(b.metalLabel));
+        if (sortBy === "alpha") list.sort((a, b) => a.name.localeCompare(b.name));
+
+        const grid = document.getElementById("catalogueGrid");
+        const empty = document.getElementById("emptyCatalogueState");
+        document.getElementById("resultsCount").textContent = list.length;
+        const drawerCount = document.getElementById("drawerResultsCount");
+        if (drawerCount) drawerCount.textContent = list.length;
+
+        const totalActive = document.querySelectorAll('.filter-sidebar input[type="checkbox"]:checked').length;
+        const filterBtn = document.getElementById("openFiltersBtn");
+        const filterBadge = document.getElementById("activeFilterCount");
+        if (filterBtn && filterBadge) {
+          filterBtn.classList.toggle("has-filters", totalActive > 0);
+          filterBadge.textContent = totalActive;
+          filterBadge.hidden = totalActive === 0;
+        }
+
+        if (list.length === 0) {
+          grid.innerHTML = "";
+          empty.style.display = "block";
+        } else {
+          empty.style.display = "none";
+          grid.innerHTML = list.map((p) => RD_APP.createProductCardHTML(p, { modelFirst: catalogueModelFirst })).join("");
+        }
+      }
+
+      document.getElementById("catalogueViewSwitch").addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-view-mode]");
+        if (!btn) return;
+        document.querySelectorAll("#catalogueViewSwitch .view-mode-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        catalogueModelFirst = btn.getAttribute("data-view-mode") === "model";
+        applyFilters();
+      });
+
+      function resetAll() {
+        document.querySelectorAll('.filter-sidebar input[type="checkbox"]').forEach((cb) => (cb.checked = false));
+        document.getElementById("sortSelect").value = "featured";
+        applyFilters();
+      }
+
+      document.querySelectorAll(".filter-sidebar input, #sortSelect").forEach((el) => {
+        el.addEventListener("change", applyFilters);
+      });
+      document.getElementById("resetFiltersBtn").addEventListener("click", resetAll);
+      document.getElementById("emptyResetBtn").addEventListener("click", resetAll);
+
+      const filterSidebar = document.getElementById("filterSidebar");
+      const openFiltersBtn = document.getElementById("openFiltersBtn");
+      const closeFiltersBtn = document.getElementById("closeFiltersBtn");
+      const applyFiltersCloseBtn = document.getElementById("applyFiltersCloseBtn");
+
+      function openMobileFilters() {
+        document.getElementById("mobileNavDrawer")?.classList.remove("open");
+        document.getElementById("quickViewModal")?.classList.remove("open");
+        document.getElementById("drawerBackdrop")?.classList.add("open");
+        filterSidebar?.classList.add("open");
+        openFiltersBtn?.setAttribute("aria-expanded", "true");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeMobileFilters() {
+        filterSidebar?.classList.remove("open");
+        document.getElementById("drawerBackdrop")?.classList.remove("open");
+        openFiltersBtn?.setAttribute("aria-expanded", "false");
+        document.body.style.overflow = "";
+      }
+
+      openFiltersBtn?.addEventListener("click", openMobileFilters);
+      closeFiltersBtn?.addEventListener("click", closeMobileFilters);
+      applyFiltersCloseBtn?.addEventListener("click", closeMobileFilters);
+
+      window.addEventListener("resize", () => {
+        if (window.innerWidth > 1220 && filterSidebar?.classList.contains("open")) {
+          closeMobileFilters();
+        }
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && filterSidebar?.classList.contains("open")) {
+          closeMobileFilters();
+        }
+      });
+
+      applyFilters();
+    })();
+  </script>
+</body>
+</html>
