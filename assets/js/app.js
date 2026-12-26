@@ -26,17 +26,21 @@
     }, 3000);
   }
 
+  function getModelPosition(product) {
+    if (product && product.modelPosition) return product.modelPosition;
+    if (product && product.modelImage && product.modelImage.includes("hero-")) return "70% 18%";
+    return "center 18%";
+  }
+
   /* ---- Shared Showcase Card Template (Zero Price, Zero Cart, Zero Reviews) ---- */
   function createProductCardHTML(product, options = {}) {
-    const modelFirst = Boolean(options.modelFirst);
+    const hasAlternate = Boolean(product.modelImage && product.modelImage !== product.image);
+    const modelFirst = Boolean(options.modelFirst) && hasAlternate;
     const primarySrc = modelFirst ? product.modelImage : product.image;
     const hoverSrc = modelFirst ? product.image : product.modelImage;
-    const primaryPos = modelFirst
-      ? (product.modelImage.includes("hero-") ? "object-position: 73% 18%;" : "object-position: center 18%;")
-      : "";
-    const hoverPos = modelFirst
-      ? "object-position: center center;"
-      : (product.modelImage.includes("hero-") ? "object-position: 73% 18%;" : "object-position: center 18%;");
+    const modelPos = getModelPosition(product);
+    const primaryPos = modelFirst ? `object-position: ${modelPos};` : "object-position: center center;";
+    const hoverPos = modelFirst ? "object-position: center center;" : `object-position: ${modelPos};`;
     const hintText = modelFirst ? "Hover: Studio Detail" : "Hover: On Model";
 
     return `
@@ -48,9 +52,9 @@
           </div>
           <a href="product.html?id=${product.id}">
             <img class="primary-img" style="${primaryPos}" src="${primarySrc}" alt="${product.name}" loading="lazy">
-            <img class="model-hover" style="${hoverPos}" src="${hoverSrc}" alt="${product.name} alternate view" loading="lazy">
+            ${hasAlternate ? `<img class="model-hover" style="${hoverPos}" src="${hoverSrc}" alt="${product.name} alternate view" loading="lazy">` : ""}
           </a>
-          <span class="model-pill-hint">${hintText}</span>
+          ${hasAlternate ? `<span class="model-pill-hint">${hintText}</span>` : ""}
           <div class="quick-actions-bar">
             <button type="button" class="btn btn-outline-light" style="background: rgba(255,253,248,0.94); color: #2a1014; border-color: transparent;" data-quick-view="${product.id}">Quick Preview</button>
             <a href="product.html?id=${product.id}" class="btn btn-primary">View Details</a>
@@ -158,10 +162,10 @@
                 <p style="font-size: 0.82rem; color: rgba(250, 248, 245, 0.78); line-height: 1.6; margin-bottom: 10px;">
                   <strong style="color: var(--gold-light);">SHASHWAT WORLD</strong>, The Commercial Space, Shop No. 1, Shiv Bhawani Chowk, Kothariya Main Road, Kothariya, Rajkot - 360004
                 </p>
-                <p style="font-size: 0.84rem; color: var(--gold-light);">
-                  Mihir V. Gadhiya: <a href="tel:9998403173" style="text-decoration: underline;">+91 9998403173</a> &bull;
-                  Kalpesh R. Rangani: <a href="tel:9998403174" style="text-decoration: underline;">+91 9998403174</a>
-                </p>
+                <div class="footer-contact-list">
+                  <span class="footer-contact-line">Mihir V. Gadhiya: <a href="tel:9998403173">+91 9998403173</a></span>
+                  <span class="footer-contact-line">Kalpesh R. Rangani: <a href="tel:9998403174">+91 9998403174</a></span>
+                </div>
               </div>
               <div class="footer-col">
                 <h4>Precious Metals</h4>
@@ -278,16 +282,19 @@
     const content = document.getElementById("quickViewContent");
     if (!p || !modal || !content) return;
 
+    const hasAlternate = Boolean(p.modelImage && p.modelImage !== p.image);
+
     content.innerHTML = `
       <div class="quickview-grid">
         <div>
           <div style="border-radius:var(--radius-md); overflow:hidden; background:var(--bg-warm); aspect-ratio:1/1.05; margin-bottom:10px;">
             <img id="qvMainImg" src="${p.image}" alt="${p.name}" style="width:100%; height:100%; object-fit:cover;">
           </div>
+          ${hasAlternate ? `
           <div style="display:flex; gap:8px;">
             <button type="button" id="qvShowProduct" class="btn btn-primary btn-sm" style="flex:1;">Studio Close-Up</button>
             <button type="button" id="qvShowModel" class="btn btn-outline btn-sm" style="flex:1;">View On Model</button>
-          </div>
+          </div>` : ""}
         </div>
         <div>
           <span class="eyebrow">${p.purity}</span>
@@ -333,7 +340,7 @@
     });
     btnModel?.addEventListener("click", () => {
       mainImg.src = p.modelImage;
-      mainImg.style.objectPosition = p.modelImage.includes("hero-") ? "73% 18%" : "center 18%";
+      mainImg.style.objectPosition = getModelPosition(p);
       btnModel.className = "btn btn-primary btn-sm";
       btnStudio.className = "btn btn-outline btn-sm";
     });
@@ -423,6 +430,7 @@
     createProductCardHTML,
     openQuickView,
     showToast,
-    getProductById
+    getProductById,
+    getModelPosition
   };
 })();

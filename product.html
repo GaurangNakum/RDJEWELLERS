@@ -115,10 +115,10 @@
           <p style="font-size: 0.82rem; color: rgba(250, 248, 245, 0.78); line-height: 1.6; margin-bottom: 10px;">
             <strong style="color: var(--gold-light);">SHASHWAT WORLD</strong>, The Commercial Space, Shop No. 1, Shiv Bhawani Chowk, Kothariya Main Road, Kothariya, Rajkot - 360004
           </p>
-          <p style="font-size: 0.84rem; color: var(--gold-light);">
-            Mihir V. Gadhiya: <a href="tel:9998403173" style="text-decoration: underline;">+91 9998403173</a> &bull;
-            Kalpesh R. Rangani: <a href="tel:9998403174" style="text-decoration: underline;">+91 9998403174</a>
-          </p>
+          <div class="footer-contact-list">
+            <span class="footer-contact-line">Mihir V. Gadhiya: <a href="tel:9998403173">+91 9998403173</a></span>
+            <span class="footer-contact-line">Kalpesh R. Rangani: <a href="tel:9998403174">+91 9998403174</a></span>
+          </div>
         </div>
         <div class="footer-col">
           <h4>Precious Metals</h4>
@@ -175,28 +175,32 @@
       document.title = `${product.name} — R. D. Jewellers`;
       document.getElementById("pdpBreadcrumb").textContent = product.name;
 
+      const modelPos = RD_APP.getModelPosition(product);
+      const hasAlternate = Boolean(product.modelImage && product.modelImage !== product.image);
+
       document.getElementById("pdpContainer").innerHTML = `
         <div class="pdp-grid">
           <div class="pdp-gallery">
             <div class="pdp-main-img">
-              <img id="pdpMainImg" src="${product.image}" alt="${product.name}">
+              <img id="pdpMainImg" src="${product.image}" alt="${product.name}" style="object-position: center center;">
             </div>
+            ${hasAlternate ? `
             <div class="pdp-thumbs">
-              <button type="button" class="pdp-thumb active" data-img="${product.image}">
-                <img src="${product.image}" alt="${product.name} studio view">
+              <button type="button" class="pdp-thumb active" data-img="${product.image}" data-pos="center center">
+                <img src="${product.image}" alt="${product.name} studio view" style="object-position: center center;">
                 <div>
                   <strong style="display:block; font-size:0.86rem;">Studio Close-Up</strong>
                   <span style="font-size:0.75rem; color:var(--ink-muted);">Craft & stone detail</span>
                 </div>
               </button>
-              <button type="button" class="pdp-thumb" data-img="${product.modelImage}">
-                <img src="${product.modelImage}" alt="${product.name} worn on model">
+              <button type="button" class="pdp-thumb" data-img="${product.modelImage}" data-pos="${modelPos}">
+                <img src="${product.modelImage}" alt="${product.name} worn on model" style="object-position: ${modelPos};">
                 <div>
                   <strong style="display:block; font-size:0.86rem;">On Model View</strong>
                   <span style="font-size:0.75rem; color:var(--ink-muted);">Scale & drape preview</span>
                 </div>
               </button>
-            </div>
+            </div>` : ""}
           </div>
 
           <div>
@@ -271,6 +275,7 @@
       document.querySelectorAll(".pdp-thumb").forEach((btn) => {
         btn.addEventListener("click", () => {
           mainImg.src = btn.getAttribute("data-img");
+          mainImg.style.objectPosition = btn.getAttribute("data-pos") || "center center";
           document.querySelectorAll(".pdp-thumb").forEach((b) => b.classList.remove("active"));
           btn.classList.add("active");
         });

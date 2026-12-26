@@ -99,7 +99,7 @@
               Kothariya Main Road, Kothariya,<br>
               Rajkot - 360004
             </p>
-            <strong style="color:var(--gold-dark); font-size:0.88rem;">Trust • Purity • Elegance</strong>
+            <a href="#showroom-map" class="text-link" style="font-size:0.88rem;">View Google Maps Location →</a>
           </article>
           <article class="review-card">
             <span class="eyebrow">Direct Contact</span>
@@ -115,11 +115,11 @@
           </article>
         </div>
 
-        <div class="editorial-split">
+        <div class="editorial-split contact-split-grid">
           <div>
             <span class="eyebrow">Personal Jewellery Concierge</span>
             <h2 class="section-title">Book a Private Showroom Appointment</h2>
-            <p class="section-subtitle" style="margin-bottom:24px;">Share whether you would like to view 22K bridal gold, IGI-certified diamonds, or 925 sterling silver pieces at our Rajkot showroom.</p>
+            <p class="section-subtitle" style="margin-bottom:24px;">Share whether you would like to view 22K bridal gold, IGI-certified diamonds, or 925 sterling silver pieces at our Rajkot showroom. Submitting sends your details directly on WhatsApp.</p>
             <form id="appointmentForm" style="display:flex; flex-direction:column; gap:16px;">
               <div class="form-grid">
                 <div class="field">
@@ -154,12 +154,29 @@
                 <textarea id="apptNotes" rows="3" placeholder="Share preferred time or specific design codes you'd like to inspect..."></textarea>
               </div>
               <div>
-                <button type="submit" class="btn btn-primary">Request Showroom Viewing</button>
+                <button type="submit" class="btn btn-primary">Send Request on WhatsApp</button>
               </div>
             </form>
           </div>
-          <div class="editorial-media">
-            <img src="assets/images/poster-silver-collection.jpg" alt="Model wearing R. D. Jewellers 925 sterling silver necklace and bracelet">
+          <div class="map-card" id="showroom-map">
+            <div class="map-card-header">
+              <span class="eyebrow">Google Maps Location</span>
+              <h3>R. D. Jewellers — Shashwat World</h3>
+              <p>Shop No. 1, Shiv Bhawani Chowk, Kothariya Main Road, Kothariya, Rajkot - 360004</p>
+            </div>
+            <div class="map-embed-wrap">
+              <iframe
+                src="https://maps.google.com/maps?q=Shashwat%20World%20The%20Commercial%20Space%2C%20Kothariya%20Main%20Road%2C%20Rajkot%2C%20Gujarat&amp;t=&amp;z=16&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+                title="R. D. Jewellers Showroom Location — Shashwat World, Kothariya Main Road, Rajkot"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <div class="map-card-footer">
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Shashwat+World+The+Commercial+Space+Kothariya+Main+Road+Rajkot+Gujarat" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Open in Google Maps →</a>
+              <a href="tel:9998403173" class="btn btn-outline btn-sm">Call +91 9998403173</a>
+            </div>
           </div>
         </div>
       </div>
@@ -183,10 +200,10 @@
           <p style="font-size: 0.82rem; color: rgba(250, 248, 245, 0.78); line-height: 1.6; margin-bottom: 10px;">
             <strong style="color: var(--gold-light);">SHASHWAT WORLD</strong>, The Commercial Space, Shop No. 1, Shiv Bhawani Chowk, Kothariya Main Road, Kothariya, Rajkot - 360004
           </p>
-          <p style="font-size: 0.84rem; color: var(--gold-light);">
-            Mihir V. Gadhiya: <a href="tel:9998403173" style="text-decoration: underline;">+91 9998403173</a> &bull;
-            Kalpesh R. Rangani: <a href="tel:9998403174" style="text-decoration: underline;">+91 9998403174</a>
-          </p>
+          <div class="footer-contact-list">
+            <span class="footer-contact-line">Mihir V. Gadhiya: <a href="tel:9998403173">+91 9998403173</a></span>
+            <span class="footer-contact-line">Kalpesh R. Rangani: <a href="tel:9998403174">+91 9998403174</a></span>
+          </div>
         </div>
         <div class="footer-col">
           <h4>Precious Metals</h4>
@@ -240,7 +257,31 @@
     }
     document.getElementById("appointmentForm").addEventListener("submit", (e) => {
       e.preventDefault();
-      RD_APP.showToast("Showroom viewing request received. Our Rajkot team will confirm your appointment.");
+      const name = document.getElementById("apptName").value.trim();
+      const phone = document.getElementById("apptPhone").value.trim();
+      const interest = document.getElementById("apptInterest").value;
+      const mode = document.getElementById("apptMode").value;
+      const notes = document.getElementById("apptNotes").value.trim();
+
+      const lines = [
+        "Hello R. D. Jewellers,",
+        "I would like to book a showroom appointment.",
+        "",
+        "Name: " + name,
+        "Phone / WhatsApp: " + phone,
+        "Metal Interest: " + interest,
+        "Viewing Mode: " + mode
+      ];
+      if (notes) {
+        lines.push("Design Reference / Preferred Date: " + notes);
+      }
+
+      const waUrl = "https://wa.me/919998403173?text=" + encodeURIComponent(lines.join("\n"));
+      RD_APP.showToast("Opening WhatsApp with your appointment request...");
+      const waWin = window.open(waUrl, "_blank", "noopener,noreferrer");
+      if (!waWin) {
+        window.location.href = waUrl;
+      }
       e.target.reset();
     });
   </script>
