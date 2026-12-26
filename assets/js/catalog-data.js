@@ -1,6 +1,6 @@
 /* ==========================================================================
    RD JEWELLERS — Brand Identity & Verified Jewellery Catalogue Data
-   All 83 verified ornament & silverware items across Men's Rings,
+   All 82 verified ornament & silverware items across Men's Rings,
    Kids' Pendants, Baby Hand Najariyas, Buti & Pendant Sets, Gold Pendants,
    Mangalsutras, Malas, Panjas, Ladies' Bracelets, Ladies' Bangles, and
    925 Sterling Silver Purses & Bridal Clutches.
@@ -2553,41 +2553,6 @@ window.RD_CATALOG = {
         "2.6 (60mm)"
       ],
       "description": "Feminine split-shank gold kada blending an engraved gold flower with a satin heart on a stone arc.",
-      "highlights": [
-        "Precision hinge clasp for comfortable oval wrist fit",
-        "BIS HUID Hallmarked Gold purity",
-        "Available for viewing at R. D. Jewellers, Rajkot"
-      ]
-    },
-    {
-      "id": "rd-lbg-09",
-      "sku": "LKG00114",
-      "collection": "ladies-bangles",
-      "name": "Dual-Curve Ruby-Medallion Gold Kada Bangle",
-      "metal": "gold",
-      "metalLabel": "Gold",
-      "purity": "22K & 18K BIS Gold",
-      "category": "Bangles & Bracelets",
-      "occasion": "Festive",
-      "badge": "Latest",
-      "isLatest": true,
-      "containFit": false,
-      "image": "New_imgs/ladies_bangles/LKG00114.webp",
-      "modelImage": "",
-      "modelPosition": "center center",
-      "weightGrams": "Showroom Verified",
-      "certification": "BIS HUID Hallmarked",
-      "craftStyle": "Crimson Rosette & Bypass Gold Curves",
-      "finishes": [
-        "22K Yellow Gold",
-        "18K Yellow Gold"
-      ],
-      "sizes": [
-        "2.2 (54mm)",
-        "2.4 (57mm)",
-        "2.6 (60mm)"
-      ],
-      "description": "Contemporary bypass-style oval gold kada centered with a bright crimson-ruby medallion.",
       "highlights": [
         "Precision hinge clasp for comfortable oval wrist fit",
         "BIS HUID Hallmarked Gold purity",
