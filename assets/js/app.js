@@ -43,15 +43,18 @@
     const hoverPos = modelFirst ? "object-position: center center;" : `object-position: ${modelPos};`;
     const hintText = modelFirst ? "Hover: Studio Detail" : "Hover: On Model";
 
+    const containClass = product.containFit ? " product-media--contain" : "";
+    const imgFitStyle = product.containFit ? " object-fit: contain;" : "";
+
     return `
       <article class="product-card" data-product-id="${product.id}">
-        <div class="product-media">
+        <div class="product-media${containClass}">
           <div class="product-badges">
             <span class="badge-pill ${product.metal}">${product.metalLabel}</span>
             ${product.badge ? `<span class="badge-pill">${product.badge}</span>` : ""}
           </div>
           <a href="product.html?id=${product.id}">
-            <img class="primary-img" style="${primaryPos}" src="${primarySrc}" alt="${product.name}" loading="lazy">
+            <img class="primary-img" style="${primaryPos}${imgFitStyle}" src="${primarySrc}" alt="${product.name}" loading="lazy">
             ${hasAlternate ? `<img class="model-hover" style="${hoverPos}" src="${hoverSrc}" alt="${product.name} alternate view" loading="lazy">` : ""}
           </a>
           ${hasAlternate ? `<span class="model-pill-hint">${hintText}</span>` : ""}
@@ -70,6 +73,10 @@
           <div class="product-craft-row">
             <span>${product.certification}</span>
             <a href="product.html?id=${product.id}" class="text-link" style="font-size:0.78rem;">Inspect Piece →</a>
+          </div>
+          <div class="product-mobile-actions">
+            <button type="button" class="btn btn-outline btn-sm" data-quick-view="${product.id}">Quick Preview</button>
+            <a href="product.html?id=${product.id}" class="btn btn-primary btn-sm">View Details</a>
           </div>
         </div>
       </article>
@@ -268,7 +275,11 @@
   function closeAllOverlays() {
     document.getElementById("drawerBackdrop")?.classList.remove("open");
     document.getElementById("mobileNavDrawer")?.classList.remove("open");
-    document.getElementById("quickViewModal")?.classList.remove("open");
+    const qvModal = document.getElementById("quickViewModal");
+    if (qvModal) {
+      qvModal.classList.remove("open");
+      qvModal.setAttribute("aria-hidden", "true");
+    }
     document.getElementById("filterSidebar")?.classList.remove("open");
     const filterTrigger = document.getElementById("openFiltersBtn");
     if (filterTrigger) filterTrigger.setAttribute("aria-expanded", "false");
@@ -283,12 +294,14 @@
     if (!p || !modal || !content) return;
 
     const hasAlternate = Boolean(p.modelImage && p.modelImage !== p.image);
+    const qvFit = p.containFit ? "contain" : "cover";
+    const qvBg = p.containFit ? "linear-gradient(180deg, #f7f1e5 0%, #eee4d2 100%)" : "var(--bg-warm)";
 
     content.innerHTML = `
       <div class="quickview-grid">
         <div>
-          <div style="border-radius:var(--radius-md); overflow:hidden; background:var(--bg-warm); aspect-ratio:1/1.05; margin-bottom:10px;">
-            <img id="qvMainImg" src="${p.image}" alt="${p.name}" style="width:100%; height:100%; object-fit:cover;">
+          <div style="border-radius:var(--radius-md); overflow:hidden; background:${qvBg}; aspect-ratio:1/1.05; margin-bottom:10px;">
+            <img id="qvMainImg" src="${p.image}" alt="${p.name}" style="width:100%; height:100%; object-fit:${qvFit};">
           </div>
           ${hasAlternate ? `
           <div style="display:flex; gap:8px;">
@@ -317,8 +330,8 @@
               ${p.sizes.map((s, i) => `<span class="option-chip ${i === 0 ? "active" : ""}">${s}</span>`).join("")}
             </div>
           </div>
-          <div style="display:flex; gap:10px; flex-wrap:wrap;">
-            <a href="contact.html?piece=${encodeURIComponent(p.name + " (" + p.sku + ")")}" class="btn btn-primary" style="flex:1;">Request Showroom Viewing</a>
+          <div class="qv-cta-row">
+            <a href="contact.html?piece=${encodeURIComponent(p.name + " (" + p.sku + ")")}" class="btn btn-primary">Request Showroom Viewing</a>
             <a href="product.html?id=${p.id}" class="btn btn-outline">Full Dossier</a>
           </div>
         </div>
@@ -327,6 +340,8 @@
 
     document.getElementById("drawerBackdrop")?.classList.add("open");
     modal.classList.add("open");
+    modal.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
 
     const mainImg = document.getElementById("qvMainImg");
     const btnStudio = document.getElementById("qvShowProduct");
@@ -334,12 +349,14 @@
 
     btnStudio?.addEventListener("click", () => {
       mainImg.src = p.image;
+      mainImg.style.objectFit = qvFit;
       mainImg.style.objectPosition = "center center";
       btnStudio.className = "btn btn-primary btn-sm";
       btnModel.className = "btn btn-outline btn-sm";
     });
     btnModel?.addEventListener("click", () => {
       mainImg.src = p.modelImage;
+      mainImg.style.objectFit = "cover";
       mainImg.style.objectPosition = getModelPosition(p);
       btnModel.className = "btn btn-primary btn-sm";
       btnStudio.className = "btn btn-outline btn-sm";
@@ -352,6 +369,12 @@
       document.getElementById("siteHeader")?.classList.toggle("scrolled", window.scrollY > 12);
     });
 
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        closeAllOverlays();
+      }
+    });
+
     document.addEventListener("click", (e) => {
       const target = e.target;
 
@@ -359,6 +382,7 @@
         closeAllOverlays();
         document.getElementById("drawerBackdrop")?.classList.add("open");
         document.getElementById("mobileNavDrawer")?.classList.add("open");
+        document.body.style.overflow = "hidden";
         return;
       }
       if (

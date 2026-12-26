@@ -1,880 +1,2878 @@
 /* ==========================================================================
-   RD JEWELLERS — Brand Identity & Jewellery Catalogue Data (Showcase Only)
+   RD JEWELLERS — Brand Identity & Verified Jewellery Catalogue Data
+   All 83 verified ornament & silverware items across Men's Rings,
+   Kids' Pendants, Baby Hand Najariyas, Buti & Pendant Sets, Gold Pendants,
+   Mangalsutras, Malas, Panjas, Ladies' Bracelets, Ladies' Bangles, and
+   925 Sterling Silver Purses & Bridal Clutches.
+   To enable "On Model" view on any item in the future, set `modelImage`.
    ========================================================================== */
 
 window.RD_CATALOG = {
-  brand: {
-    name: "R. D. JEWELLERS",
-    tagline: "Trust • Purity • Elegance — Gold, Silver & Diamond Jewellery",
-    quote: "Because Every Detail Deserves to Shine",
-    phone: "+91 9998403173",
-    secondaryPhone: "+91 9998403174",
-    contacts: [
-      { name: "Mihir V. Gadhiya", phone: "+91 9998403173", tel: "9998403173" },
-      { name: "Kalpesh R. Rangani", phone: "+91 9998403174", tel: "9998403174" }
+  "brand": {
+    "name": "R. D. JEWELLERS",
+    "tagline": "Trust • Purity • Elegance — Gold, Silver & Diamond Jewellery",
+    "quote": "Because Every Detail Deserves to Shine",
+    "phone": "+91 9998403173",
+    "secondaryPhone": "+91 9998403174",
+    "contacts": [
+      {
+        "name": "Mihir V. Gadhiya",
+        "phone": "+91 9998403173",
+        "tel": "9998403173"
+      },
+      {
+        "name": "Kalpesh R. Rangani",
+        "phone": "+91 9998403174",
+        "tel": "9998403174"
+      }
     ],
-    address: "Shashwat World, The Commercial Space, Shop No. 1, Shiv Bhawani Chowk, Kothariya Main Road, Kothariya, Rajkot - 360004"
+    "address": "Shashwat World, The Commercial Space, Shop No. 1, Shiv Bhawani Chowk, Kothariya Main Road, Kothariya, Rajkot - 360004"
   },
-
-  heroSlides: [
+  "products": [
     {
-      id: "parampara-bridal",
-      theme: "dark",
-      pill: "Parampara Bridal • 22K BIS 916 Gold",
-      title: "Sacred Heritage, Timeless Grace",
-      description:
-        "Complete 22K gold shadi trousseaus—sculpted temple chokers, layered rani haars, maang tikkas, jhumkas, and kadas crafted for the modern bride.",
-      image: "assets/images/hero-parampara-bridal.jpg",
-      primaryCta: { label: "Explore Bridal Gold", href: "catalogue.html?occasion=Bridal" },
-      secondaryCta: { label: "Custom Bridal Orders", href: "bespoke.html" }
-    },
-    {
-      id: "bridal-gold",
-      theme: "dark",
-      pill: "22K Gold • BIS 916 Hallmarked",
-      title: "Royal Rajwada Bridal Gold",
-      description:
-        "Hand-carved 22K temple chokers, heirloom haars, and filigree jhumkas sculpted by master goldsmiths for timeless bridal grandeur.",
-      image: "assets/images/hero-bridal-gold.jpg",
-      primaryCta: { label: "Explore 22K Gold", href: "catalogue.html?metal=gold" },
-      secondaryCta: { label: "Explore New & Latest", href: "catalogue.html?filter=latest" }
-    },
-    {
-      id: "certified-diamonds",
-      theme: "dark",
-      pill: "IGI & GIA Certified • Natural Solitaires",
-      title: "Brilliance That Speaks Forever",
-      description:
-        "EF-VVS natural diamonds set in 18K rose, white, and yellow gold. Every solitaire carries an independent laser-inscribed certification.",
-      image: "assets/images/hero-diamond-solitaire.jpg",
-      primaryCta: { label: "Explore Certified Diamonds", href: "catalogue.html?metal=diamond" },
-      secondaryCta: { label: "Discover Solitaires", href: "catalogue.html?metal=diamond&category=Rings" }
-    },
-    {
-      id: "everyday-silver",
-      theme: "light-theme",
-      pill: "Pure 925 Sterling Silver • Hypoallergenic",
-      title: "Everyday Silver, Effortless Glow",
-      description:
-        "Featherlight rhodium-plated and 18K rose-gold vermeil 925 silver chains, rings, and hoops crafted for modern daily elegance.",
-      image: "assets/images/hero-silver-everyday.jpg",
-      primaryCta: { label: "Explore 925 Silver", href: "catalogue.html?metal=silver" },
-      secondaryCta: { label: "Explore Men & Kids", href: "mens-kids.html" }
-    }
-  ],
-
-  categories: [
-    { name: "New & Latest", image: "assets/images/prod-gold-rani-haar.jpg", href: "catalogue.html?filter=latest" },
-    { name: "Necklaces", image: "assets/images/prod-diamond-necklace.jpg", href: "catalogue.html?category=Necklaces" },
-    { name: "Rings", image: "assets/images/prod-gold-ring.jpg", href: "catalogue.html?category=Rings" },
-    { name: "Earrings", image: "assets/images/prod-gold-chandbali.jpg", href: "catalogue.html?category=Earrings" },
-    { name: "Bangles & Bracelets", image: "assets/images/prod-gold-bridal-kangan.jpg", href: "catalogue.html?category=Bangles%20%26%20Bracelets" },
-    { name: "Men's Jewellery", image: "assets/images/prod-mens-gold-kada.jpg", href: "mens-kids.html#mens" },
-    { name: "Kids' Jewellery", image: "assets/images/prod-silver-bracelet.jpg", href: "mens-kids.html#kids" },
-    { name: "22K Gold", image: "assets/images/poster-gold-collection.jpg", href: "catalogue.html?metal=gold" },
-    { name: "925 Silver", image: "assets/images/poster-silver-collection.jpg", href: "catalogue.html?metal=silver" },
-    { name: "Certified Diamonds", image: "assets/images/bold-diamond-campaign.jpg", href: "catalogue.html?metal=diamond" },
-    { name: "Bridal Gold", image: "assets/images/model-gold-festive.jpg", href: "catalogue.html?occasion=Bridal" }
-  ],
-
-  products: [
-    {
-      id: "rd-gld-001",
-      sku: "RDG-NK-9161",
-      name: "Maharani Kundan & Filigree 22K Choker",
-      metal: "gold",
-      metalLabel: "Gold",
-      purity: "22K BIS 916 Gold",
-      category: "Necklaces",
-      occasion: "Bridal",
-      badge: "Bridal",
-      image: "assets/images/prod-gold-necklace.jpg",
-      modelImage: "assets/images/hero-bridal-gold.jpg",
-      modelPosition: "71% 14%",
-      weightGrams: "24.80 g",
-      certification: "BIS 916 HUID Hallmarked",
-      craftStyle: "Heritage Kundan & Granulation",
-      finishes: ["22K Yellow Gold", "22K Antique Matte Gold"],
-      sizes: ["16 Inches (Choker)", "18 Inches (Adjustable Dori)"],
-      description:
-        "A showstopping 22K BIS hallmarked heritage choker sculpted with temple-inspired granulation, delicate gold ghungroo drops, and an adjustable silk dori.",
-      highlights: [
-        "100% BIS 916 HUID Hallmarked 22K Gold",
-        "Handcrafted by master goldsmiths with timeless artistry",
-        "Balanced collar drape engineered for bridal ceremonies",
-        "Available for viewing at R. D. Jewellers Showroom, Rajkot"
-      ]
-    },
-    {
-      id: "rd-gld-002",
-      sku: "RDG-BG-9162",
-      name: "Surya Carved Heritage 22K Kada Pair",
-      metal: "gold",
-      metalLabel: "Gold",
-      purity: "22K BIS 916 Gold",
-      category: "Bangles & Bracelets",
-      occasion: "Festive",
-      badge: "Signature",
-      image: "assets/images/prod-gold-bangle.jpg",
-      modelImage: "assets/images/bold-gold-campaign.jpg",
-      modelPosition: "center 100%",
-      weightGrams: "19.60 g",
-      certification: "BIS 916 HUID Hallmarked",
-      craftStyle: "Hand-Chiseled Floral Lattice",
-      finishes: ["22K Yellow Gold", "22K Dual-Tone Polish"],
-      sizes: ["2.2 (54mm)", "2.4 (57mm)", "2.6 (60mm)", "2.8 (63mm)"],
-      description:
-        "Richly engraved floral-lattice 22K gold kadas featuring a discreet screw-clasp hinge for effortless wear on weddings and festive evenings.",
-      highlights: [
-        "Matched pair of 22K solid gold kadas",
-        "Concealed screw lock for comfortable sizing",
-        "BIS HUID stamped with official purity dossier"
-      ]
-    },
-    {
-      id: "rd-gld-003",
-      sku: "RDG-ER-9163",
-      name: "Noor Filigree Bell 22K Gold Jhumkas",
-      metal: "gold",
-      metalLabel: "Gold",
-      purity: "22K BIS 916 Gold",
-      category: "Earrings",
-      occasion: "Festive",
-      badge: "Heritage",
-      image: "assets/images/prod-gold-jhumka.jpg",
-      modelImage: "assets/images/model-earrings.jpg",
-      modelPosition: "center 18%",
-      weightGrams: "9.20 g",
-      certification: "BIS 916 HUID Hallmarked",
-      craftStyle: "Open-Work Jaali Filigree",
-      finishes: ["22K Yellow Gold"],
-      sizes: ["Standard Drop (38mm)"],
-      description:
-        "Lightweight hollow-filigree 22K gold jhumkas crowned with lotus motifs and fine freshwater pearl accents for graceful movement.",
-      highlights: [
-        "Featherlight comfort-fit post & screw back",
-        "Intricate open-work jaali filigree bell",
-        "Hand-strung pearl ghungroo border"
-      ]
-    },
-    {
-      id: "rd-gld-004",
-      sku: "RDG-NK-7504",
-      name: "Aanya Minimalist 18K Gold Everyday Chain",
-      metal: "gold",
-      metalLabel: "Gold",
-      purity: "18K BIS 750 Gold",
-      category: "Necklaces",
-      occasion: "Daily Wear",
-      badge: "Classic",
-      image: "assets/images/prod-gold-chain.jpg",
-      modelImage: "assets/images/bold-gold-campaign.jpg",
-      modelPosition: "center 22%",
-      weightGrams: "5.40 g",
-      certification: "BIS 750 HUID Hallmarked",
-      craftStyle: "Diamond-Cut Box Link",
-      finishes: ["18K Yellow Gold", "18K Rose Gold"],
-      sizes: ["16 Inches", "18 Inches"],
-      description:
-        "A whisper-fine diamond-cut 18K gold box-link chain crafted to catch natural light effortlessly—styled solo or layered with fine pendants.",
-      highlights: [
-        "Designed for seamless office-to-occasion wear",
-        "Diamond-cut links for luminous everyday shimmer",
-        "Precision lobster clasp with 1-inch extender"
-      ]
-    },
-    {
-      id: "rd-gld-005",
-      sku: "RDG-RG-9165",
-      name: "Aarav Sculpted Band 22K Gold Ring",
-      metal: "gold",
-      metalLabel: "Gold",
-      purity: "22K BIS 916 Gold",
-      category: "Rings",
-      occasion: "Daily Wear",
-      badge: "Modern",
-      image: "assets/images/prod-gold-sculpted-band.jpg",
-      modelImage: "assets/images/model-gold-band.jpg",
-      modelPosition: "center center",
-      weightGrams: "4.60 g",
-      certification: "BIS 916 HUID Hallmarked",
-      craftStyle: "Dome Mirror Polish",
-      finishes: ["22K Yellow Gold", "22K Brushed Satin Gold"],
-      sizes: ["10", "12", "14", "16", "18", "20"],
-      description:
-        "Comfort-fit everyday 22K gold band finished with a sculptural high-polish bevel for timeless personal styling.",
-      highlights: [
-        "Comfort-fit rounded inner band",
-        "Unisex timeless silhouette",
-        "Custom bespoke sizing available at our showroom"
-      ]
-    },
-    {
-      id: "rd-gld-006",
-      sku: "RDG-NK-9166",
-      name: "Parampara Multi-Strand Pearl & Kundan 22K Rani Haar",
-      metal: "gold",
-      metalLabel: "Gold",
-      purity: "22K BIS 916 Gold",
-      category: "Necklaces",
-      occasion: "Bridal",
-      badge: "Latest",
-      isLatest: true,
-      image: "assets/images/prod-gold-rani-haar.jpg",
-      modelImage: "assets/images/hero-parampara-bridal.jpg",
-      modelPosition: "69% 22%",
-      weightGrams: "46.50 g",
-      certification: "BIS 916 HUID Hallmarked",
-      craftStyle: "Temple & Kundan Multi-Strand",
-      finishes: ["22K Antique Gold", "22K Yellow Gold"],
-      sizes: ["24 Inches (Adjustable Silk Dori)", "26 Inches (Bridal Long)"],
-      description:
-        "A regal multi-strand 22K gold bridal rani haar combining hand-knotted basra-finish pearls, uncut kundan medallions, and a sculptural heritage pendant.",
-      highlights: [
-        "100% BIS 916 HUID Hallmarked 22K Gold",
-        "Designed to layer seamlessly beneath bridal chokers",
-        "Available for viewing at R. D. Jewellers Showroom, Rajkot"
-      ]
-    },
-    {
-      id: "rd-gld-007",
-      sku: "RDG-RG-9167",
-      name: "Padmavati Kundan & Filigree 22K Bridal Ring",
-      metal: "gold",
-      metalLabel: "Gold",
-      purity: "22K BIS 916 Gold",
-      category: "Rings",
-      occasion: "Bridal",
-      badge: "Latest",
-      isLatest: true,
-      image: "assets/images/prod-gold-ring.jpg",
-      modelImage: "assets/images/model-gold-bridal-ring.jpg",
-      modelPosition: "center center",
-      weightGrams: "7.40 g",
-      certification: "BIS 916 HUID Hallmarked",
-      craftStyle: "Royal Kundan & Rawa Filigree",
-      finishes: ["22K Antique Gold", "22K Yellow Gold"],
-      sizes: ["10", "12", "14", "16", "Adjustable"],
-      description:
-        "A statement royal bridal cocktail ring framed by delicate gold rawa granulation, uncut polki-style kundan petals, and subtle meenakari enamel.",
-      highlights: [
-        "Intricate heritage filigree gallery",
-        "Hand-set kundan halo with smooth comfort band",
-        "BIS 916 HUID certified purity"
-      ]
-    },
-    {
-      id: "rd-gld-008",
-      sku: "RDG-ER-9168",
-      name: "Noor-e-Jahan Kundan & Pearl 22K Bridal Chandbalis",
-      metal: "gold",
-      metalLabel: "Gold",
-      purity: "22K BIS 916 Gold",
-      category: "Earrings",
-      occasion: "Bridal",
-      badge: "Latest",
-      isLatest: true,
-      image: "assets/images/prod-gold-chandbali.jpg",
-      modelImage: "assets/images/model-gold-festive.jpg",
-      weightGrams: "16.80 g",
-      certification: "BIS 916 HUID Hallmarked",
-      craftStyle: "Crescent Kundan & Pearl Cluster",
-      finishes: ["22K Antique Gold", "22K Yellow Gold"],
-      sizes: ["Bridal Drop (52mm)"],
-      description:
-        "Crescent-shaped 22K gold bridal chandbalis detailed with symmetrical floral kundan leaves and shimmering pearl cluster fringes.",
-      highlights: [
-        "Balanced ear-post with comfortable support chain loop",
-        "Hand-strung pearl ghungroo border",
-        "Pairs naturally with Parampara & Maharani necklaces"
-      ]
-    },
-    {
-      id: "rd-gld-009",
-      sku: "RDG-BG-9169",
-      name: "Meenakari & Kundan 22K Bridal Kangan Set",
-      metal: "gold",
-      metalLabel: "Gold",
-      purity: "22K BIS 916 Gold",
-      category: "Bangles & Bracelets",
-      occasion: "Bridal",
-      badge: "Latest",
-      isLatest: true,
-      image: "assets/images/prod-gold-bridal-kangan.jpg",
-      modelImage: "assets/images/model-gold-bridal-kangan.jpg",
-      modelPosition: "center center",
-      weightGrams: "38.20 g",
-      certification: "BIS 916 HUID Hallmarked",
-      craftStyle: "Kundan & Crimson-Emerald Meenakari",
-      finishes: ["22K Heritage Gold"],
-      sizes: ["2.2 (54mm)", "2.4 (57mm)", "2.6 (60mm)"],
-      description:
-        "A matched pair of wide bridal 22K gold kangans encrusted with multi-row kundan stones and hand-painted crimson-and-emerald floral meenakari edges.",
-      highlights: [
-        "Matched bridal pair with concealed screw clasp",
-        "Hand-enamelled meenakari rim detailing",
-        "BIS 916 HUID certified 22K gold"
-      ]
-    },
-
-    /* ---- CERTIFIED DIAMOND COLLECTION ---- */
-    {
-      id: "rd-dia-001",
-      sku: "RDD-RG-1801",
-      name: "Elysia 0.75ct Solitaire Cathedral Diamond Ring",
-      metal: "diamond",
-      metalLabel: "Diamond",
-      purity: "18K Gold • IGI EF-VVS Diamond",
-      category: "Rings",
-      occasion: "Bridal",
-      badge: "Certified",
-      image: "assets/images/prod-diamond-ring.jpg",
-      modelImage: "assets/images/model-diamond-solitaire-ring.jpg",
-      modelPosition: "center center",
-      weightGrams: "3.90 g (0.75 ct)",
-      certification: "IGI & BIS 750 Certified",
-      craftStyle: "4-Prong Cathedral Solitaire",
-      finishes: ["18K White Gold", "18K Rose Gold", "18K Yellow Gold"],
-      sizes: ["9", "10", "12", "14", "16"],
-      description:
-        "An iconic four-prong cathedral solitaire cradling a conflict-free 0.75ct EF-VVS round brilliant diamond, enhanced by micro-pavé gallery sparkle.",
-      highlights: [
-        "IGI & GIA laser-inscribed natural solitaire",
-        "Ideal Hearts & Arrows symmetry cut",
-        "Bespoke inner-band monogram engraving available"
-      ]
-    },
-    {
-      id: "rd-dia-002",
-      sku: "RDD-NK-1802",
-      name: "Lumiere Riviere Diamond Halo Necklace",
-      metal: "diamond",
-      metalLabel: "Diamond",
-      purity: "18K Gold • IGI EF-VVS Diamonds",
-      category: "Necklaces",
-      occasion: "Bridal",
-      badge: "Bridal",
-      image: "assets/images/prod-diamond-necklace.jpg",
-      modelImage: "assets/images/bold-diamond-campaign.jpg",
-      weightGrams: "11.40 g (1.45 ct)",
-      certification: "IGI Certified Natural Diamonds",
-      craftStyle: "Graduated Articulated Riviere",
-      finishes: ["18K White Gold", "18K Yellow Gold"],
-      sizes: ["16 Inches", "17.5 Inches"],
-      description:
-        "Graduated brilliance crafted with 48 individually matched natural diamonds set in fluid articulated 18K gold links that rest seamlessly on the collarbone.",
-      highlights: [
-        "1.45 total carat weight EF-VVS natural diamonds",
-        "Double-safety architectural box clasp",
-        "Zero-flip articulated link engineering"
-      ]
-    },
-    {
-      id: "rd-dia-003",
-      sku: "RDD-ER-1803",
-      name: "Celeste Halo Diamond Drop Earrings",
-      metal: "diamond",
-      metalLabel: "Diamond",
-      purity: "18K Gold • IGI GH-VS Diamonds",
-      category: "Earrings",
-      occasion: "Festive",
-      badge: "Signature",
-      image: "assets/images/prod-diamond-earrings.jpg",
-      modelImage: "assets/images/poster-diamond-collection.jpg",
-      modelPosition: "center 8%",
-      weightGrams: "4.10 g (0.52 ct)",
-      certification: "IGI & BIS 750 Certified",
-      craftStyle: "Articulated Halo Drop",
-      finishes: ["18K White Gold", "18K Rose Gold"],
-      sizes: ["24mm Drop"],
-      description:
-        "Suspended circular diamond halos that catch every flicker of light from evening receptions to milestone celebrations.",
-      highlights: [
-        "0.52 ct total diamond weight with IGI dossier",
-        "Articulated drop for graceful movement",
-        "Comfort-balanced pavé huggie lock"
-      ]
-    },
-    {
-      id: "rd-dia-004",
-      sku: "RDD-BG-1804",
-      name: "Astra Flexible Diamond Tennis Bracelet",
-      metal: "diamond",
-      metalLabel: "Diamond",
-      purity: "18K Gold • IGI EF-VVS Diamonds",
-      category: "Bangles & Bracelets",
-      occasion: "Gifting",
-      badge: "Certified",
-      image: "assets/images/prod-diamond-bracelet.jpg",
-      modelImage: "assets/images/model-bangles.jpg",
-      modelPosition: "center center",
-      weightGrams: "7.80 g (1.05 ct)",
-      certification: "IGI & BIS 750 Certified",
-      craftStyle: "Low-Profile Four-Prong Line",
-      finishes: ["18K White Gold", "18K Rose Gold", "18K Yellow Gold"],
-      sizes: ["6.5 Inches", "7.0 Inches"],
-      description:
-        "A supple ribbon of round brilliant diamonds set low in smooth four-prong baskets so it never snags on silk or knitwear.",
-      highlights: [
-        "1.05 ct continuous diamond brilliance",
-        "Snag-free low-profile gallery setting",
-        "Complimentary prong inspection at our Rajkot showroom"
-      ]
-    },
-    {
-      id: "rd-dia-005",
-      sku: "RDD-NK-1805",
-      name: "Solis Floating Solitaire Diamond Pendant",
-      metal: "diamond",
-      metalLabel: "Diamond",
-      purity: "18K Gold • IGI EF-VVS Diamond",
-      category: "Necklaces",
-      occasion: "Daily Wear",
-      badge: "Signature",
-      image: "assets/images/prod-diamond-solitaire-pendant.jpg",
-      modelImage: "assets/images/model-necklaces.jpg",
-      modelPosition: "center center",
-      weightGrams: "2.45 g (0.30 ct)",
-      certification: "IGI & BIS 750 Certified",
-      craftStyle: "Minimalist Floating Bail",
-      finishes: ["18K Rose Gold", "18K White Gold", "18K Yellow Gold"],
-      sizes: ["16 Inches", "18 Inches"],
-      description:
-        "A minimalist floating 0.30ct solitaire pendant suspended on a whisper-fine 18K gold cable chain—made to wear every single day.",
-      highlights: [
-        "0.30 ct certified natural diamond",
-        "Classic milestone heirloom design",
-        "Includes official IGI authenticity card"
-      ]
-    },
-    {
-      id: "rd-dia-006",
-      sku: "RDD-RG-1806",
-      name: "Vanya Baguette & Round Diamond Eternity Band",
-      metal: "diamond",
-      metalLabel: "Diamond",
-      purity: "18K Gold • IGI EF-VVS Diamonds",
-      category: "Rings",
-      occasion: "Festive",
-      badge: "Latest",
-      isLatest: true,
-      image: "assets/images/prod-diamond-eternity-ring.jpg",
-      modelImage: "assets/images/model-diamond-eternity-ring.jpg",
-      modelPosition: "center center",
-      weightGrams: "3.60 g (1.20 ct)",
-      certification: "IGI & BIS 750 Certified",
-      craftStyle: "Alternating Baguette & Round Pavé",
-      finishes: ["18K White Gold", "18K Yellow Gold", "18K Rose Gold"],
-      sizes: ["9", "10", "12", "14", "16"],
-      description:
-        "An architectural full-circle eternity ring alternating emerald-cut baguettes with brilliant round diamonds in low-profile shared prongs.",
-      highlights: [
-        "1.20 ct natural EF-VVS calibrated diamonds",
-        "Smooth inner comfort bevel for stacking or solo wear",
-        "Includes official IGI & BIS 750 certification"
-      ]
-    },
-
-    /* ---- 925 STERLING SILVER COLLECTION ---- */
-    {
-      id: "rd-slv-001",
-      sku: "RDS-NK-9251",
-      name: "Amara Rose-Gold Infinity Solitaire Pendant",
-      metal: "silver",
-      metalLabel: "Silver",
-      purity: "925 Sterling Silver • 18K Rose Vermeil",
-      category: "Necklaces",
-      occasion: "Gifting",
-      badge: "Signature",
-      image: "assets/images/prod-silver-pendant.jpg",
-      modelImage: "assets/images/model-silver-infinity-pendant.jpg",
-      modelPosition: "center center",
-      weightGrams: "4.20 g",
-      certification: "925 Sterling Silver Stamped",
-      craftStyle: "18K Rose-Gold Vermeil",
-      finishes: ["18K Rose Gold Plated", "Rhodium Silver"],
-      sizes: ["16 Inches + 2 Inch Extender"],
-      description:
-        "Inspired by modern minimalism—an intertwined infinity loop embracing an AAA+ cubic zirconia stone in anti-tarnish 925 sterling silver.",
-      highlights: [
-        "Hallmarked 925 Sterling Silver with purity stamp",
-        "Anti-tarnish e-coating, gentle on sensitive skin",
-        "Balanced dainty chain drape for everyday layering"
-      ]
-    },
-    {
-      id: "rd-slv-002",
-      sku: "RDS-RG-9252",
-      name: "Luna Stackable 925 Silver Band Trio",
-      metal: "silver",
-      metalLabel: "Silver",
-      purity: "925 Sterling Silver • Rhodium Finish",
-      category: "Rings",
-      occasion: "Daily Wear",
-      badge: "Modern",
-      image: "assets/images/prod-silver-ring.jpg",
-      modelImage: "assets/images/hero-silver-everyday.jpg",
-      modelPosition: "74% 12%",
-      weightGrams: "3.10 g",
-      certification: "925 Sterling Silver Stamped",
-      craftStyle: "Mirror Rhodium Stack",
-      finishes: ["Rhodium Silver", "18K Gold Vermeil"],
-      sizes: ["Adjustable (Fits US 5–8)", "Fixed Size 12", "Fixed Size 14"],
-      description:
-        "Sleek stackable 925 sterling silver rings finished with radiant rhodium sheen—wear solo for quiet polish or stacked across fingers.",
-      highlights: [
-        "Pure 925 sterling silver (92.5% silver)",
-        "Nickel-free & hypoallergenic rhodium finish",
-        "Available in micro-adjustable or fixed sizes"
-      ]
-    },
-    {
-      id: "rd-slv-003",
-      sku: "RDS-BG-9253",
-      name: "Serene Clover & Starlight Silver Bracelet",
-      metal: "silver",
-      metalLabel: "Silver",
-      purity: "925 Sterling Silver • Rhodium Finish",
-      category: "Bangles & Bracelets",
-      occasion: "Gifting",
-      badge: "New",
-      image: "assets/images/prod-silver-bracelet.jpg",
-      modelImage: "assets/images/poster-silver-collection.jpg",
-      modelPosition: "center 92%",
-      weightGrams: "5.40 g",
-      certification: "925 Sterling Silver Stamped",
-      craftStyle: "Station Charm Chain",
-      finishes: ["Rhodium Silver", "Rose Gold Vermeil"],
-      sizes: ["6.5 Inches + 1 Inch Extender"],
-      description:
-        "Fine cable chain accented with geometric mirror-cut stations and delicate charms for effortless wrist layering.",
-      highlights: [
-        "Tarnish-resistant 2-micron rhodium plating",
-        "Precision geometric diamond-cut stations",
-        "Signature R. D. Jewellers presentation case"
-      ]
-    },
-    {
-      id: "rd-slv-004",
-      sku: "RDS-ER-9254",
-      name: "Aria Sculpted Huggie 925 Silver Hoops",
-      metal: "silver",
-      metalLabel: "Silver",
-      purity: "925 Sterling Silver • Rhodium Finish",
-      category: "Earrings",
-      occasion: "Daily Wear",
-      badge: "Signature",
-      image: "assets/images/prod-silver-hoops.jpg",
-      modelImage: "assets/images/hero-silver-everyday.jpg",
-      modelPosition: "74% 12%",
-      weightGrams: "3.45 g",
-      certification: "925 Sterling Silver Stamped",
-      craftStyle: "Hinged High-Polish Hoop",
-      finishes: ["Rhodium Silver", "18K Gold Plated Silver"],
-      sizes: ["14mm Huggie", "18mm Everyday Hoop"],
-      description:
-        "Weightless hinged huggie hoops crafted in solid 925 sterling silver that click shut seamlessly for all-day comfort.",
-      highlights: [
-        "Click-clasp hinged closure—no separate backings",
-        "Featherlight 3.45g balanced pair",
-        "Anti-tarnish protective seal"
-      ]
-    },
-    {
-      id: "rd-slv-005",
-      sku: "RDS-NK-9255",
-      name: "Tara Layered Starlight 925 Silver Necklace",
-      metal: "silver",
-      metalLabel: "Silver",
-      purity: "925 Sterling Silver • Rhodium Finish",
-      category: "Necklaces",
-      occasion: "Daily Wear",
-      badge: "Modern",
-      image: "assets/images/prod-silver-anklet.jpg",
-      modelImage: "assets/images/hero-silver-everyday.jpg",
-      modelPosition: "74% 12%",
-      weightGrams: "4.80 g",
-      certification: "925 Sterling Silver Stamped",
-      craftStyle: "Dual-Strand Solitaire Drop",
-      finishes: ["Rhodium Silver"],
-      sizes: ["16 + 18 Inches Layered Set"],
-      description:
-        "Dual-strand 925 sterling silver necklace accented with twin solitaire drops for effortless everyday layering.",
-      highlights: [
-        "Pre-layered two-chain design prevents tangling",
-        "Includes 925 Silver purity hallmark",
-        "Adjustable extender fits every neckline"
-      ]
-    },
-    {
-      id: "rd-slv-006",
-      sku: "RDS-ER-9256",
-      name: "Kavya Carved Floral 925 Silver Filigree Jhumkas",
-      metal: "silver",
-      metalLabel: "Silver",
-      purity: "925 Sterling Silver • Antique Finish",
-      category: "Earrings",
-      occasion: "Festive",
-      badge: "Latest",
-      isLatest: true,
-      image: "assets/images/prod-silver-jhumka.jpg",
-      modelImage: "assets/images/model-silver-modern.jpg",
-      weightGrams: "8.90 g",
-      certification: "925 Sterling Silver Stamped",
-      craftStyle: "Oxidised Floral Bell Filigree",
-      finishes: ["Antique Oxidised Silver", "Bright Rhodium Silver"],
-      sizes: ["36mm Traditional Drop"],
-      description:
-        "Hand-carved 925 sterling silver bell jhumkas featuring floral jaali domes and delicate silver ghungroo droplets for festive and everyday traditional wear.",
-      highlights: [
-        "Hallmarked 92.5% pure sterling silver",
-        "Featherlight hollow-dome artistry",
-        "Hypoallergenic sterling silver posts"
-      ]
-    },
-
-    /* ---- MEN'S & KIDS' JEWELLERY ---- */
-    {
-      id: "rd-men-001",
-      sku: "RDM-BG-9161",
-      name: "Rudra 22K Gold Royal Curb Chain & Carved Kada",
-      metal: "gold",
-      metalLabel: "Gold",
-      purity: "22K BIS 916 Gold",
-      category: "Men's Jewellery",
-      occasion: "Daily Wear",
-      badge: "Latest",
-      isLatest: true,
-      image: "assets/images/prod-mens-gold-kada.jpg",
-      modelImage: "assets/images/model-mens-gold-kada.jpg",
-      modelPosition: "center 22%",
-      weightGrams: "28.50 g",
-      certification: "BIS 916 HUID Hallmarked",
-      craftStyle: "Solid Curb Link & Engraved Kada",
-      finishes: ["22K Yellow Gold", "22K Satin Matte Gold"],
-      sizes: ["20–22 Inch Chain", "2.6–2.10 Men's Kada"],
-      description:
-        "Bold everyday essentials for men—solid 22K gold diamond-cut curb chain paired with a heritage geometric engraved gold kada.",
-      highlights: [
-        "100% BIS 916 HUID Hallmarked 22K Gold",
-        "Heavy-gauge comfort edges for daily wear",
-        "Custom length and wrist sizing at our Rajkot showroom"
-      ]
-    },
-    {
-      id: "rd-men-002",
-      sku: "RDM-RG-0002",
-      name: "Om Heritage Enamel & Stone 22K Men's Ring",
-      metal: "gold",
-      metalLabel: "Gold",
-      purity: "22K BIS 916 Gold",
-      category: "Men's Jewellery",
-      subCategory: "Rings",
-      occasion: "Festive",
-      badge: "Latest",
-      isLatest: true,
-      image: "New_imgs/Male_rings/02.jpg",
-      modelImage: "New_imgs/Male_rings/02.jpg",
-      modelPosition: "center center",
-      weightGrams: "Showroom Verified",
-      certification: "BIS 916 HUID Hallmarked",
-      craftStyle: "Sculpted Om, Enamel & Lattice Trim",
-      finishes: ["22K Yellow Gold & Enamel"],
-      sizes: ["18", "20", "22", "24", "Custom Sizing"],
-      description:
-        "A signature devotional men's gold ring showcasing a sculpted Om motif inside twin stone arcs, framed by bold dark enamel panels and lattice trim.",
-      highlights: [
+      "id": "rd-men-002",
+      "sku": "RDM-RG-0002",
+      "collection": "male-rings",
+      "name": "Om Heritage Enamel & Stone 22K Men's Ring",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K BIS 916 Gold",
+      "category": "Men's Jewellery",
+      "subCategory": "Rings",
+      "occasion": "Festive",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/Male_rings/02.jpg",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS 916 HUID Hallmarked",
+      "craftStyle": "Sculpted Om, Enamel & Lattice Trim",
+      "finishes": [
+        "22K Yellow Gold & Enamel"
+      ],
+      "sizes": [
+        "18",
+        "20",
+        "22",
+        "24",
+        "Custom Sizing"
+      ],
+      "description": "A signature devotional men's gold ring showcasing a sculpted Om motif inside twin stone arcs, framed by bold dark enamel panels and lattice trim.",
+      "highlights": [
         "100% BIS 916 HUID Hallmarked 22K Gold",
         "Real showroom piece photographed at R. D. Jewellers",
         "Custom ring sizing available at our Rajkot showroom"
       ]
     },
     {
-      id: "rd-men-003",
-      sku: "RDM-RG-0003",
-      name: "Rajwada Triple-Row Pavé 22K Men's Signet Ring",
-      metal: "gold",
-      metalLabel: "Gold",
-      purity: "22K BIS 916 Gold",
-      category: "Men's Jewellery",
-      subCategory: "Rings",
-      occasion: "Daily Wear",
-      badge: "Latest",
-      isLatest: true,
-      image: "New_imgs/Male_rings/03.jpg",
-      modelImage: "New_imgs/Male_rings/03.jpg",
-      modelPosition: "center center",
-      weightGrams: "Showroom Verified",
-      certification: "BIS 916 HUID Hallmarked",
-      craftStyle: "Triple-Row Pavé & Textured Shank",
-      finishes: ["22K Yellow Gold"],
-      sizes: ["18", "20", "22", "24", "Custom Sizing"],
-      description:
-        "An architectural rectangular 22K gold men's ring detailed with a triple-row central stone panel, twin accent channels, and textured gold shoulders.",
-      highlights: [
+      "id": "rd-men-003",
+      "sku": "RDM-RG-0003",
+      "collection": "male-rings",
+      "name": "Rajwada Triple-Row Pavé 22K Men's Signet Ring",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K BIS 916 Gold",
+      "category": "Men's Jewellery",
+      "subCategory": "Rings",
+      "occasion": "Daily Wear",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/Male_rings/03.jpg",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS 916 HUID Hallmarked",
+      "craftStyle": "Triple-Row Pavé & Textured Shank",
+      "finishes": [
+        "22K Yellow Gold"
+      ],
+      "sizes": [
+        "18",
+        "20",
+        "22",
+        "24",
+        "Custom Sizing"
+      ],
+      "description": "An architectural rectangular 22K gold men's ring detailed with a triple-row central stone panel, twin accent channels, and textured gold shoulders.",
+      "highlights": [
         "100% BIS 916 HUID Hallmarked 22K Gold",
         "Real showroom piece photographed at R. D. Jewellers",
         "Comfort-fit shank engineered for daily wear"
       ]
     },
     {
-      id: "rd-men-004",
-      sku: "RDM-RG-0008",
-      name: "Shakti Chevron-Engraved 22K Men's Ring",
-      metal: "gold",
-      metalLabel: "Gold",
-      purity: "22K BIS 916 Gold",
-      category: "Men's Jewellery",
-      subCategory: "Rings",
-      occasion: "Daily Wear",
-      badge: "Latest",
-      isLatest: true,
-      image: "New_imgs/Male_rings/08.jpg",
-      modelImage: "New_imgs/Male_rings/08.jpg",
-      modelPosition: "center center",
-      weightGrams: "Showroom Verified",
-      certification: "BIS 916 HUID Hallmarked",
-      craftStyle: "Chevron Satin Plate & Twin Borders",
-      finishes: ["22K Satin & Polish Gold"],
-      sizes: ["18", "20", "22", "24", "Custom Sizing"],
-      description:
-        "Satin-finished central gold plate carved with concentric diamond-chevron lines, framed top and bottom by twin stone borders.",
-      highlights: [
+      "id": "rd-men-004",
+      "sku": "RDM-RG-0008",
+      "collection": "male-rings",
+      "name": "Shakti Chevron-Engraved 22K Men's Ring",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K BIS 916 Gold",
+      "category": "Men's Jewellery",
+      "subCategory": "Rings",
+      "occasion": "Daily Wear",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/Male_rings/08.jpg",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS 916 HUID Hallmarked",
+      "craftStyle": "Chevron Satin Plate & Twin Borders",
+      "finishes": [
+        "22K Satin & Polish Gold"
+      ],
+      "sizes": [
+        "18",
+        "20",
+        "22",
+        "24",
+        "Custom Sizing"
+      ],
+      "description": "Satin-finished central gold plate carved with concentric diamond-chevron lines, framed top and bottom by twin stone borders.",
+      "highlights": [
         "100% BIS 916 HUID Hallmarked 22K Gold",
         "Real showroom piece photographed at R. D. Jewellers",
         "Durable solid gold band with crisp edge bevels"
       ]
     },
     {
-      id: "rd-men-005",
-      sku: "RDM-RG-0009",
-      name: "Veer Diagonal Band 22K Men's Ring",
-      metal: "gold",
-      metalLabel: "Gold",
-      purity: "22K BIS 916 Gold",
-      category: "Men's Jewellery",
-      subCategory: "Rings",
-      occasion: "Gifting",
-      badge: "Latest",
-      isLatest: true,
-      image: "New_imgs/Male_rings/09.jpg",
-      modelImage: "New_imgs/Male_rings/09.jpg",
-      modelPosition: "center center",
-      weightGrams: "Showroom Verified",
-      certification: "BIS 916 HUID Hallmarked",
-      craftStyle: "Diagonal Stone Strip & Black Enamel",
-      finishes: ["22K Brushed Gold & Black Accent"],
-      sizes: ["18", "20", "22", "24", "Custom Sizing"],
-      description:
-        "A contemporary brushed 22K gold men's ring crossed by a diagonal double-row stone band, crisp black triangle accents, and engraved side shoulders.",
-      highlights: [
+      "id": "rd-men-005",
+      "sku": "RDM-RG-0009",
+      "collection": "male-rings",
+      "name": "Veer Diagonal Band 22K Men's Ring",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K BIS 916 Gold",
+      "category": "Men's Jewellery",
+      "subCategory": "Rings",
+      "occasion": "Gifting",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/Male_rings/09.jpg",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS 916 HUID Hallmarked",
+      "craftStyle": "Diagonal Stone Strip & Black Enamel",
+      "finishes": [
+        "22K Brushed Gold & Black Accent"
+      ],
+      "sizes": [
+        "18",
+        "20",
+        "22",
+        "24",
+        "Custom Sizing"
+      ],
+      "description": "A contemporary brushed 22K gold men's ring crossed by a diagonal double-row stone band, crisp black triangle accents, and engraved side shoulders.",
+      "highlights": [
         "100% BIS 916 HUID Hallmarked 22K Gold",
         "Real showroom piece photographed at R. D. Jewellers",
         "Custom ring sizing available at our Rajkot showroom"
       ]
     },
     {
-      id: "rd-men-006",
-      sku: "RDM-RG-0010",
-      name: "Surya Vertical Crest 22K Men's Signet Ring",
-      metal: "gold",
-      metalLabel: "Gold",
-      purity: "22K BIS 916 Gold",
-      category: "Men's Jewellery",
-      subCategory: "Rings",
-      occasion: "Festive",
-      badge: "Latest",
-      isLatest: true,
-      image: "New_imgs/Male_rings/10.jpg",
-      modelImage: "New_imgs/Male_rings/10.jpg",
-      modelPosition: "center center",
-      weightGrams: "Showroom Verified",
-      certification: "BIS 916 HUID Hallmarked",
-      craftStyle: "Stepped Vertical Plate & Fluted Shank",
-      finishes: ["22K Yellow Gold"],
-      sizes: ["18", "20", "22", "24", "Custom Sizing"],
-      description:
-        "A bold stepped vertical-plate 22K gold signet ring anchored by a triple-row central stone column, twin side stone strips, and carved shoulders.",
-      highlights: [
+      "id": "rd-men-006",
+      "sku": "RDM-RG-0010",
+      "collection": "male-rings",
+      "name": "Surya Vertical Crest 22K Men's Signet Ring",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K BIS 916 Gold",
+      "category": "Men's Jewellery",
+      "subCategory": "Rings",
+      "occasion": "Festive",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/Male_rings/10.jpg",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS 916 HUID Hallmarked",
+      "craftStyle": "Stepped Vertical Plate & Fluted Shank",
+      "finishes": [
+        "22K Yellow Gold"
+      ],
+      "sizes": [
+        "18",
+        "20",
+        "22",
+        "24",
+        "Custom Sizing"
+      ],
+      "description": "A bold stepped vertical-plate 22K gold signet ring anchored by a triple-row central stone column, twin side stone strips, and carved shoulders.",
+      "highlights": [
         "100% BIS 916 HUID Hallmarked 22K Gold",
         "Real showroom piece photographed at R. D. Jewellers",
         "Available for viewing at R. D. Jewellers Showroom, Rajkot"
       ]
     },
     {
-      id: "rd-kid-001",
-      sku: "RDK-SL-9251",
-      name: "Little Starlight 925 Silver Kids' Charm Bracelet",
-      metal: "silver",
-      metalLabel: "Silver",
-      purity: "925 Sterling Silver • Hypoallergenic",
-      category: "Kids' Jewellery",
-      occasion: "Gifting",
-      badge: "Latest",
-      isLatest: true,
-      image: "assets/images/prod-silver-bracelet.jpg",
-      modelImage: "assets/images/poster-silver-collection.jpg",
-      modelPosition: "center 92%",
-      weightGrams: "3.80 g",
-      certification: "925 Sterling Silver Stamped",
-      craftStyle: "Smooth Rounded Safety Link",
-      finishes: ["Bright Rhodium Silver", "18K Rose Vermeil"],
-      sizes: ["4.5 Inches (Infant)", "5.5 Inches (Kids)"],
-      description:
-        "Gentle, nickel-free 925 sterling silver charm bracelet with smooth rounded edges crafted specifically for babies and young children.",
-      highlights: [
-        "Hypoallergenic 925 sterling silver—safe for sensitive skin",
-        "Smooth snag-free clasp with adjustable sizing rings",
-        "Ideal for naming ceremonies, birthdays & gifting"
+      "id": "rd-kid-001",
+      "sku": "RDK-PD-0001",
+      "collection": "kids-pendants",
+      "name": "Trishul & Tilak Temple Arch Gold Kids' Pendant",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Kids' Jewellery",
+      "subCategory": "Necklaces",
+      "occasion": "Gifting",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/kids_pendant/1.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Temple Arch & Micro Stone Base",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "Kids' Pendant (Standard Bail)"
+      ],
+      "description": "A protective devotional gold kids' pendant framed as a miniature temple arch with sculpted Trishul-and-Tilak detail and a delicate stone border.",
+      "highlights": [
+        "BIS HUID Hallmarked Gold",
+        "Smooth rounded edges safe for kids",
+        "Pairs cleanly with toddler and kids' chains"
       ]
     },
     {
-      id: "rd-kid-002",
-      sku: "RDK-GL-7502",
-      name: "Aarohi Kids' Featherlight 18K Gold Chain",
-      metal: "gold",
-      metalLabel: "Gold",
-      purity: "18K BIS 750 Gold",
-      category: "Kids' Jewellery",
-      occasion: "Daily Wear",
-      badge: "New",
-      isLatest: true,
-      image: "assets/images/prod-gold-chain.jpg",
-      modelImage: "assets/images/prod-gold-mangalsutra.jpg",
-      modelPosition: "center center",
-      weightGrams: "3.20 g",
-      certification: "BIS 750 HUID Hallmarked",
-      craftStyle: "Smooth Rounded Box Link",
-      finishes: ["18K Yellow Gold"],
-      sizes: ["13 Inches (Toddler)", "14.5 Inches (Kids)"],
-      description:
-        "A soft, silky-smooth 18K BIS hallmarked gold chain designed to rest comfortably on delicate skin—styled solo or with tiny kids' charms.",
-      highlights: [
-        "BIS 750 HUID Hallmarked child-safe finish",
-        "Smooth rounded box links that do not pull hair",
-        "Available in custom toddler and kids' lengths"
+      "id": "rd-kid-002",
+      "sku": "RDK-PD-0002",
+      "collection": "kids-pendants",
+      "name": "Auspicious Om Floral Corner Gold Kids' Pendant",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Kids' Jewellery",
+      "subCategory": "Necklaces",
+      "occasion": "Gifting",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/kids_pendant/2.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Square Cut-Out Om & Stone Corner",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "Kids' Pendant (Standard Bail)"
+      ],
+      "description": "An auspicious square gold kids' pendant centering a raised Om emblem framed by corner stone work and miniature floral accents.",
+      "highlights": [
+        "BIS HUID Hallmarked Gold",
+        "Lightweight child-safe profile",
+        "Ideal gift for naming ceremonies and birthdays"
+      ]
+    },
+    {
+      "id": "rd-kid-003",
+      "sku": "RDK-PD-0003",
+      "collection": "kids-pendants",
+      "name": "Jaali Lattice Sacred Om Gold Kids' Pendant",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Kids' Jewellery",
+      "subCategory": "Necklaces",
+      "occasion": "Daily Wear",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/kids_pendant/3.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Open-Work Jaali & Twin Stone Trim",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "Kids' Pendant (Standard Bail)"
+      ],
+      "description": "Delicate open-work jaali lattice cradling a sacred Om centerpiece, finished with luminous top and bottom stone channels.",
+      "highlights": [
+        "BIS HUID Hallmarked Gold",
+        "Featherlight everyday comfort for children",
+        "Smooth polished bail fits gold or silk cords"
+      ]
+    },
+    {
+      "id": "rd-kid-004",
+      "sku": "RDK-PD-0004",
+      "collection": "kids-pendants",
+      "name": "Satin-Check Cushion Frame Gold Kids' Pendant",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Kids' Jewellery",
+      "subCategory": "Necklaces",
+      "occasion": "Daily Wear",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/kids_pendant/4.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Textured Satin Center & Stone Curves",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "Kids' Pendant (Standard Bail)"
+      ],
+      "description": "A softly rounded square kids' gold pendant featuring a fine satin-textured centerpiece flanked by curved diamond-cut stone arcs.",
+      "highlights": [
+        "BIS HUID Hallmarked Gold",
+        "Snag-free rounded cushion silhouette",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-baby-01",
+      "sku": "PHG0010",
+      "collection": "baby-nazariya",
+      "name": "MOM & DAD Medallion Gold & Black-Bead Baby Najariya Pair",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K BIS 916 Gold",
+      "category": "Kids' Jewellery",
+      "subCategory": "Bangles & Bracelets",
+      "occasion": "Gifting",
+      "badge": "Baby Najariya",
+      "isLatest": true,
+      "containFit": true,
+      "image": "New_imgs/baby_nazariya/PHG0010.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "8.100 g",
+      "certification": "BIS 916 HUID Hallmarked",
+      "craftStyle": "Engraved DAD & MOM Discs with Black Beads",
+      "finishes": [
+        "22K Yellow Gold"
+      ],
+      "sizes": [
+        "Newborn & Infant (Adjustable Pair)"
+      ],
+      "description": "A matched pair of baby gold and black-bead hand najariyas (panja bracelets) featuring engraved DAD wrist medallions linked to matching MOM adjustable baby finger rings.",
+      "highlights": [
+        "Net Gold Weight: 8.100 g (Verified)",
+        "BIS 916 HUID Hallmarked 22K Gold",
+        "Matched pair of left & right baby hand najariyas"
+      ]
+    },
+    {
+      "id": "rd-baby-02",
+      "sku": "PHG0011",
+      "collection": "baby-nazariya",
+      "name": "Crescent Loop Stone-Trim Gold & Black-Bead Baby Najariya Pair",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K BIS 916 Gold",
+      "category": "Kids' Jewellery",
+      "subCategory": "Bangles & Bracelets",
+      "occasion": "Daily Wear",
+      "badge": "Baby Najariya",
+      "isLatest": true,
+      "containFit": true,
+      "image": "New_imgs/baby_nazariya/PHG0011.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "7.120 g",
+      "certification": "BIS 916 HUID Hallmarked",
+      "craftStyle": "Open-Loop Stone Bezels & Black Beads",
+      "finishes": [
+        "22K Yellow Gold"
+      ],
+      "sizes": [
+        "Newborn & Infant (Adjustable Pair)"
+      ],
+      "description": "Lightweight pair of baby hand najariyas crafted with fine black-and-gold beads connecting open-loop crescent stone wrist charms to matching adjustable baby finger rings.",
+      "highlights": [
+        "Net Gold Weight: 7.120 g (Verified)",
+        "BIS 916 HUID Hallmarked 22K Gold",
+        "Smooth child-safe edges for delicate skin"
+      ]
+    },
+    {
+      "id": "rd-baby-03",
+      "sku": "PHG0012",
+      "collection": "baby-nazariya",
+      "name": "Hexagonal Sacred Om Stone-Halo Baby Gold Najariya Pair",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K BIS 916 Gold",
+      "category": "Kids' Jewellery",
+      "subCategory": "Bangles & Bracelets",
+      "occasion": "Gifting",
+      "badge": "Baby Najariya",
+      "isLatest": true,
+      "containFit": true,
+      "image": "New_imgs/baby_nazariya/PHG0012.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "7.140 g",
+      "certification": "BIS 916 HUID Hallmarked",
+      "craftStyle": "Hexagonal Om & Micro-Stone Halo",
+      "finishes": [
+        "22K Yellow Gold"
+      ],
+      "sizes": [
+        "Newborn & Infant (Adjustable Pair)"
+      ],
+      "description": "An auspicious pair of baby hand najariyas pairing hexagonal sacred Om wrist motifs framed in bright white stones with matching hexagonal Om baby finger rings.",
+      "highlights": [
+        "Net Gold Weight: 7.140 g (Verified)",
+        "BIS 916 HUID Hallmarked 22K Gold",
+        "Ideal for naming ceremonies, birthdays & baby showers"
+      ]
+    },
+    {
+      "id": "rd-baby-04",
+      "sku": "PHG0013",
+      "collection": "baby-nazariya",
+      "name": "Square Sacred Om Stone-Frame Baby Gold Najariya Pair",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K BIS 916 Gold",
+      "category": "Kids' Jewellery",
+      "subCategory": "Bangles & Bracelets",
+      "occasion": "Festive",
+      "badge": "Baby Najariya",
+      "isLatest": true,
+      "containFit": true,
+      "image": "New_imgs/baby_nazariya/PHG0013.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "7.580 g",
+      "certification": "BIS 916 HUID Hallmarked",
+      "craftStyle": "Square Om Frame & Stone Border",
+      "finishes": [
+        "22K Yellow Gold"
+      ],
+      "sizes": [
+        "Newborn & Infant (Adjustable Pair)"
+      ],
+      "description": "A matched pair of baby black-bead hand najariyas adorned with sacred square Om wrist charms and matching stone-bordered adjustable baby finger rings.",
+      "highlights": [
+        "Net Gold Weight: 7.580 g (Verified)",
+        "BIS 916 HUID Hallmarked 22K Gold",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-buti-01",
+      "sku": "RDB-PS-01",
+      "collection": "buti-pendants",
+      "name": "Oval Triple-Halo Stone Gold Pendant & Buti Set",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Necklaces",
+      "subCategory": "Earrings",
+      "occasion": "Daily Wear",
+      "badge": "Pendant Set",
+      "isLatest": true,
+      "containFit": true,
+      "image": "New_imgs/buti_pendant/1.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Triple-Circle Stone Drop & Matching Studs",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "Pendant + Matching Studs"
+      ],
+      "description": "An oval high-polish gold pendant adorned with three graduated stone rings and a solitaire drop, paired with matching teardrop stud earrings.",
+      "highlights": [
+        "Matched 3-piece pendant and buti earring set",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-buti-02",
+      "sku": "RDB-PS-02",
+      "collection": "buti-pendants",
+      "name": "Blue Butterfly Enamel Gold Pendant & Buti Set",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Necklaces",
+      "subCategory": "Earrings",
+      "occasion": "Gifting",
+      "badge": "Pendant Set",
+      "isLatest": true,
+      "containFit": true,
+      "image": "New_imgs/buti_pendant/2.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Leaf-Frame Blue Enamel & Stone Trim",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "Pendant + Matching Studs"
+      ],
+      "description": "A charming leaf-shaped gold pendant accented with vibrant sky-blue enamel butterfly wings and stone outline, complete with matching studs.",
+      "highlights": [
+        "Matched 3-piece pendant and buti earring set",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-buti-03",
+      "sku": "RDB-PS-03",
+      "collection": "buti-pendants",
+      "name": "Ruby Swirl Leaf Gold Pendant & Buti Set",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Necklaces",
+      "subCategory": "Earrings",
+      "occasion": "Festive",
+      "badge": "Pendant Set",
+      "isLatest": true,
+      "containFit": true,
+      "image": "New_imgs/buti_pendant/3.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Twin-Swirl Gold Leaf & Ruby Accent",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "Pendant + Matching Studs"
+      ],
+      "description": "Graceful sculpted twin-leaf swirl pendant set with a central ruby-pink stone and micro-stone border, paired with matching floral-leaf studs.",
+      "highlights": [
+        "Matched 3-piece pendant and buti earring set",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-buti-04",
+      "sku": "RDB-PS-04",
+      "collection": "buti-pendants",
+      "name": "Teardrop Filigree Cut-Work Gold Pendant & Buti Set",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Necklaces",
+      "subCategory": "Earrings",
+      "occasion": "Daily Wear",
+      "badge": "Pendant Set",
+      "isLatest": true,
+      "containFit": true,
+      "image": "New_imgs/buti_pendant/4.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Teardrop Open-Work & Stone Crescent",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "Pendant + Matching Studs"
+      ],
+      "description": "A modern teardrop gold pendant featuring delicate open-work cut-outs and a shimmering stone arc, complete with matching pear studs.",
+      "highlights": [
+        "Matched 3-piece pendant and buti earring set",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-buti-05",
+      "sku": "RDB-PS-05",
+      "collection": "buti-pendants",
+      "name": "Ribbed Teardrop Solitaire Gold Pendant & Buti Set",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Necklaces",
+      "subCategory": "Earrings",
+      "occasion": "Daily Wear",
+      "badge": "Pendant Set",
+      "isLatest": true,
+      "containFit": true,
+      "image": "New_imgs/buti_pendant/5.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Sculpted Ribbed Frame & Round Solitaire",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "Pendant + Matching Studs"
+      ],
+      "description": "Sleek ribbed-gold teardrop silhouette cradling a bright round center stone and pavé rim, paired with matching everyday teardrop studs.",
+      "highlights": [
+        "Matched 3-piece pendant and buti earring set",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-buti-06",
+      "sku": "RDB-PS-06",
+      "collection": "buti-pendants",
+      "name": "Sunray Crescent Dual-Tone Gold Pendant & Buti Set",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Necklaces",
+      "subCategory": "Earrings",
+      "occasion": "Festive",
+      "badge": "Pendant Set",
+      "isLatest": true,
+      "containFit": true,
+      "image": "New_imgs/buti_pendant/6.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Fan-Ray Gold Plate & Pavé Halo",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "Pendant + Matching Studs"
+      ],
+      "description": "Sunray-etched geometric gold pendant accented with a bright stone cluster, paired with matching contemporary stud earrings.",
+      "highlights": [
+        "Matched 3-piece pendant and buti earring set",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-buti-07",
+      "sku": "RDB-PS-07",
+      "collection": "buti-pendants",
+      "name": "Twisted Cushion Square Gold Pendant & Buti Set",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Necklaces",
+      "subCategory": "Earrings",
+      "occasion": "Daily Wear",
+      "badge": "Pendant Set",
+      "isLatest": true,
+      "containFit": true,
+      "image": "New_imgs/buti_pendant/7.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Interlocked Square Frame & Pavé Core",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "Pendant + Matching Studs"
+      ],
+      "description": "An architectural twisted-square gold pendant framing a shimmering diamond-cut pavé center, complete with matching square studs.",
+      "highlights": [
+        "Matched 3-piece pendant and buti earring set",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-buti-08",
+      "sku": "RDB-PS-08",
+      "collection": "buti-pendants",
+      "name": "Circular Medallion Pavé Gold Pendant & Buti Set",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Necklaces",
+      "subCategory": "Earrings",
+      "occasion": "Gifting",
+      "badge": "Pendant Set",
+      "isLatest": true,
+      "containFit": true,
+      "image": "New_imgs/buti_pendant/8.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Round Satin Disc & Square Stone Core",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "Pendant + Matching Studs"
+      ],
+      "description": "A luminous round gold medallion centering a 16-stone square pavé cluster with fine fluted edges, paired with matching round studs.",
+      "highlights": [
+        "Matched 3-piece pendant and buti earring set",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-buti-09",
+      "sku": "RDB-PS-09",
+      "collection": "buti-pendants",
+      "name": "Diamond-Frame Ruby Ray Gold Pendant & Buti Set",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Necklaces",
+      "subCategory": "Earrings",
+      "occasion": "Festive",
+      "badge": "Pendant Set",
+      "isLatest": true,
+      "containFit": true,
+      "image": "New_imgs/buti_pendant/9.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Tilted Rhombus Frame & Ruby Center",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "Pendant + Matching Studs"
+      ],
+      "description": "Tilted rhombus gold frame combining a vibrant pink center stone, pleated gold rays, and white-stone border with matching square studs.",
+      "highlights": [
+        "Matched 3-piece pendant and buti earring set",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-buti-10",
+      "sku": "RDB-PS-10",
+      "collection": "buti-pendants",
+      "name": "Infinity Loop Ruby Gold Pendant & Buti Set",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Necklaces",
+      "subCategory": "Earrings",
+      "occasion": "Gifting",
+      "badge": "Pendant Set",
+      "isLatest": true,
+      "containFit": true,
+      "image": "New_imgs/buti_pendant/10.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Twisted Infinity Teardrop & Ruby Eye",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "Pendant + Matching Studs"
+      ],
+      "description": "An intertwined infinity-loop gold pendant hugging a sparkling ruby centerpiece, paired with matching teardrop infinity studs.",
+      "highlights": [
+        "Matched 3-piece pendant and buti earring set",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-pnd-01",
+      "sku": "RDP-GL-01",
+      "collection": "gold-pendants",
+      "name": "LOVE Script Stone-Border Gold Pendant",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Necklaces",
+      "occasion": "Gifting",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/pendants/01.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Block Script Lettering & Stone Track",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "Standard Chain Bail"
+      ],
+      "description": "Modern block LOVE script gold pendant underlined and bordered with bright white stones.",
+      "highlights": [
+        "BIS HUID Hallmarked Gold",
+        "Precision casting with bright stone setting",
+        "Fits everyday chains at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-pnd-02",
+      "sku": "RDP-GL-02",
+      "collection": "gold-pendants",
+      "name": "Eight-Point Star Frame Gold Pendant",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Necklaces",
+      "occasion": "Daily Wear",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/pendants/02.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Octagram Matte Center & Stone Frame",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "Standard Chain Bail"
+      ],
+      "description": "Architectural eight-point star border framing a floating satin-gold medallion inside.",
+      "highlights": [
+        "BIS HUID Hallmarked Gold",
+        "Precision casting with bright stone setting",
+        "Fits everyday chains at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-pnd-03",
+      "sku": "RDP-GL-03",
+      "collection": "gold-pendants",
+      "name": "Sacred Om Stone-Halo Gold Pendant",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Necklaces",
+      "subCategory": "Men's Jewellery",
+      "occasion": "Festive",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/pendants/03.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Sculpted Om & Full Circle Stone Halo",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "Standard Chain Bail"
+      ],
+      "description": "Bold high-polish sacred Om enclosed inside a shimmering full-circle stone halo.",
+      "highlights": [
+        "BIS HUID Hallmarked Gold",
+        "Precision casting with bright stone setting",
+        "Fits everyday chains at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-pnd-04",
+      "sku": "RDP-GL-04",
+      "collection": "gold-pendants",
+      "name": "Surya Sunburst Medallion Gold Pendant",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Necklaces",
+      "subCategory": "Men's Jewellery",
+      "occasion": "Festive",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/pendants/04.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Radiating Sun Face & Stone Segments",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "Standard Chain Bail"
+      ],
+      "description": "Regal Surya sunburst medallion accented with alternating stone segments and fine gold beading.",
+      "highlights": [
+        "BIS HUID Hallmarked Gold",
+        "Precision casting with bright stone setting",
+        "Fits everyday chains at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-pnd-05",
+      "sku": "RDP-GL-05",
+      "collection": "gold-pendants",
+      "name": "Royal Lion Emblem Stone-Border Shield Pendant",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Necklaces",
+      "subCategory": "Men's Jewellery",
+      "occasion": "Gifting",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/pendants/05.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Embossed Lion Crest & Pavé Shield",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "Standard Chain Bail"
+      ],
+      "description": "Classic shield-shaped gold pendant showcasing an embossed national lion crest with a full stone border.",
+      "highlights": [
+        "BIS HUID Hallmarked Gold",
+        "Precision casting with bright stone setting",
+        "Fits everyday chains at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-pnd-06",
+      "sku": "RDP-GL-06",
+      "collection": "gold-pendants",
+      "name": "Stepped Shield Lion Crest Gold Pendant",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Necklaces",
+      "subCategory": "Men's Jewellery",
+      "occasion": "Gifting",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/pendants/06.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Stepped Crest Shield & Stone Rim",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "Standard Chain Bail"
+      ],
+      "description": "Architectural stepped-crown shield pendant featuring an embossed lion emblem inside a stone-lined frame.",
+      "highlights": [
+        "BIS HUID Hallmarked Gold",
+        "Precision casting with bright stone setting",
+        "Fits everyday chains at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-pnd-07",
+      "sku": "RDP-GL-07",
+      "collection": "gold-pendants",
+      "name": "Crescent Lotus Dual-Tone Gold Pendant",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Necklaces",
+      "occasion": "Daily Wear",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/pendants/07.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "White-Rhodium Crescent & Gold Petals",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "Standard Chain Bail"
+      ],
+      "description": "Sculpted three-petal gold lotus embraced by a shimmering white-tone stone crescent.",
+      "highlights": [
+        "BIS HUID Hallmarked Gold",
+        "Precision casting with bright stone setting",
+        "Fits everyday chains at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-pnd-08",
+      "sku": "RDP-GL-08",
+      "collection": "gold-pendants",
+      "name": "Lord Ganesha Filigree Stone-Crown Gold Pendant",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Necklaces",
+      "occasion": "Festive",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/pendants/08.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Modern Ganesha Silhouette & Stone Halo",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "Standard Chain Bail"
+      ],
+      "description": "Contemporary artistic Lord Ganesha gold pendant crowned with a bright triangular stone accent.",
+      "highlights": [
+        "BIS HUID Hallmarked Gold",
+        "Precision casting with bright stone setting",
+        "Fits everyday chains at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-pnd-09",
+      "sku": "RDP-GL-09",
+      "collection": "gold-pendants",
+      "name": "Regal Lion Head Stone-Bar Rectangular Pendant",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Necklaces",
+      "subCategory": "Men's Jewellery",
+      "occasion": "Festive",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/pendants/09.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Sculpted Lion Face & Dual Stone Columns",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "Standard Chain Bail"
+      ],
+      "description": "Statement rectangular gold pendant anchored by a sculpted lion centerpiece and vertical double-row stone bars.",
+      "highlights": [
+        "BIS HUID Hallmarked Gold",
+        "Precision casting with bright stone setting",
+        "Fits everyday chains at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-mgs-01",
+      "sku": "RDG-MS-01",
+      "collection": "mangalsutras",
+      "name": "Tilted Heart & Floral Black-Bead 22K Mangalsutra",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K BIS 916 Gold",
+      "category": "Necklaces",
+      "occasion": "Bridal",
+      "badge": "Bridal",
+      "isLatest": true,
+      "containFit": true,
+      "image": "New_imgs/mangalsutras/mgs_01.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS 916 HUID Hallmarked",
+      "craftStyle": "Heart Frame & Enamel Daisy Accent",
+      "finishes": [
+        "22K Yellow Gold"
+      ],
+      "sizes": [
+        "18 Inches",
+        "22 Inches",
+        "24 Inches"
+      ],
+      "description": "An asymmetrical heart-framed pendant accented with a delicate floral charm on classic black-and-gold beads.",
+      "highlights": [
+        "100% BIS 916 HUID Hallmarked 22K Gold",
+        "Authentic showroom photography",
+        "Custom chain lengths available at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-mgs-02",
+      "sku": "RDG-MS-02",
+      "collection": "mangalsutras",
+      "name": "Minimalist Triple-Solitaire Daily 22K Mangalsutra",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K BIS 916 Gold",
+      "category": "Necklaces",
+      "occasion": "Daily Wear",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": true,
+      "image": "New_imgs/mangalsutras/mgs_02.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS 916 HUID Hallmarked",
+      "craftStyle": "Three-Stone Curved Gold Bar",
+      "finishes": [
+        "22K Yellow Gold"
+      ],
+      "sizes": [
+        "18 Inches",
+        "22 Inches",
+        "24 Inches"
+      ],
+      "description": "Whisper-fine gold chain accented with spaced black beads and a sleek curved three-stone daily-wear bar.",
+      "highlights": [
+        "100% BIS 916 HUID Hallmarked 22K Gold",
+        "Authentic showroom photography",
+        "Custom chain lengths available at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-mgs-04",
+      "sku": "RDG-MS-04",
+      "collection": "mangalsutras",
+      "name": "Five-Charm Geometric Stone Drop 22K Mangalsutra",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K BIS 916 Gold",
+      "category": "Necklaces",
+      "occasion": "Festive",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": true,
+      "image": "New_imgs/mangalsutras/mgs_03.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS 916 HUID Hallmarked",
+      "craftStyle": "Five Suspended Floral & Diamond Charms",
+      "finishes": [
+        "22K Yellow Gold"
+      ],
+      "sizes": [
+        "18 Inches",
+        "22 Inches",
+        "24 Inches"
+      ],
+      "description": "Festive double-black-bead chain adorned with five delicate suspended geometric stone charms.",
+      "highlights": [
+        "100% BIS 916 HUID Hallmarked 22K Gold",
+        "Authentic showroom photography",
+        "Custom chain lengths available at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-mgs-06",
+      "sku": "RDG-MS-06",
+      "collection": "mangalsutras",
+      "name": "Marquise Eye Stone-Halo 22K Mangalsutra",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K BIS 916 Gold",
+      "category": "Necklaces",
+      "occasion": "Daily Wear",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": true,
+      "image": "New_imgs/mangalsutras/mgs_04.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS 916 HUID Hallmarked",
+      "craftStyle": "Horizontal Marquise Eye Pendant",
+      "finishes": [
+        "22K Yellow Gold"
+      ],
+      "sizes": [
+        "18 Inches",
+        "22 Inches",
+        "24 Inches"
+      ],
+      "description": "Fine gold-link and black-bead mangalsutra centering an elegant horizontal marquise stone-halo motif.",
+      "highlights": [
+        "100% BIS 916 HUID Hallmarked 22K Gold",
+        "Authentic showroom photography",
+        "Custom chain lengths available at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-mgs-11",
+      "sku": "RDG-MS-11",
+      "collection": "mangalsutras",
+      "name": "Royal Multi-Strand Pearl & Black-Bead 22K Bridal Mangalsutra",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K BIS 916 Gold",
+      "category": "Necklaces",
+      "occasion": "Bridal",
+      "badge": "Bridal",
+      "isLatest": true,
+      "containFit": true,
+      "image": "New_imgs/mangalsutras/mgs_05.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS 916 HUID Hallmarked",
+      "craftStyle": "Three-Layer Woven Pearl & Black Beads",
+      "finishes": [
+        "22K Yellow Gold"
+      ],
+      "sizes": [
+        "18 Inches",
+        "22 Inches",
+        "24 Inches"
+      ],
+      "description": "Grand multi-strand bridal mangalsutra weaving lustrous pearls and black beads with sculpted gold shoulder cones.",
+      "highlights": [
+        "100% BIS 916 HUID Hallmarked 22K Gold",
+        "Authentic showroom photography",
+        "Custom chain lengths available at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-mal-01",
+      "sku": "RDM-ML-01",
+      "collection": "malas",
+      "name": "Diamond-Cut Gold Bead & White Meenakari Mala",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K BIS 916 Gold",
+      "category": "Necklaces",
+      "occasion": "Festive",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/malas/1_sq.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS 916 HUID Hallmarked",
+      "craftStyle": "Faceted Gold Beads & White Enamel Barrels",
+      "finishes": [
+        "22K Yellow Gold"
+      ],
+      "sizes": [
+        "24 Inches",
+        "26 Inches",
+        "Custom Length"
+      ],
+      "description": "Long 22K gold bead mala punctuated by fine white-and-gold meenakari barrel stations.",
+      "highlights": [
+        "100% BIS 916 HUID Hallmarked 22K Gold",
+        "Balanced comfortable drape",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-mal-02",
+      "sku": "RDM-ML-02",
+      "collection": "malas",
+      "name": "Dual-Tone Faceted Gold & Matte Bead Mala",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K BIS 916 Gold",
+      "category": "Necklaces",
+      "occasion": "Daily Wear",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": true,
+      "image": "New_imgs/malas/2.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS 916 HUID Hallmarked",
+      "craftStyle": "Alternating High-Polish & Satin Beads",
+      "finishes": [
+        "22K Yellow Gold"
+      ],
+      "sizes": [
+        "24 Inches",
+        "26 Inches",
+        "Custom Length"
+      ],
+      "description": "Versatile everyday long gold mala alternating textured diamond-cut beads with bright polished spacers.",
+      "highlights": [
+        "100% BIS 916 HUID Hallmarked 22K Gold",
+        "Balanced comfortable drape",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-mal-03",
+      "sku": "RDM-ML-03",
+      "collection": "malas",
+      "name": "Slim Pipe & Geometric Bead 22K Gold Mala",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K BIS 916 Gold",
+      "category": "Necklaces",
+      "occasion": "Daily Wear",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": true,
+      "image": "New_imgs/malas/3.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS 916 HUID Hallmarked",
+      "craftStyle": "Sleek Tubular Links & Ribbed Beads",
+      "finishes": [
+        "22K Yellow Gold"
+      ],
+      "sizes": [
+        "24 Inches",
+        "26 Inches",
+        "Custom Length"
+      ],
+      "description": "Lightweight streamlined gold mala combining slender tubular gold bars with delicate bead stations.",
+      "highlights": [
+        "100% BIS 916 HUID Hallmarked 22K Gold",
+        "Balanced comfortable drape",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-mal-04",
+      "sku": "RDM-ML-04",
+      "collection": "malas",
+      "name": "Box-Link & White Pearl Accent 22K Gold Mala",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K BIS 916 Gold",
+      "category": "Necklaces",
+      "occasion": "Daily Wear",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": true,
+      "image": "New_imgs/malas/4.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS 916 HUID Hallmarked",
+      "craftStyle": "Fine Box Chain & Spaced Bead Drops",
+      "finishes": [
+        "22K Yellow Gold"
+      ],
+      "sizes": [
+        "24 Inches",
+        "26 Inches",
+        "Custom Length"
+      ],
+      "description": "Graceful long box-link gold chain spaced evenly with lustrous white-accent beads for effortless drape.",
+      "highlights": [
+        "100% BIS 916 HUID Hallmarked 22K Gold",
+        "Balanced comfortable drape",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-mal-05",
+      "sku": "RDM-ML-05",
+      "collection": "malas",
+      "name": "Twisted Rope & Faceted Drop 22K Gold Mala",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K BIS 916 Gold",
+      "category": "Necklaces",
+      "occasion": "Daily Wear",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": true,
+      "image": "New_imgs/malas/5.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS 916 HUID Hallmarked",
+      "craftStyle": "Fine Twisted Links & Gold Spacer Drops",
+      "finishes": [
+        "22K Yellow Gold"
+      ],
+      "sizes": [
+        "24 Inches",
+        "26 Inches",
+        "Custom Length"
+      ],
+      "description": "Airy, luminous twisted-link gold mala finished with delicate faceted gold stations along both sides.",
+      "highlights": [
+        "100% BIS 916 HUID Hallmarked 22K Gold",
+        "Balanced comfortable drape",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-mal-06",
+      "sku": "RDM-ML-06",
+      "collection": "malas",
+      "name": "Marquise Navette & Carved Bead 22K Gold Mala",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K BIS 916 Gold",
+      "category": "Necklaces",
+      "occasion": "Festive",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": true,
+      "image": "New_imgs/malas/6.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS 916 HUID Hallmarked",
+      "craftStyle": "Leaf-Cut Navette Drops & Bead Chain",
+      "finishes": [
+        "22K Yellow Gold"
+      ],
+      "sizes": [
+        "24 Inches",
+        "26 Inches",
+        "Custom Length"
+      ],
+      "description": "Elegant designer gold mala accented with sculpted navette-cut gold drops along a finely beaded chain.",
+      "highlights": [
+        "100% BIS 916 HUID Hallmarked 22K Gold",
+        "Balanced comfortable drape",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-mal-07",
+      "sku": "RDM-ML-07",
+      "collection": "malas",
+      "name": "Architectural Pipe & Micro-Bead 22K Gold Mala",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K BIS 916 Gold",
+      "category": "Necklaces",
+      "occasion": "Daily Wear",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": true,
+      "image": "New_imgs/malas/7.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS 916 HUID Hallmarked",
+      "craftStyle": "Linear Gold Pipes & Faceted Balls",
+      "finishes": [
+        "22K Yellow Gold"
+      ],
+      "sizes": [
+        "24 Inches",
+        "26 Inches",
+        "Custom Length"
+      ],
+      "description": "Crisp linear gold pipe segments paired with high-shine faceted beads for modern everyday layering.",
+      "highlights": [
+        "100% BIS 916 HUID Hallmarked 22K Gold",
+        "Balanced comfortable drape",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-mal-08",
+      "sku": "RDM-ML-08",
+      "collection": "malas",
+      "name": "Double-Strand Rolo & Floral Bead 22K Gold Mala",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K BIS 916 Gold",
+      "category": "Necklaces",
+      "occasion": "Festive",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/malas/8_sq.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS 916 HUID Hallmarked",
+      "craftStyle": "Twin Layered Chains & Clustered Gold Beads",
+      "finishes": [
+        "22K Yellow Gold"
+      ],
+      "sizes": [
+        "24 Inches",
+        "26 Inches",
+        "Custom Length"
+      ],
+      "description": "Double-strand gold mala uniting two delicate chains below the neckline with spaced floral gold beads.",
+      "highlights": [
+        "100% BIS 916 HUID Hallmarked 22K Gold",
+        "Balanced comfortable drape",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-mal-09",
+      "sku": "RDM-ML-09",
+      "collection": "malas",
+      "name": "Layered Double-Chain Filigree Ball 22K Gold Mala",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K BIS 916 Gold",
+      "category": "Necklaces",
+      "occasion": "Festive",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": true,
+      "image": "New_imgs/malas/9.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS 916 HUID Hallmarked",
+      "craftStyle": "Twin Lower Strands & Carved Spheres",
+      "finishes": [
+        "22K Yellow Gold"
+      ],
+      "sizes": [
+        "24 Inches",
+        "26 Inches",
+        "Custom Length"
+      ],
+      "description": "Regal two-tier gold mala finished with richly carved spherical gold beads along the lower drop.",
+      "highlights": [
+        "100% BIS 916 HUID Hallmarked 22K Gold",
+        "Balanced comfortable drape",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-mal-10",
+      "sku": "RDM-ML-10",
+      "collection": "malas",
+      "name": "Classic All-Around Carved Gold Bead Mala",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K BIS 916 Gold",
+      "category": "Necklaces",
+      "occasion": "Festive",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": true,
+      "image": "New_imgs/malas/10.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS 916 HUID Hallmarked",
+      "craftStyle": "Continuous Carved Spherical Beads",
+      "finishes": [
+        "22K Yellow Gold"
+      ],
+      "sizes": [
+        "24 Inches",
+        "26 Inches",
+        "Custom Length"
+      ],
+      "description": "Timeless all-around carved gold bead mala delivering rich golden lustre from clasp to crest.",
+      "highlights": [
+        "100% BIS 916 HUID Hallmarked 22K Gold",
+        "Balanced comfortable drape",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-pnj-01",
+      "sku": "RDG-PJ-01",
+      "collection": "panjas",
+      "name": "Floral Medallion & Leaf-Link Gold Panja (Haathphool)",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Bangles & Bracelets",
+      "occasion": "Bridal",
+      "badge": "Bridal",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/Panjas/1.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Centered Floral Halo & Leaf Links",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "Adjustable Wrist & Ring"
+      ],
+      "description": "Traditional gold haathphool centering a sculpted floral stone medallion linked gracefully to a matching ring.",
+      "highlights": [
+        "Custom wrist & ring sizing fit",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-pnj-02",
+      "sku": "RDG-PJ-02",
+      "collection": "panjas",
+      "name": "Navratna Marquise Motif Gold Panja (Haathphool)",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Bangles & Bracelets",
+      "occasion": "Festive",
+      "badge": "Festive",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/Panjas/2.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Marquise Center Bar & Floral Ring",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "Adjustable Wrist & Ring"
+      ],
+      "description": "Sleek curved wrist bar detailed with colourful marquise motifs and a blooming solitaire-style finger ring.",
+      "highlights": [
+        "Custom wrist & ring sizing fit",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-pnj-03",
+      "sku": "RDG-PJ-03",
+      "collection": "panjas",
+      "name": "Delicate Trio-Flower Stone Gold Panja (Haathphool)",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Bangles & Bracelets",
+      "occasion": "Festive",
+      "badge": "Festive",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/Panjas/3.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Three-Flower Wrist Arc & Dainty Chain",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "Adjustable Wrist & Ring"
+      ],
+      "description": "Airy feminine haathphool accented with three blooming stone flowers and delicate station beads down to the ring.",
+      "highlights": [
+        "Custom wrist & ring sizing fit",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-pnj-04",
+      "sku": "RDG-PJ-04",
+      "collection": "panjas",
+      "name": "Minimalist Crescent Eye Open-Chain Gold Panja",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Bangles & Bracelets",
+      "occasion": "Daily Wear",
+      "badge": "Festive",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/Panjas/4.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Open-Clasp Chain & Eye Charm",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "Adjustable Wrist & Ring"
+      ],
+      "description": "Featherlight open-clasp gold panja highlighted by a sleek eye-shaped stone motif on the back of the hand.",
+      "highlights": [
+        "Custom wrist & ring sizing fit",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-pnj-05",
+      "sku": "RDG-PJ-05",
+      "collection": "panjas",
+      "name": "Geometric Mirror-Bar Open-Chain Gold Panja",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Bangles & Bracelets",
+      "occasion": "Daily Wear",
+      "badge": "Festive",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/Panjas/5.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Sleek Box Chain & Geometric Wrist Trio",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "Adjustable Wrist & Ring"
+      ],
+      "description": "Modern open-clasp gold panja linking a floral ring to three polished geometric wrist charms.",
+      "highlights": [
+        "Custom wrist & ring sizing fit",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-pnj-06",
+      "sku": "RDG-PJ-06",
+      "collection": "panjas",
+      "name": "Ruby & Stone Trio-Cluster Open Gold Panja",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Bangles & Bracelets",
+      "occasion": "Festive",
+      "badge": "Festive",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/Panjas/6.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Ruby-Centered Triangle & Fine Chain",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "Adjustable Wrist & Ring"
+      ],
+      "description": "Delicate open-clasp gold hand harness accented with vibrant pink-ruby stones and crisp diamond-cut links.",
+      "highlights": [
+        "Custom wrist & ring sizing fit",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-pnj-07",
+      "sku": "RDG-PJ-07",
+      "collection": "panjas",
+      "name": "Triangle Ruby & Marquise Drop Open Gold Panja",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Bangles & Bracelets",
+      "occasion": "Festive",
+      "badge": "Festive",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/Panjas/7.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Triangular Stone Crest & Ruby Core",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "Adjustable Wrist & Ring"
+      ],
+      "description": "Refined open-clasp gold panja featuring a vibrant ruby triangle crest linked cleanly to a solitaire ring.",
+      "highlights": [
+        "Custom wrist & ring sizing fit",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-pnj-08",
+      "sku": "RDG-PJ-08",
+      "collection": "panjas",
+      "name": "Fine Solitaire Station Open-Chain Gold Panja",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Bangles & Bracelets",
+      "occasion": "Daily Wear",
+      "badge": "Festive",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/Panjas/8.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Minimalist Round Bezel Stations",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "Adjustable Wrist & Ring"
+      ],
+      "description": "Ultra-sleek everyday gold panja crafted with spaced round solitaire bezels and fine chain links.",
+      "highlights": [
+        "Custom wrist & ring sizing fit",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-pnj-09",
+      "sku": "RDG-PJ-09",
+      "collection": "panjas",
+      "name": "Sculpted Oval Stone-Halo Gold Panja (Haathphool)",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Bangles & Bracelets",
+      "occasion": "Bridal",
+      "badge": "Bridal",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/Panjas/9.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Curved Oval Stations & Classic Ring",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "Adjustable Wrist & Ring"
+      ],
+      "description": "Elegant curved wrist bar dotted with oval stone halos flowing down to a sleek gold finger ring.",
+      "highlights": [
+        "Custom wrist & ring sizing fit",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-pnj-10",
+      "sku": "RDG-PJ-10",
+      "collection": "panjas",
+      "name": "Royal Ruby Center & Bead-Drop Gold Panja (Haathphool)",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Bangles & Bracelets",
+      "occasion": "Bridal",
+      "badge": "Bridal",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/Panjas/10.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Ruby Medallion & Pyramid Gold Stations",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "Adjustable Wrist & Ring"
+      ],
+      "description": "Showstopping bridal haathphool starring a rich ruby wrist medallion, sculptural gold pyramids, and ruby ring.",
+      "highlights": [
+        "Custom wrist & ring sizing fit",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-lbr-01",
+      "sku": "RDG-LB-01",
+      "collection": "ladies-bracelets",
+      "name": "Crescent Ruby-Cluster & Box-Link Ladies' Lucky Bracelet",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Bangles & Bracelets",
+      "occasion": "Daily Wear",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/ladies_bracelets/01.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Circle Cutout & Pink Stone Trim",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "6.5 Inches",
+        "7.0 Inches",
+        "Custom Fit"
+      ],
+      "description": "Elegant gold box-link bracelet featuring a contemporary crescent-and-ruby central medallion.",
+      "highlights": [
+        "Secure lobster clasp for everyday wear",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-lbr-02",
+      "sku": "RDG-LB-02",
+      "collection": "ladies-bracelets",
+      "name": "Swirl Heart & Oval-Link Ladies' Lucky Bracelet",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Bangles & Bracelets",
+      "occasion": "Gifting",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/ladies_bracelets/02.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Sculpted Dual-Tone Heart Center",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "6.5 Inches",
+        "7.0 Inches",
+        "Custom Fit"
+      ],
+      "description": "Romantic ladies' lucky bracelet centering a flowing gold-and-stone heart flanked by delicate oval links.",
+      "highlights": [
+        "Secure lobster clasp for everyday wear",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-lbr-03",
+      "sku": "RDG-LB-03",
+      "collection": "ladies-bracelets",
+      "name": "Floral Cluster Oval-Center Ladies' Lucky Bracelet",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Bangles & Bracelets",
+      "occasion": "Daily Wear",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/ladies_bracelets/03.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Seven-Stone Blossom in Satin Oval",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "6.5 Inches",
+        "7.0 Inches",
+        "Custom Fit"
+      ],
+      "description": "Classic oval-station gold bracelet highlighted by a radiant seven-stone floral center.",
+      "highlights": [
+        "Secure lobster clasp for everyday wear",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-lbr-04",
+      "sku": "RDG-LB-04",
+      "collection": "ladies-bracelets",
+      "name": "Satin Oval Heart-Cutout Ladies' Lucky Bracelet",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Bangles & Bracelets",
+      "occasion": "Gifting",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/ladies_bracelets/04.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Matte Gold Oval & Micro-Heart Charm",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "6.5 Inches",
+        "7.0 Inches",
+        "Custom Fit"
+      ],
+      "description": "Soft satin-gold oval centerpiece adorned with a tiny sparkling heart and twin side-heart links.",
+      "highlights": [
+        "Secure lobster clasp for everyday wear",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-lbr-05",
+      "sku": "RDG-LB-05",
+      "collection": "ladies-bracelets",
+      "name": "Revolving Wheel Stone-Halo Ladies' Lucky Bracelet",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Bangles & Bracelets",
+      "occasion": "Daily Wear",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/ladies_bracelets/05.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Filigree Wheel & Stone Perimeter",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "6.5 Inches",
+        "7.0 Inches",
+        "Custom Fit"
+      ],
+      "description": "Playful wheel-motif gold lucky bracelet ringed with luminous white stones and crescent side links.",
+      "highlights": [
+        "Secure lobster clasp for everyday wear",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-lbr-06",
+      "sku": "RDG-LB-06",
+      "collection": "ladies-bracelets",
+      "name": "Sunburst Flower-Center Ladies' Lucky Bracelet",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Bangles & Bracelets",
+      "occasion": "Festive",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/ladies_bracelets/06.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Carved Rosette & Twin Circle Links",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "6.5 Inches",
+        "7.0 Inches",
+        "Custom Fit"
+      ],
+      "description": "Detailed sunburst rosette centerpiece framed by open stone circles on a comfortable round-link chain.",
+      "highlights": [
+        "Secure lobster clasp for everyday wear",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-lbr-07",
+      "sku": "RDG-LB-07",
+      "collection": "ladies-bracelets",
+      "name": "Teardrop Loop & Cone-Link Ladies' Lucky Bracelet",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Bangles & Bracelets",
+      "occasion": "Daily Wear",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/ladies_bracelets/07.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Double-Drop Loop & Fluted Cones",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "6.5 Inches",
+        "7.0 Inches",
+        "Custom Fit"
+      ],
+      "description": "Sleek daily-wear gold bracelet showcasing a stone-halo loop with twin droplet accents and fluted shoulders.",
+      "highlights": [
+        "Secure lobster clasp for everyday wear",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-lbr-08",
+      "sku": "RDG-LB-08",
+      "collection": "ladies-bracelets",
+      "name": "Buckle-Bar Ruby Accent Ladies' Lucky Bracelet",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Bangles & Bracelets",
+      "occasion": "Daily Wear",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/ladies_bracelets/08.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Concave Gold Buckle & Ruby Star",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "6.5 Inches",
+        "7.0 Inches",
+        "Custom Fit"
+      ],
+      "description": "Refined concave buckle-bar gold bracelet punctuated by a ruby center star and open floral links.",
+      "highlights": [
+        "Secure lobster clasp for everyday wear",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-lbr-09",
+      "sku": "RDG-LB-09",
+      "collection": "ladies-bracelets",
+      "name": "Ruby Flower & Twin-Oval Ladies' Lucky Bracelet",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Bangles & Bracelets",
+      "occasion": "Festive",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/ladies_bracelets/09.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Vibrant Ruby Rosette & Stone Ovals",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "6.5 Inches",
+        "7.0 Inches",
+        "Custom Fit"
+      ],
+      "description": "Festive lucky bracelet starring a bright crimson-ruby blossom flanked by stone-lined open ovals.",
+      "highlights": [
+        "Secure lobster clasp for everyday wear",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-lbg-01",
+      "sku": "LKG00081",
+      "collection": "ladies-bangles",
+      "name": "Micro-Pavé Rectangular Bar Gold Kada Bangle",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Bangles & Bracelets",
+      "occasion": "Daily Wear",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/ladies_bangles/LKG00081.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Flush Stone Bar & Hinge Lock",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "2.2 (54mm)",
+        "2.4 (57mm)",
+        "2.6 (60mm)"
+      ],
+      "description": "Sleek hinged oval gold kada bracelet topped with a crisp four-row micro-pavé bar.",
+      "highlights": [
+        "Precision hinge clasp for comfortable oval wrist fit",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-lbg-02",
+      "sku": "LKG00086",
+      "collection": "ladies-bangles",
+      "name": "Cut-Work Leaf & Ruby Center Gold Kada Bangle",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Bangles & Bracelets",
+      "occasion": "Festive",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/ladies_bangles/LKG00086.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Open-Work Botanical Bar & Ruby",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "2.2 (54mm)",
+        "2.4 (57mm)",
+        "2.6 (60mm)"
+      ],
+      "description": "Modern oval gold kada bracelet featuring an airy cut-work botanical panel and single ruby highlight.",
+      "highlights": [
+        "Precision hinge clasp for comfortable oval wrist fit",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-lbg-03",
+      "sku": "LKG00080",
+      "collection": "ladies-bangles",
+      "name": "Twin-Heart & Ruby Bar Gold Kada Bangle",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Bangles & Bracelets",
+      "occasion": "Festive",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/ladies_bangles/LKG00080.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Dual Ruby Stripes & Heart Caps",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "2.2 (54mm)",
+        "2.4 (57mm)",
+        "2.6 (60mm)"
+      ],
+      "description": "Distinctive oval gold kada adorned with twin horizontal ruby bars framed by sculpted heart motifs.",
+      "highlights": [
+        "Precision hinge clasp for comfortable oval wrist fit",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-lbg-04",
+      "sku": "LKG00092",
+      "collection": "ladies-bangles",
+      "name": "Open-Heart Ruby-Drop Stone Gold Kada Bangle",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Bangles & Bracelets",
+      "occasion": "Gifting",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/ladies_bangles/LKG00092.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Asymmetrical Heart & Teardrop Ruby",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "2.2 (54mm)",
+        "2.4 (57mm)",
+        "2.6 (60mm)"
+      ],
+      "description": "Graceful hinged gold kada accented with an open-heart bezel cradling a vibrant ruby teardrop.",
+      "highlights": [
+        "Precision hinge clasp for comfortable oval wrist fit",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-lbg-05",
+      "sku": "LKG00096",
+      "collection": "ladies-bangles",
+      "name": "S-Wave Ruby & Gold Bead Dual-Band Bangle",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Bangles & Bracelets",
+      "occasion": "Festive",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/ladies_bangles/LKG00096.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Sculpted S-Ribbon & Ruby Accents",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "2.2 (54mm)",
+        "2.4 (57mm)",
+        "2.6 (60mm)"
+      ],
+      "description": "Double-rail hinged gold bangle swept across by an S-curve ribbon, gold beads, and twin rubies.",
+      "highlights": [
+        "Precision hinge clasp for comfortable oval wrist fit",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-lbg-06",
+      "sku": "LKG00104",
+      "collection": "ladies-bangles",
+      "name": "Triple Satin-Heart Leaf-Engraved Gold Kada Bangle",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Bangles & Bracelets",
+      "occasion": "Gifting",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/ladies_bangles/LKG00104.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Three Cascading Satin Hearts",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "2.2 (54mm)",
+        "2.4 (57mm)",
+        "2.6 (60mm)"
+      ],
+      "description": "Romantic split-band gold kada crowned with three leaf-engraved satin gold hearts and stone trim.",
+      "highlights": [
+        "Precision hinge clasp for comfortable oval wrist fit",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-lbg-07",
+      "sku": "LKG00105",
+      "collection": "ladies-bangles",
+      "name": "Blue-Butterfly & Heart Stone Gold Kada Bangle",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Bangles & Bracelets",
+      "occasion": "Gifting",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/ladies_bangles/LKG00105.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Blue Enamel Butterfly & Satin Heart",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "2.2 (54mm)",
+        "2.4 (57mm)",
+        "2.6 (60mm)"
+      ],
+      "description": "Delightful dual-curve gold bangle pairing a vibrant sky-blue enamel butterfly with a satin heart.",
+      "highlights": [
+        "Precision hinge clasp for comfortable oval wrist fit",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-lbg-08",
+      "sku": "LKG00107",
+      "collection": "ladies-bangles",
+      "name": "Floral-Blossom & Heart Stone Gold Kada Bangle",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Bangles & Bracelets",
+      "occasion": "Festive",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/ladies_bangles/LKG00107.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Gold Daisy Blossom & Heart Pair",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "2.2 (54mm)",
+        "2.4 (57mm)",
+        "2.6 (60mm)"
+      ],
+      "description": "Feminine split-shank gold kada blending an engraved gold flower with a satin heart on a stone arc.",
+      "highlights": [
+        "Precision hinge clasp for comfortable oval wrist fit",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-lbg-09",
+      "sku": "LKG00114",
+      "collection": "ladies-bangles",
+      "name": "Dual-Curve Ruby-Medallion Gold Kada Bangle",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Bangles & Bracelets",
+      "occasion": "Festive",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/ladies_bangles/LKG00114.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Crimson Rosette & Bypass Gold Curves",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "2.2 (54mm)",
+        "2.4 (57mm)",
+        "2.6 (60mm)"
+      ],
+      "description": "Contemporary bypass-style oval gold kada centered with a bright crimson-ruby medallion.",
+      "highlights": [
+        "Precision hinge clasp for comfortable oval wrist fit",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-lbg-10",
+      "sku": "LKG00115",
+      "collection": "ladies-bangles",
+      "name": "Twin-Sweep Ruby-Rosette Gold Kada Bangle",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K & 18K BIS Gold",
+      "category": "Bangles & Bracelets",
+      "occasion": "Festive",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/ladies_bangles/LKG00115.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS HUID Hallmarked",
+      "craftStyle": "Open Bypass Arms & Ruby Cluster",
+      "finishes": [
+        "22K Yellow Gold",
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "2.2 (54mm)",
+        "2.4 (57mm)",
+        "2.6 (60mm)"
+      ],
+      "description": "Sculpted twin-sweep hinged gold kada highlighting a faceted ruby rosette between stone-lined curves.",
+      "highlights": [
+        "Precision hinge clasp for comfortable oval wrist fit",
+        "BIS HUID Hallmarked Gold purity",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-slv-p01",
+      "sku": "RDS-PR-0001",
+      "collection": "silver-purse",
+      "name": "Dual-Tone Peacock & Floral Oxidised 925 Silver Purse",
+      "metal": "silver",
+      "metalLabel": "Silver",
+      "purity": "925 Sterling Silver",
+      "category": "Silver Purses & Clutches",
+      "occasion": "Bridal",
+      "badge": "Bridal",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/silver_purse/purse_01.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "461.8 g",
+      "certification": "925 Sterling Silver Stamped",
+      "craftStyle": "Ganga-Jamuni Peacock Handle & Floral Engraving",
+      "finishes": [
+        "Oxidised 925 Silver",
+        "Dual-Tone Gold & Silver"
+      ],
+      "sizes": [
+        "Bridal & Trousseau Handbag Size"
+      ],
+      "description": "Statement handcrafted 925 sterling silver bridal purse featuring twin peacock motifs on the ring handle and dual-tone floral nakshi work.",
+      "highlights": [
+        "925 Sterling Silver heritage craftsmanship",
+        "Lined interior suited for weddings, gifting & trousseau",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-slv-p02",
+      "sku": "RDS-PR-0002",
+      "collection": "silver-purse",
+      "name": "Royal Elephant & Vine Trapezoid 925 Silver Purse",
+      "metal": "silver",
+      "metalLabel": "Silver",
+      "purity": "925 Sterling Silver",
+      "category": "Silver Purses & Clutches",
+      "occasion": "Bridal",
+      "badge": "Bridal",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/silver_purse/purse_02.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "453.4 g",
+      "certification": "925 Sterling Silver Stamped",
+      "craftStyle": "Embossed Royal Elephants & Scrollwork",
+      "finishes": [
+        "Antique Oxidised 925 Silver"
+      ],
+      "sizes": [
+        "Bridal & Trousseau Handbag Size"
+      ],
+      "description": "Heritage trapezoid 925 silver top-handle purse richly carved with regal elephants amidst swirling floral vines.",
+      "highlights": [
+        "925 Sterling Silver heritage craftsmanship",
+        "Lined interior suited for weddings, gifting & trousseau",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-slv-p03",
+      "sku": "RDS-PR-0003",
+      "collection": "silver-purse",
+      "name": "Lattice Jaali Filigree 925 Silver Bridal Clutch",
+      "metal": "silver",
+      "metalLabel": "Silver",
+      "purity": "925 Sterling Silver",
+      "category": "Silver Purses & Clutches",
+      "occasion": "Festive",
+      "badge": "Silverware",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/silver_purse/purse_03.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "372 g",
+      "certification": "925 Sterling Silver Stamped",
+      "craftStyle": "Geometric Open-Jaali Filigree Clasp",
+      "finishes": [
+        "Antique Oxidised 925 Silver"
+      ],
+      "sizes": [
+        "Bridal & Trousseau Handbag Size"
+      ],
+      "description": "Architectural cylindrical 925 silver bridal clutch sculpted with crisp geometric jaali lattice and a gemstone clasp.",
+      "highlights": [
+        "925 Sterling Silver heritage craftsmanship",
+        "Lined interior suited for weddings, gifting & trousseau",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-slv-p04",
+      "sku": "RDS-PR-0004",
+      "collection": "silver-purse",
+      "name": "Ribbed & Floral Engraved Barrel 925 Silver Purse",
+      "metal": "silver",
+      "metalLabel": "Silver",
+      "purity": "925 Sterling Silver",
+      "category": "Silver Purses & Clutches",
+      "occasion": "Festive",
+      "badge": "Silverware",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/silver_purse/purse_04.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "448.4 g",
+      "certification": "925 Sterling Silver Stamped",
+      "craftStyle": "Fluted Vertical Ribs & Botanical Relief",
+      "finishes": [
+        "Antique Oxidised 925 Silver"
+      ],
+      "sizes": [
+        "Bridal & Trousseau Handbag Size"
+      ],
+      "description": "Classic round-handle 925 sterling silver purse combining bold fluted vertical panels with fine botanical engraving.",
+      "highlights": [
+        "925 Sterling Silver heritage craftsmanship",
+        "Lined interior suited for weddings, gifting & trousseau",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-slv-p05",
+      "sku": "RDS-PR-0005",
+      "collection": "silver-purse",
+      "name": "Gold-Ribbed & Jhumka-Drop Cylindrical 925 Silver Purse",
+      "metal": "silver",
+      "metalLabel": "Silver",
+      "purity": "925 Sterling Silver",
+      "category": "Silver Purses & Clutches",
+      "occasion": "Bridal",
+      "badge": "Bridal",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/silver_purse/purse_05.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "925 Sterling Silver Stamped",
+      "craftStyle": "Ganga-Jamuni Gold Ribs & Pearl Jhumka Drops",
+      "finishes": [
+        "Oxidised 925 Silver",
+        "Dual-Tone Gold & Silver"
+      ],
+      "sizes": [
+        "Bridal & Trousseau Handbag Size"
+      ],
+      "description": "Festive barrel 925 silver purse embellished with gold-plated vertical bands, miniature jhumka drops, and a sculpted handle crest.",
+      "highlights": [
+        "925 Sterling Silver heritage craftsmanship",
+        "Lined interior suited for weddings, gifting & trousseau",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-slv-p06",
+      "sku": "RDS-PR-0006",
+      "collection": "silver-purse",
+      "name": "Navratna Stone & Lattice Dual-Tone 925 Silver Clutch",
+      "metal": "silver",
+      "metalLabel": "Silver",
+      "purity": "925 Sterling Silver",
+      "category": "Silver Purses & Clutches",
+      "occasion": "Festive",
+      "badge": "Silverware",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/silver_purse/purse_06.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "925 Sterling Silver Stamped",
+      "craftStyle": "Multi-Gemstone Floral Crest & Gold Trim",
+      "finishes": [
+        "Oxidised 925 Silver",
+        "Dual-Tone Gold & Silver"
+      ],
+      "sizes": [
+        "Bridal & Trousseau Handbag Size"
+      ],
+      "description": "Luminous dual-tone lattice 925 silver clutch crowned with colourful Navratna stone flowers along the scalloped flap.",
+      "highlights": [
+        "925 Sterling Silver heritage craftsmanship",
+        "Lined interior suited for weddings, gifting & trousseau",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-slv-p07",
+      "sku": "RDS-PR-0007",
+      "collection": "silver-purse",
+      "name": "Gold-Border Elephant & Floral 925 Silver Purse",
+      "metal": "silver",
+      "metalLabel": "Silver",
+      "purity": "925 Sterling Silver",
+      "category": "Silver Purses & Clutches",
+      "occasion": "Bridal",
+      "badge": "Bridal",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/silver_purse/purse_07.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "925 Sterling Silver Stamped",
+      "craftStyle": "Ganga-Jamuni Gold Frame & Twin Elephants",
+      "finishes": [
+        "Oxidised 925 Silver",
+        "Dual-Tone Gold & Silver"
+      ],
+      "sizes": [
+        "Bridal & Trousseau Handbag Size"
+      ],
+      "description": "Showstopping dual-tone 925 silver bridal purse framed with gold-plated borders, carved elephants, and a golden circular handle.",
+      "highlights": [
+        "925 Sterling Silver heritage craftsmanship",
+        "Lined interior suited for weddings, gifting & trousseau",
+        "Available for viewing at R. D. Jewellers, Rajkot"
       ]
     }
   ],
-
-  craftPillars: [
+  "craftPillars": [
     {
-      eyebrow: "01 • Purity Verified",
-      title: "BIS 916 & Karatmeter Precision",
-      description:
-        "Every 22K and 18K gold piece carries a traceable HUID hallmark, verified at our Rajkot showroom."
+      "eyebrow": "01 • Purity Verified",
+      "title": "BIS 916 & Karatmeter Precision",
+      "description": "Every 22K and 18K gold piece carries a traceable HUID hallmark, verified at our Rajkot showroom."
     },
     {
-      eyebrow: "02 • Ethical Radiance",
-      title: "IGI & GIA Graded Diamonds",
-      description:
-        "Our natural solitaires and riviere creations are hand-selected for EF-VVS brilliance and accompanied by laser-inscribed independent dossiers."
+      "eyebrow": "02 • Ethical Radiance",
+      "title": "IGI & GIA Graded Diamonds",
+      "description": "Our natural solitaires and riviere creations are hand-selected for EF-VVS brilliance and accompanied by laser-inscribed independent dossiers."
     },
     {
-      eyebrow: "03 • Modern Craft",
-      title: "925 Sterling Silver Finishing",
-      description:
-        "Hypoallergenic 92.5% sterling silver sculpted with 2-micron rhodium and 18K rose-gold vermeil seals for lasting everyday lustre."
+      "eyebrow": "03 • Modern Craft",
+      "title": "925 Sterling Silver Finishing",
+      "description": "Hypoallergenic 92.5% sterling silver sculpted with 2-micron rhodium and 18K rose-gold vermeil seals for lasting everyday lustre."
     }
   ]
 };

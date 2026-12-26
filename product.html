@@ -169,20 +169,46 @@
       RD_APP.renderGlobalChrome("catalogue");
 
       const params = new URLSearchParams(window.location.search);
-      const id = params.get("id") || window.RD_CATALOG.products[0].id;
-      const product = RD_APP.getProductById(id) || window.RD_CATALOG.products[0];
+      const requestedId = params.get("id");
+      const products = window.RD_CATALOG.products || [];
+      const product = requestedId ? RD_APP.getProductById(requestedId) : products[0];
+
+      if (!product) {
+        document.title = "Design Dossier — R. D. Jewellers";
+        document.getElementById("pdpBreadcrumb").textContent = "Awaiting Original Photography";
+        document.getElementById("pdpContainer").innerHTML = `
+          <div class="pdp-unavailable-card">
+            <span class="eyebrow">Static Catalogue Update</span>
+            <h1 class="section-title" style="margin-top:8px;">Original Ornament Photo Coming Soon</h1>
+            <p class="section-subtitle" style="margin-inline:auto;">
+              We are updating our online catalogue exclusively with real photographed pieces from our Rajkot showroom. Browse our verified Men's Gold Rings or reach out to inspect this category in person.
+            </p>
+            <div class="pdp-cta-row" style="justify-content:center; margin-top:24px;">
+              <a href="catalogue.html" class="btn btn-primary">Browse Static Catalogue</a>
+              <a href="contact.html" class="btn btn-outline">Contact Showroom</a>
+            </div>
+          </div>
+        `;
+        document.getElementById("relatedGrid").innerHTML = products
+          .slice(0, 4)
+          .map((p) => RD_APP.createProductCardHTML(p, { modelFirst: false }))
+          .join("");
+        return;
+      }
 
       document.title = `${product.name} — R. D. Jewellers`;
       document.getElementById("pdpBreadcrumb").textContent = product.name;
 
       const modelPos = RD_APP.getModelPosition(product);
       const hasAlternate = Boolean(product.modelImage && product.modelImage !== product.image);
+      const pdpContainClass = product.containFit ? " pdp-main-img--contain" : "";
+      const pdpImgFit = product.containFit ? "object-fit: contain; " : "";
 
       document.getElementById("pdpContainer").innerHTML = `
         <div class="pdp-grid">
           <div class="pdp-gallery">
-            <div class="pdp-main-img">
-              <img id="pdpMainImg" src="${product.image}" alt="${product.name}" style="object-position: center center;">
+            <div class="pdp-main-img${pdpContainClass}">
+              <img id="pdpMainImg" src="${product.image}" alt="${product.name}" style="${pdpImgFit}object-position: center center;">
             </div>
             ${hasAlternate ? `
             <div class="pdp-thumbs">
@@ -237,8 +263,8 @@
               </div>
             </div>
 
-            <div style="display:flex; gap:12px; flex-wrap:wrap; margin-bottom:26px;">
-              <a href="contact.html?piece=${encodeURIComponent(product.name + " (" + product.sku + ")")}" class="btn btn-primary" style="flex:1; min-width:220px;">Request Showroom Viewing</a>
+            <div class="pdp-cta-row">
+              <a href="contact.html?piece=${encodeURIComponent(product.name + " (" + product.sku + ")")}" class="btn btn-primary pdp-cta-primary">Request Showroom Viewing</a>
               <a href="catalogue.html?metal=${product.metal}" class="btn btn-outline">More ${product.metalLabel} Designs</a>
             </div>
 
@@ -270,11 +296,13 @@
         </div>
       `;
 
-      /* Gallery Switcher */
+      /* Gallery Switcher (auto-enabled when a separate modelImage is provided) */
       const mainImg = document.getElementById("pdpMainImg");
       document.querySelectorAll(".pdp-thumb").forEach((btn) => {
         btn.addEventListener("click", () => {
+          const isModel = btn.getAttribute("data-img") === product.modelImage;
           mainImg.src = btn.getAttribute("data-img");
+          mainImg.style.objectFit = isModel ? "cover" : (product.containFit ? "contain" : "cover");
           mainImg.style.objectPosition = btn.getAttribute("data-pos") || "center center";
           document.querySelectorAll(".pdp-thumb").forEach((b) => b.classList.remove("active"));
           btn.classList.add("active");
@@ -296,9 +324,11 @@
         });
       });
 
-      /* Related designs */
-      const related = window.RD_CATALOG.products.filter((p) => p.id !== product.id).slice(0, 4);
-      document.getElementById("relatedGrid").innerHTML = related.map((p) => RD_APP.createProductCardHTML(p, { modelFirst: true })).join("");
+      /* Related designs (prefer same collection or category, only real catalog pieces) */
+      const sameGroup = products.filter((p) => p.id !== product.id && (p.collection === product.collection || p.category === product.category));
+      const others = products.filter((p) => p.id !== product.id && !sameGroup.includes(p));
+      const related = [...sameGroup, ...others].slice(0, 4);
+      document.getElementById("relatedGrid").innerHTML = related.map((p) => RD_APP.createProductCardHTML(p, { modelFirst: false })).join("");
     })();
   </script>
 </body>
