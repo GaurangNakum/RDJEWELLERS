@@ -93,9 +93,9 @@
         <!-- Sidebar Filters -->
         <aside class="filter-sidebar" id="filterSidebar" aria-label="Filter Catalogue">
           <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:16px;">
-            <strong style="font-family:var(--font-serif); font-size:1.35rem;">Refine Selection</strong>
-            <div style="display:flex; align-items:center; gap:12px;">
-              <button type="button" id="resetFiltersBtn" class="text-link" style="font-size:0.8rem;">Reset All</button>
+            <strong style="font-family:var(--font-serif); font-size:clamp(1.16rem, 4.4vw, 1.35rem); line-height:1.2;">Refine Selection</strong>
+            <div style="display:flex; align-items:center; gap:12px; flex-shrink:0;">
+              <button type="button" id="resetFiltersBtn" class="text-link" style="font-size:0.8rem; white-space:nowrap;">Reset All</button>
               <button type="button" id="closeFiltersBtn" class="icon-btn mobile-filter-close" aria-label="Close filters">✕</button>
             </div>
           </div>
@@ -144,7 +144,7 @@
           </div>
 
           <div class="mobile-filter-apply">
-            <button type="button" id="applyFiltersCloseBtn" class="btn btn-primary" style="width:100%;">Show <span id="drawerResultsCount">95</span> Designs</button>
+            <button type="button" id="applyFiltersCloseBtn" class="btn btn-primary" style="width:100%;"><span>Show <span id="drawerResultsCount">95</span> Designs</span></button>
           </div>
         </aside>
 
@@ -3219,11 +3219,27 @@
           if (cb.value === initialOccasion) cb.checked = true;
         });
       }
+      function scrollCollectionPillIntoView(pill, instant) {
+        const strip = document.getElementById("collectionFilterStrip");
+        if (!strip || !pill || strip.scrollWidth <= strip.clientWidth) return;
+        const stripRect = strip.getBoundingClientRect();
+        const pillRect = pill.getBoundingClientRect();
+        const targetLeft = strip.scrollLeft + (pillRect.left - stripRect.left) - (stripRect.width - pillRect.width) / 2;
+        strip.scrollTo({
+          left: Math.max(0, targetLeft),
+          behavior: instant ? "auto" : "smooth"
+        });
+      }
+
       if (initialCol) {
         activeCollection = initialCol;
+        let matchedPill = null;
         document.querySelectorAll("#collectionFilterStrip .filter-pill").forEach((pill) => {
-          pill.classList.toggle("active", pill.dataset.collection === activeCollection);
+          const isMatch = pill.dataset.collection === activeCollection;
+          pill.classList.toggle("active", isMatch);
+          if (isMatch) matchedPill = pill;
         });
+        if (matchedPill) scrollCollectionPillIntoView(matchedPill, true);
       }
 
       const metalHeadings = {
@@ -3327,6 +3343,7 @@
         activeCollection = pill.getAttribute("data-collection");
         document.querySelectorAll("#collectionFilterStrip .filter-pill").forEach((p) => p.classList.remove("active"));
         pill.classList.add("active");
+        scrollCollectionPillIntoView(pill, false);
         applyFilters();
       });
 
@@ -3377,9 +3394,13 @@
         document.querySelectorAll('.filter-sidebar input[type="checkbox"]').forEach((cb) => (cb.checked = false));
         document.getElementById("sortSelect").value = "featured";
         activeCollection = "all";
+        let allPill = null;
         document.querySelectorAll("#collectionFilterStrip .filter-pill").forEach((p) => {
-          p.classList.toggle("active", p.dataset.collection === "all");
+          const isAll = p.dataset.collection === "all";
+          p.classList.toggle("active", isAll);
+          if (isAll) allPill = p;
         });
+        if (allPill) scrollCollectionPillIntoView(allPill, false);
         applyFilters();
       }
 
@@ -3396,7 +3417,11 @@
 
       function openMobileFilters() {
         document.getElementById("mobileNavDrawer")?.classList.remove("open");
-        document.getElementById("quickViewModal")?.classList.remove("open");
+        const qvModal = document.getElementById("quickViewModal");
+        if (qvModal) {
+          qvModal.classList.remove("open");
+          qvModal.setAttribute("aria-hidden", "true");
+        }
         document.getElementById("drawerBackdrop")?.classList.add("open");
         filterSidebar?.classList.add("open");
         openFiltersBtn?.setAttribute("aria-expanded", "true");
