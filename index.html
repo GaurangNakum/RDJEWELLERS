@@ -21,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="assets/images/hero-parampara-bridal.jpg" fetchpriority="high">
-  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261228b">
 </head>
 <body>
   <div class="announcement-bar">
@@ -37,7 +37,7 @@
         <div class="nav-item"><a href="catalogue.html?metal=gold" class="nav-link">Gold</a></div>
         <div class="nav-item"><a href="catalogue.html?metal=silver" class="nav-link">Silver</a></div>
         <div class="nav-item"><a href="catalogue.html?metal=diamond" class="nav-link">Diamonds</a></div>
-        <div class="nav-item"><a href="mens-kids.html" class="nav-link">Men &amp; Kids</a></div>
+        <div class="nav-item"><a href="catalogue.html?group=mens-kids" class="nav-link">Men &amp; Kids</a></div>
       </nav>
       <a href="index.html" class="brand-logo header-brand-center" aria-label="R. D. Jewellers Home">
         <img src="rd-logo-header.png" alt="R. D. Jewellers" class="header-crest-img" width="864" height="848">
@@ -61,7 +61,7 @@
                 <a href="catalogue.html?category=Rings">Solitaire &amp; Band Rings</a>
                 <a href="catalogue.html?category=Earrings">Jhumkas, Drops &amp; Hoops</a>
                 <a href="catalogue.html?category=Bangles%20%26%20Bracelets">Kadas &amp; Bracelets</a>
-                <a href="mens-kids.html">Men's &amp; Kids' Jewellery</a>
+                <a href="catalogue.html?group=mens-kids">Men's &amp; Kids' Jewellery</a>
               </div>
             </div>
           </div>
@@ -97,7 +97,6 @@
               <p class="hero-desc">Complete 22K gold shadi trousseaus&mdash;sculpted temple chokers, layered rani haars, maang tikkas, jhumkas, and kadas crafted for the modern bride.</p>
             </div>
           </div>
-          <a href="catalogue.html?occasion=Bridal" class="hero-slide-link" aria-label="Explore Bridal Gold Collection"></a>
         </div>
 
         <div class="hero-slide dark" data-slide="1">
@@ -110,7 +109,6 @@
               <p class="hero-desc">Hand-carved 22K temple chokers, heirloom haars, and filigree jhumkas sculpted by master goldsmiths for timeless bridal grandeur.</p>
             </div>
           </div>
-          <a href="catalogue.html?metal=gold" class="hero-slide-link" aria-label="Explore 22K Gold Collection"></a>
         </div>
 
         <div class="hero-slide dark" data-slide="2">
@@ -123,7 +121,6 @@
               <p class="hero-desc">EF-VVS natural diamonds set in 18K rose, white, and yellow gold. Every solitaire carries an independent laser-inscribed certification.</p>
             </div>
           </div>
-          <a href="catalogue.html?metal=diamond" class="hero-slide-link" aria-label="Explore Certified Diamonds Collection"></a>
         </div>
 
         <div class="hero-slide light-theme" data-slide="3">
@@ -136,7 +133,6 @@
               <p class="hero-desc">Featherlight rhodium-plated and 18K rose-gold vermeil 925 silver chains, rings, and hoops crafted for modern daily elegance.</p>
             </div>
           </div>
-          <a href="catalogue.html?metal=silver" class="hero-slide-link" aria-label="Explore 925 Silver Collection"></a>
         </div>
       </div>
 
@@ -210,6 +206,10 @@
               <div class="story-ring"><img src="assets/images/prod-gold-rani-haar.jpg" alt="New &amp; Latest" draggable="false"></div>
               <span>New &amp; Latest</span>
             </a>
+            <a href="catalogue.html?occasion=Bridal" class="story-card">
+              <div class="story-ring"><img src="assets/images/model-gold-festive.jpg" alt="Bridal Gold" draggable="false"></div>
+              <span>Bridal Gold</span>
+            </a>
             <a href="catalogue.html?category=Necklaces" class="story-card">
               <div class="story-ring"><img src="assets/images/prod-diamond-necklace.jpg" alt="Necklaces" draggable="false"></div>
               <span>Necklaces</span>
@@ -226,11 +226,11 @@
               <div class="story-ring"><img src="assets/images/prod-gold-bridal-kangan.jpg" alt="Bangles &amp; Bracelets" draggable="false"></div>
               <span>Bangles &amp; Bracelets</span>
             </a>
-            <a href="mens-kids.html#mens" class="story-card">
+            <a href="catalogue.html?category=Men%27s%20Jewellery" class="story-card">
               <div class="story-ring"><img src="assets/images/prod-mens-gold-kada.jpg" alt="Men's Jewellery" draggable="false"></div>
               <span>Men's Jewellery</span>
             </a>
-            <a href="mens-kids.html#kids" class="story-card">
+            <a href="catalogue.html?category=Kids%27%20Jewellery" class="story-card">
               <div class="story-ring"><img src="assets/images/prod-silver-bracelet.jpg" alt="Kids' Jewellery" draggable="false"></div>
               <span>Kids' Jewellery</span>
             </a>
@@ -245,10 +245,6 @@
             <a href="catalogue.html?metal=diamond" class="story-card">
               <div class="story-ring"><img src="assets/images/bold-diamond-campaign.jpg" alt="Certified Diamonds" draggable="false"></div>
               <span>Certified Diamonds</span>
-            </a>
-            <a href="catalogue.html?occasion=Bridal" class="story-card">
-              <div class="story-ring"><img src="assets/images/model-gold-festive.jpg" alt="Bridal Gold" draggable="false"></div>
-              <span>Bridal Gold</span>
             </a>
           </div>
           <button type="button" class="story-nav-btn next" id="storyNext" aria-label="Scroll categories right">
@@ -466,7 +462,7 @@
             <li><a href="catalogue.html?category=Rings">Solitaire &amp; Band Rings</a></li>
             <li><a href="catalogue.html?category=Earrings">Jhumkas &amp; Hoops</a></li>
             <li><a href="catalogue.html?category=Bangles%20%26%20Bracelets">Kadas &amp; Bracelets</a></li>
-            <li><a href="mens-kids.html">Men's &amp; Kids' Jewellery</a></li>
+            <li><a href="catalogue.html?group=mens-kids">Men's &amp; Kids' Jewellery</a></li>
           </ul>
         </div>
         <div class="footer-col">
@@ -491,8 +487,8 @@
     </div>
   </footer>
 
-  <script src="assets/js/catalog-data.js"></script>
-  <script src="assets/js/app.js"></script>
+  <script src="assets/js/catalog-data.js?v=20261228b"></script>
+  <script src="assets/js/app.js?v=20261228b"></script>
   <script>
     (function () {
       RD_APP.renderGlobalChrome("home");

@@ -296,14 +296,19 @@ ol {
 }
 
 .btn-whatsapp {
-  background: linear-gradient(135deg, #1b7a46, #135c34);
+  background-color: #166c3e;
+  background-image: linear-gradient(135deg, #1b7a46, #135c34);
   color: #ffffff;
   border: 1px solid rgba(255, 255, 255, 0.24);
   gap: 6px;
 }
 
-.btn-whatsapp:hover {
-  background: linear-gradient(135deg, #218f53, #176c3d);
+.btn-whatsapp:hover,
+.btn-whatsapp:focus-visible,
+.btn-whatsapp:active,
+.btn-whatsapp:visited {
+  background-color: #1b7a46;
+  background-image: linear-gradient(135deg, #218f53, #176c3d);
   color: #ffffff;
   border-color: rgba(255, 255, 255, 0.45);
   box-shadow: 0 10px 24px rgba(19, 92, 52, 0.28);
@@ -1352,8 +1357,24 @@ ol {
 }
 
 .active-filter-chip[hidden],
-.filter-count-badge[hidden] {
+.filter-count-badge[hidden],
+.mens-kids-quickbar[hidden] {
   display: none !important;
+}
+
+.mens-kids-quickbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding-top: 10px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.mens-kids-quickbar .filter-pill {
+  padding: 6px 14px;
+  font-size: 0.78rem;
 }
 
 @media (max-width: 768px) {
@@ -1443,17 +1464,21 @@ ol {
   display: flex;
   gap: 8px;
   opacity: 0;
+  pointer-events: none;
   transform: translateY(8px);
   transition: opacity 0.25s ease, transform 0.25s ease;
 }
 
-.product-card:hover .quick-actions-bar {
+.product-card:hover .quick-actions-bar,
+.product-card:focus-within .quick-actions-bar {
   opacity: 1;
+  pointer-events: auto;
   transform: translateY(0);
 }
 
 .quick-actions-bar .btn {
   flex: 1;
+  min-width: 0;
   padding: 9px 10px;
   font-size: 0.76rem;
 }
@@ -1530,27 +1555,20 @@ ol {
   flex-shrink: 0;
 }
 
-.product-mobile-actions {
-  display: none;
-  gap: 8px;
-  margin-top: 10px;
-}
-
-.product-mobile-actions .btn {
-  flex: 1;
-  min-width: 0;
-  padding: 8px 10px;
-  font-size: 0.74rem;
-}
-
 @media (hover: none), (max-width: 900px) {
   .quick-actions-bar {
-    display: none;
+    left: 8px;
+    right: 8px;
+    bottom: 8px;
+    gap: 6px;
+    opacity: 1;
+    pointer-events: auto;
+    transform: none;
   }
 
-  .product-mobile-actions {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
+  .quick-actions-bar .btn {
+    padding: 7px 8px;
+    font-size: 0.72rem;
   }
 }
 
@@ -2407,19 +2425,23 @@ ol {
   place-items: center;
   padding: 20px;
   pointer-events: none;
+  visibility: hidden;
   opacity: 0;
-  transition: opacity 0.25s ease;
+  transition: opacity 0.25s ease, visibility 0s linear 0.25s;
 }
 
 .modal.open {
   pointer-events: auto;
+  visibility: visible;
   opacity: 1;
+  transition: opacity 0.25s ease, visibility 0s linear 0s;
 }
 
 .modal-card {
   width: min(860px, 100%);
-  max-height: 90vh;
+  max-height: 88dvh;
   overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
   background: var(--bg-surface);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-lg);
@@ -2431,11 +2453,13 @@ ol {
   position: absolute;
   top: 16px;
   right: 16px;
-  z-index: 2;
+  z-index: 5;
   width: 36px;
   height: 36px;
   border-radius: 50%;
   background: var(--bg-warm);
+  color: var(--ink-primary);
+  border: 1px solid var(--border-subtle);
   display: grid;
   place-items: center;
 }

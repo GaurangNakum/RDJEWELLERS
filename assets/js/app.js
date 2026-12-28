@@ -74,11 +74,6 @@
             <span>${product.occasion}</span>
           </div>
           <a class="product-title" href="#preview-${product.id}" data-quick-view="${product.id}">${product.name}</a>
-          <div class="product-purity">${product.purity} • ${product.weightGrams}</div>
-          <div class="product-mobile-actions">
-            <button type="button" class="btn btn-outline btn-sm" data-quick-view="${product.id}">Preview</button>
-            <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm" data-whatsapp-inquiry="true">${WA_ICON_SVG}<span>WhatsApp</span></a>
-          </div>
         </div>
       </article>
     `;
@@ -102,7 +97,7 @@
               <div class="nav-item"><a href="catalogue.html?metal=gold" class="nav-link">Gold</a></div>
               <div class="nav-item"><a href="catalogue.html?metal=silver" class="nav-link">Silver</a></div>
               <div class="nav-item"><a href="catalogue.html?metal=diamond" class="nav-link">Diamonds</a></div>
-              <div class="nav-item"><a href="mens-kids.html" class="nav-link ${activePage === "mens-kids" ? "active" : ""}">Men &amp; Kids</a></div>
+              <div class="nav-item"><a href="catalogue.html?group=mens-kids" class="nav-link">Men &amp; Kids</a></div>
             </nav>
             <a href="index.html" class="brand-logo header-brand-center" aria-label="R. D. Jewellers Home">
               <img src="rd-logo-header.png" alt="R. D. Jewellers" class="header-crest-img" width="864" height="848">
@@ -126,7 +121,7 @@
                       <a href="catalogue.html?category=Rings">Solitaire & Band Rings</a>
                       <a href="catalogue.html?category=Earrings">Jhumkas, Drops & Hoops</a>
                       <a href="catalogue.html?category=Bangles%20%26%20Bracelets">Kadas & Bracelets</a>
-                      <a href="mens-kids.html">Men's &amp; Kids' Jewellery</a>
+                      <a href="catalogue.html?group=mens-kids">Men's &amp; Kids' Jewellery</a>
                     </div>
                   </div>
                 </div>
@@ -192,7 +187,7 @@
                   <li><a href="catalogue.html?category=Rings">Solitaire & Band Rings</a></li>
                   <li><a href="catalogue.html?category=Earrings">Jhumkas & Hoops</a></li>
                   <li><a href="catalogue.html?category=Bangles%20%26%20Bracelets">Kadas & Bracelets</a></li>
-                  <li><a href="mens-kids.html">Men's &amp; Kids' Jewellery</a></li>
+                  <li><a href="catalogue.html?group=mens-kids">Men's &amp; Kids' Jewellery</a></li>
                 </ul>
               </div>
               <div class="footer-col">
@@ -246,7 +241,7 @@
           <a href="catalogue.html?metal=gold" class="nav-link">22K & 18K Gold</a>
           <a href="catalogue.html?metal=silver" class="nav-link">925 Sterling Silver</a>
           <a href="catalogue.html?metal=diamond" class="nav-link">Certified Diamonds</a>
-          <a href="mens-kids.html" class="nav-link">Men's &amp; Kids' Jewellery</a>
+          <a href="catalogue.html?group=mens-kids" class="nav-link">Men's &amp; Kids' Jewellery</a>
           <a href="bespoke.html" class="nav-link">Bespoke &amp; Gold Exchange</a>
           <a href="about.html" class="nav-link">About Us</a>
           <a href="contact.html" class="nav-link">Contact Us</a>
@@ -328,7 +323,7 @@
             <div class="breakup-row"><span>Weight</span><span>${p.weightGrams}</span></div>
           </div>
           <div class="qv-cta-row">
-            <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" data-whatsapp-inquiry="true">${WA_ICON_SVG}<span>Inquiry on WhatsApp</span></a>
+            <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" data-whatsapp-inquiry="true">${WA_ICON_SVG}<span>Inquire on WhatsApp</span></a>
           </div>
         </div>
       </div>
@@ -353,7 +348,8 @@
     });
 
     document.addEventListener("click", (e) => {
-      const target = e.target;
+      const target = e.target instanceof Element ? e.target : e.target?.parentElement;
+      if (!target) return;
 
       if (target.closest("#openMobileNav")) {
         closeAllOverlays();
@@ -364,8 +360,10 @@
       }
       if (
         target.id === "drawerBackdrop" ||
+        target.id === "quickViewModal" ||
         target.id === "closeMobileNav" ||
-        target.id === "closeQuickView"
+        target.id === "closeQuickView" ||
+        target.closest("#closeMobileNav, #closeQuickView")
       ) {
         closeAllOverlays();
         return;
