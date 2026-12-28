@@ -31,396 +31,6 @@ window.RD_CATALOG = {
   },
   "products": [
     {
-      "id": "rd-dmk-01",
-      "sku": "RDD-NK-0001",
-      "collection": "diamond-necklaces",
-      "name": "Emerald Bead Multi-Strand & Diamond Medallion Necklace",
-      "metal": "diamond",
-      "metalLabel": "Diamond",
-      "purity": "18K Gold, Diamonds & Emeralds",
-      "category": "Necklaces",
-      "occasion": "Bridal",
-      "badge": "Bridal",
-      "isLatest": true,
-      "containFit": false,
-      "image": "New_imgs/other_new/clean/07.webp",
-      "modelImage": "",
-      "modelPosition": "center center",
-      "weightGrams": "Approx. 74.2 g",
-      "certification": "IGI Certified Diamonds & BIS Hallmark",
-      "craftStyle": "Multi-Strand Emerald-Pearl Mala & Diamond Tassel Medallion",
-      "finishes": [
-        "18K White & Yellow Gold"
-      ],
-      "sizes": [
-        "18–20 in Bridal Length"
-      ],
-      "description": "Opulent bridal necklace pairing five strands of natural emerald beads and seed pearls with a grand diamond lattice medallion and five emerald tassel drops.",
-      "highlights": [
-        "IGI Certified EF-VVS Natural Diamonds",
-        "Approximate Reference Weight: 74.2 g",
-        "Hand-knotted emerald & pearl strands with sculptural diamond centerpiece"
-      ]
-    },
-    {
-      "id": "rd-dmk-02",
-      "sku": "RDD-NK-0002",
-      "collection": "diamond-necklaces",
-      "name": "Pearl & Emerald Triple-Strand Kite-Emerald Diamond Necklace",
-      "metal": "diamond",
-      "metalLabel": "Diamond",
-      "purity": "18K Rose Gold, Diamonds & Emeralds",
-      "category": "Necklaces",
-      "occasion": "Bridal",
-      "badge": "Bridal",
-      "isLatest": true,
-      "containFit": false,
-      "image": "New_imgs/other_new/clean/08.webp",
-      "modelImage": "",
-      "modelPosition": "center center",
-      "weightGrams": "Approx. 46.5 g",
-      "certification": "IGI Certified Diamonds & BIS Hallmark",
-      "craftStyle": "Triple Pearl-Emerald Strand & Kite-Emerald Paisley Pendant",
-      "finishes": [
-        "18K Rose Gold"
-      ],
-      "sizes": [
-        "18 in Statement Length"
-      ],
-      "description": "Luminous triple-strand freshwater pearl and emerald necklace crowned with an architectural rose-gold diamond paisley pendant centering a kite-cut emerald.",
-      "highlights": [
-        "IGI Certified Natural Diamonds",
-        "Approximate Reference Weight: 46.5 g",
-        "Articulated pear-diamond drop fringe around kite emerald"
-      ]
-    },
-    {
-      "id": "rd-dmk-04",
-      "sku": "RDD-NK-0004",
-      "collection": "diamond-necklaces",
-      "name": "Marquise Diamond Floral Leaf Collar & Triple-Emerald Necklace",
-      "metal": "diamond",
-      "metalLabel": "Diamond",
-      "purity": "18K Gold, Diamonds & Emeralds",
-      "category": "Necklaces",
-      "occasion": "Bridal",
-      "badge": "Bridal",
-      "isLatest": true,
-      "containFit": false,
-      "image": "New_imgs/other_new/clean/10.webp",
-      "modelImage": "",
-      "modelPosition": "center center",
-      "weightGrams": "Approx. 42.8 g",
-      "certification": "IGI Certified Diamonds & BIS Hallmark",
-      "craftStyle": "Marquise Leaf Pavé Vine & Triple Pear-Emerald Drops",
-      "finishes": [
-        "18K Gold & Rhodium Finish"
-      ],
-      "sizes": [
-        "16 in Collar Fit"
-      ],
-      "description": "Sculpted botanical diamond collar woven with marquise and pear diamond foliage, accented by three vivid haloed pear-cut emerald drops.",
-      "highlights": [
-        "IGI Certified EF-VVS Diamonds",
-        "Approximate Reference Weight: 42.8 g",
-        "Contoured collar engineered to sit effortlessly on the collarbone"
-      ]
-    },
-    {
-      "id": "rd-dmk-07",
-      "sku": "RDD-NK-0007",
-      "collection": "diamond-necklaces",
-      "name": "Royal Cushion-Ruby & Pear-Drop Diamond Fringe Choker",
-      "metal": "diamond",
-      "metalLabel": "Diamond",
-      "purity": "18K White Gold, Diamonds & Rubies",
-      "category": "Necklaces",
-      "occasion": "Bridal",
-      "badge": "Bridal",
-      "isLatest": true,
-      "containFit": false,
-      "image": "New_imgs/other_new/clean/s31.webp",
-      "modelImage": "",
-      "modelPosition": "center center",
-      "weightGrams": "Approx. 48.5 g",
-      "certification": "IGI Certified Diamonds (8.25 ct) & Rubies (14.50 ct)",
-      "craftStyle": "Cushion-Ruby Rivière Line & Cascading Pear-Diamond Fringe",
-      "finishes": [
-        "18K White Gold"
-      ],
-      "sizes": [
-        "16 in Collar Choker"
-      ],
-      "description": "Red-carpet 18K white gold choker centering a line of vibrant cushion-cut rubies framed by twin diamond rows and a sweeping cascade of pear-shaped diamond drops.",
-      "highlights": [
-        "8.25 ct IGI Certified Diamonds & 14.50 ct Rubies",
-        "Approximate Reference Weight: 48.5 g",
-        "18K White Gold articulated bridal rivière setting"
-      ]
-    },
-    {
-      "id": "rd-dmk-06",
-      "sku": "RDD-NK-0006",
-      "collection": "diamond-necklaces",
-      "name": "Asymmetric Graduated Pear-Drop Diamond Tennis Necklace",
-      "metal": "diamond",
-      "metalLabel": "Diamond",
-      "purity": "18K Gold & Diamonds",
-      "category": "Necklaces",
-      "occasion": "Bridal",
-      "badge": "Bridal",
-      "isLatest": true,
-      "containFit": false,
-      "image": "New_imgs/other_new/clean/13.webp",
-      "modelImage": "",
-      "modelPosition": "center center",
-      "weightGrams": "Approx. 19.8 g",
-      "certification": "IGI Certified Diamonds & BIS Hallmark",
-      "craftStyle": "Bezel Teardrop Diamonds & Single-Line Tennis Half",
-      "finishes": [
-        "18K Yellow Gold"
-      ],
-      "sizes": [
-        "16 in Collar Fit"
-      ],
-      "description": "Contemporary asymmetric 18K gold tennis necklace uniting crisp round diamonds on one side with graduated gold-bezel pear diamond drops culminating in a teardrop solitaire.",
-      "highlights": [
-        "IGI Certified EF-VVS Diamonds",
-        "Approximate Reference Weight: 19.8 g",
-        "Modern asymmetric couture profile in 18K hallmarked gold"
-      ]
-    },
-    {
-      "id": "rd-dmk-03",
-      "sku": "RDD-NK-0003",
-      "collection": "diamond-necklaces",
-      "name": "Diamond Tennis Lariat Necklace with Emerald & Blue Tassels",
-      "metal": "diamond",
-      "metalLabel": "Diamond",
-      "purity": "18K Gold, Diamonds & Emerald",
-      "category": "Necklaces",
-      "occasion": "Festive",
-      "badge": "Latest",
-      "isLatest": true,
-      "containFit": false,
-      "image": "New_imgs/other_new/clean/09.webp",
-      "modelImage": "",
-      "modelPosition": "center center",
-      "weightGrams": "Approx. 38.6 g",
-      "certification": "IGI Certified Diamonds & BIS Hallmark",
-      "craftStyle": "Diamond Tennis Chain, Octagonal Emerald & Sapphire Tassels",
-      "finishes": [
-        "18K Yellow & White Gold"
-      ],
-      "sizes": [
-        "18 in Lariat Drape"
-      ],
-      "description": "High-fashion diamond tennis lariat anchored by an octagonal step-cut emerald and twin articulated diamond chains cascading into sapphire-blue beaded tassels.",
-      "highlights": [
-        "IGI Certified Natural Diamonds",
-        "Approximate Reference Weight: 38.6 g",
-        "Dramatic Y-silhouette sculpted for cocktail & reception evenings"
-      ]
-    },
-    {
-      "id": "rd-dmk-05",
-      "sku": "RDD-NK-0005",
-      "collection": "diamond-necklaces",
-      "name": "Geometric Diamond-Link & Emerald Rosette Pendant Necklace",
-      "metal": "diamond",
-      "metalLabel": "Diamond",
-      "purity": "18K Gold, Diamonds & Emerald",
-      "category": "Necklaces",
-      "occasion": "Festive",
-      "badge": "Latest",
-      "isLatest": true,
-      "containFit": false,
-      "image": "New_imgs/other_new/clean/11.webp",
-      "modelImage": "",
-      "modelPosition": "center center",
-      "weightGrams": "Approx. 28.4 g",
-      "certification": "IGI Certified Diamonds & BIS Hallmark",
-      "craftStyle": "Open-Rhombus Diamond Chain & Swirl Rosette Medallion",
-      "finishes": [
-        "18K Gold"
-      ],
-      "sizes": [
-        "17 in Medium Drape"
-      ],
-      "description": "Refined diamond-studded geometric rhombus chain suspending a swirling concentric diamond rosette medallion set with a central cushion emerald.",
-      "highlights": [
-        "IGI Certified Natural Diamonds",
-        "Approximate Reference Weight: 28.4 g",
-        "Balanced festive elegance from reception to sangeet"
-      ]
-    },
-    {
-      "id": "rd-dmc-01",
-      "sku": "RDD-CL-0001",
-      "collection": "diamond-classics",
-      "name": "Graduated Tennis & Pear-Drop Solitaire Diamond Necklace",
-      "metal": "diamond",
-      "metalLabel": "Diamond",
-      "purity": "18K White Gold & IGI Diamonds",
-      "category": "Necklaces",
-      "occasion": "Bridal",
-      "badge": "Latest",
-      "isLatest": true,
-      "containFit": false,
-      "image": "assets/images/studio-diamond-necklace.webp",
-      "modelImage": "",
-      "modelPosition": "center center",
-      "weightGrams": "Showroom Verified",
-      "certification": "IGI Certified EF-VVS Diamonds",
-      "craftStyle": "Graduated Four-Prong Rivière & Center Pear Drop",
-      "finishes": [
-        "18K White Gold"
-      ],
-      "sizes": [
-        "16 in Collar Fit"
-      ],
-      "description": "Graduated round brilliant IGI-certified diamond tennis necklace tapering gracefully along the collarbone into a sparkling pear-cut center drop.",
-      "highlights": [
-        "IGI Certified EF-VVS Natural Diamonds",
-        "Graduated four-prong 18K white gold setting",
-        "Available for custom ordering & viewing at R. D. Jewellers, Rajkot"
-      ]
-    },
-    {
-      "id": "rd-dmc-03",
-      "sku": "RDD-RG-0001",
-      "collection": "diamond-classics",
-      "name": "Classic Cathedral Solitaire 18K Diamond Ring",
-      "metal": "diamond",
-      "metalLabel": "Diamond",
-      "purity": "18K White Gold & IGI Diamonds",
-      "category": "Rings",
-      "occasion": "Bridal",
-      "badge": "Latest",
-      "isLatest": true,
-      "containFit": false,
-      "image": "assets/images/studio-diamond-ring.webp",
-      "modelImage": "",
-      "modelPosition": "center center",
-      "weightGrams": "Showroom Verified",
-      "certification": "IGI Certified EF-VVS Diamonds",
-      "craftStyle": "Cathedral Gallery & Prong-Set Round Brilliant Solitaire",
-      "finishes": [
-        "18K White Gold"
-      ],
-      "sizes": [
-        "10",
-        "12",
-        "14",
-        "16",
-        "Custom Sizing"
-      ],
-      "description": "Timeless solitaire diamond engagement ring featuring a mirror-polished 18K white gold cathedral band elevating a brilliant round-cut solitaire.",
-      "highlights": [
-        "IGI Certified EF-VVS Natural Solitaire Diamond",
-        "Raised cathedral gallery maximising light return",
-        "Custom ring sizing available at R. D. Jewellers, Rajkot"
-      ]
-    },
-    {
-      "id": "rd-dmc-02",
-      "sku": "RDD-ER-0001",
-      "collection": "diamond-classics",
-      "name": "Oval-Stud & Pear-Drop Solitaire Diamond Earrings",
-      "metal": "diamond",
-      "metalLabel": "Diamond",
-      "purity": "18K White Gold & IGI Diamonds",
-      "category": "Earrings",
-      "occasion": "Festive",
-      "badge": "Latest",
-      "isLatest": true,
-      "containFit": false,
-      "image": "assets/images/studio-diamond-earrings.webp",
-      "modelImage": "",
-      "modelPosition": "center center",
-      "weightGrams": "Showroom Verified",
-      "certification": "IGI Certified EF-VVS Diamonds",
-      "craftStyle": "Articulated Oval Diamond Stud & Pear Solitaire Drop",
-      "finishes": [
-        "18K White Gold"
-      ],
-      "sizes": [
-        "Standard Push-Back Post Pair"
-      ],
-      "description": "Matched pair of solitaire diamond drop earrings uniting an oval-cut diamond top post with a luminous articulated pear-shaped diamond drop.",
-      "highlights": [
-        "IGI Certified EF-VVS Natural Diamonds",
-        "Articulated drop link for subtle movement",
-        "Available for viewing & bespoke sizing at R. D. Jewellers, Rajkot"
-      ]
-    },
-    {
-      "id": "rd-gnk-02",
-      "sku": "RDG-NK-0002",
-      "collection": "gold-necklaces",
-      "name": "Traditional Multi-Strand Gold Rani Haar & Jhumka Set",
-      "metal": "gold",
-      "metalLabel": "Gold",
-      "purity": "22K BIS 916 Gold",
-      "category": "Necklaces",
-      "subCategory": "Earrings",
-      "occasion": "Bridal",
-      "badge": "Bridal",
-      "isLatest": true,
-      "containFit": false,
-      "image": "New_imgs/other_new/clean/05.webp",
-      "modelImage": "",
-      "modelPosition": "center center",
-      "weightGrams": "Approx. 52.4 g",
-      "certification": "BIS 916 HUID Hallmarked",
-      "craftStyle": "Multi-Strand Gold Beads, Kundan Centerpiece & Jhumkas",
-      "finishes": [
-        "22K Yellow Gold"
-      ],
-      "sizes": [
-        "22–24 in Adjustable Haar"
-      ],
-      "description": "Grand multi-strand 22K gold beaded rani haar framed with floral ghungroo side borders, an intricate kundan-emerald pendant, and matching gold jhumkas.",
-      "highlights": [
-        "100% BIS 916 HUID Hallmarked 22K Gold",
-        "Approximate Reference Weight: 52.4 g (Set)",
-        "Includes matching 22K gold bridal jhumka earrings"
-      ]
-    },
-    {
-      "id": "rd-gnk-01",
-      "sku": "RDG-NK-0001",
-      "collection": "gold-necklaces",
-      "name": "Antique Matte Gold Medallion Haar & Earrings Set",
-      "metal": "gold",
-      "metalLabel": "Gold",
-      "purity": "22K BIS 916 Gold",
-      "category": "Necklaces",
-      "subCategory": "Earrings",
-      "occasion": "Bridal",
-      "badge": "Bridal",
-      "isLatest": true,
-      "containFit": false,
-      "image": "New_imgs/other_new/clean/04.webp",
-      "modelImage": "",
-      "modelPosition": "center center",
-      "weightGrams": "Approx. 68.5 g",
-      "certification": "BIS 916 HUID Hallmarked",
-      "craftStyle": "Matte Antique Gold Medallion, Kemp Stones & Pearl Drops",
-      "finishes": [
-        "22K Antique Matte Gold"
-      ],
-      "sizes": [
-        "Adjustable Dori / Link Length"
-      ],
-      "description": "Heirloom-inspired antique 22K gold long haar studded with cabochon ruby and emerald links, sculpted sun-medallion pendant, pearl drops, and matching earrings.",
-      "highlights": [
-        "100% BIS 916 HUID Hallmarked 22K Gold",
-        "Approximate Reference Weight: 68.5 g (Complete Set)",
-        "Includes matching antique chaand drop earrings"
-      ]
-    },
-    {
       "id": "rd-gnk-06",
       "sku": "RDG-NK-0006",
       "collection": "gold-necklaces",
@@ -516,6 +126,72 @@ window.RD_CATALOG = {
         "100% BIS 916 HUID Hallmarked 22K Gold",
         "Approximate Reference Weight: 26.8 g (Set)",
         "Includes matching ruby-fringed 22K gold jhumkas"
+      ]
+    },
+    {
+      "id": "rd-gnk-02",
+      "sku": "RDG-NK-0002",
+      "collection": "gold-necklaces",
+      "name": "Traditional Multi-Strand Gold Rani Haar & Jhumka Set",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K BIS 916 Gold",
+      "category": "Necklaces",
+      "subCategory": "Earrings",
+      "occasion": "Bridal",
+      "badge": "Bridal",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/other_new/clean/05.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Approx. 52.4 g",
+      "certification": "BIS 916 HUID Hallmarked",
+      "craftStyle": "Multi-Strand Gold Beads, Kundan Centerpiece & Jhumkas",
+      "finishes": [
+        "22K Yellow Gold"
+      ],
+      "sizes": [
+        "22–24 in Adjustable Haar"
+      ],
+      "description": "Grand multi-strand 22K gold beaded rani haar framed with floral ghungroo side borders, an intricate kundan-emerald pendant, and matching gold jhumkas.",
+      "highlights": [
+        "100% BIS 916 HUID Hallmarked 22K Gold",
+        "Approximate Reference Weight: 52.4 g (Set)",
+        "Includes matching 22K gold bridal jhumka earrings"
+      ]
+    },
+    {
+      "id": "rd-gnk-01",
+      "sku": "RDG-NK-0001",
+      "collection": "gold-necklaces",
+      "name": "Antique Gold Peacock & Meenakari Crescent Haar & Earrings Set",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K BIS 916 Gold",
+      "category": "Necklaces",
+      "subCategory": "Earrings",
+      "occasion": "Bridal",
+      "badge": "Bridal",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/haars/haar_04_clean.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "BIS 916 HUID Hallmarked",
+      "craftStyle": "Antique Gold Peacock Filigree, Green-Ruby Meenakari & Ghungroo Drops",
+      "finishes": [
+        "22K Antique Matte Gold"
+      ],
+      "sizes": [
+        "Adjustable Dori / Link Length"
+      ],
+      "description": "Heirloom 22K antique gold bridal haar showcasing sculpted peacock links, a central floral meenakari medallion, a ruby-and-kundan crescent drop, antique ghungroo clusters, and matching festive earrings.",
+      "highlights": [
+        "100% BIS 916 HUID Hallmarked 22K Gold",
+        "Includes matching antique gold meenakari & ghungroo earrings",
+        "Available for viewing at R. D. Jewellers, Rajkot"
       ]
     },
     {
@@ -651,40 +327,6 @@ window.RD_CATALOG = {
       ]
     },
     {
-      "id": "rd-lbg-13",
-      "sku": "RDG-BG-0013",
-      "collection": "ladies-bangles",
-      "name": "Handcrafted Filigree & Meenakari 22K Gold Kada Bangles (Pair)",
-      "metal": "gold",
-      "metalLabel": "Gold",
-      "purity": "22K BIS 916 Gold",
-      "category": "Bangles & Bracelets",
-      "occasion": "Bridal",
-      "badge": "Bridal",
-      "isLatest": true,
-      "containFit": false,
-      "image": "New_imgs/other_new/clean/31.webp",
-      "modelImage": "",
-      "modelPosition": "center center",
-      "weightGrams": "Approx. 48.5 g",
-      "certification": "BIS 916 HUID Hallmarked",
-      "craftStyle": "Beaded Rawa Edges, Lattice Band & Enamel Plaques",
-      "finishes": [
-        "22K Yellow Gold"
-      ],
-      "sizes": [
-        "2.2 (54mm)",
-        "2.4 (57mm)",
-        "2.6 (60mm)"
-      ],
-      "description": "Heirloom pair of 22K gold filigree kadas framed with beaded borders and vibrant crimson-and-navy meenakari floral square medallions.",
-      "highlights": [
-        "100% BIS 916 HUID Hallmarked 22K Gold",
-        "Approximate Pair Weight: 48.5 g",
-        "Handcrafted bridal filigree & traditional meenakari inlays"
-      ]
-    },
-    {
       "id": "rd-lbg-14",
       "sku": "RDG-BG-0014",
       "collection": "ladies-bangles",
@@ -716,6 +358,40 @@ window.RD_CATALOG = {
         "100% BIS 916 HUID Hallmarked 22K Gold",
         "Approximate Set Weight: 42.5 g (Set of 3)",
         "Designed to wear stacked or individually"
+      ]
+    },
+    {
+      "id": "rd-lbg-13",
+      "sku": "RDG-BG-0013",
+      "collection": "ladies-bangles",
+      "name": "Handcrafted Filigree & Meenakari 22K Gold Kada Bangles (Pair)",
+      "metal": "gold",
+      "metalLabel": "Gold",
+      "purity": "22K BIS 916 Gold",
+      "category": "Bangles & Bracelets",
+      "occasion": "Bridal",
+      "badge": "Bridal",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/other_new/clean/31.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Approx. 48.5 g",
+      "certification": "BIS 916 HUID Hallmarked",
+      "craftStyle": "Beaded Rawa Edges, Lattice Band & Enamel Plaques",
+      "finishes": [
+        "22K Yellow Gold"
+      ],
+      "sizes": [
+        "2.2 (54mm)",
+        "2.4 (57mm)",
+        "2.6 (60mm)"
+      ],
+      "description": "Heirloom pair of 22K gold filigree kadas framed with beaded borders and vibrant crimson-and-navy meenakari floral square medallions.",
+      "highlights": [
+        "100% BIS 916 HUID Hallmarked 22K Gold",
+        "Approximate Pair Weight: 48.5 g",
+        "Handcrafted bridal filigree & traditional meenakari inlays"
       ]
     },
     {
@@ -1510,234 +1186,6 @@ window.RD_CATALOG = {
       ]
     },
     {
-      "id": "rd-slv-p01",
-      "sku": "RDS-PR-0001",
-      "collection": "silver-purse",
-      "name": "Dual-Tone Peacock & Floral Oxidised 925 Silver Purse",
-      "metal": "silver",
-      "metalLabel": "Silver",
-      "purity": "925 Sterling Silver",
-      "category": "Silver Purses & Clutches",
-      "occasion": "Bridal",
-      "badge": "Bridal",
-      "isLatest": true,
-      "containFit": false,
-      "image": "New_imgs/silver_purse/purse_01.webp",
-      "modelImage": "",
-      "modelPosition": "center center",
-      "weightGrams": "461.8 g",
-      "certification": "925 Sterling Silver Stamped",
-      "craftStyle": "Ganga-Jamuni Peacock Handle & Floral Engraving",
-      "finishes": [
-        "Oxidised 925 Silver",
-        "Dual-Tone Gold & Silver"
-      ],
-      "sizes": [
-        "Bridal & Trousseau Handbag Size"
-      ],
-      "description": "Statement handcrafted 925 sterling silver bridal purse featuring twin peacock motifs on the ring handle and dual-tone floral nakshi work.",
-      "highlights": [
-        "925 Sterling Silver heritage craftsmanship",
-        "Lined interior suited for weddings, gifting & trousseau",
-        "Available for viewing at R. D. Jewellers, Rajkot"
-      ]
-    },
-    {
-      "id": "rd-slv-p02",
-      "sku": "RDS-PR-0002",
-      "collection": "silver-purse",
-      "name": "Royal Elephant & Vine Trapezoid 925 Silver Purse",
-      "metal": "silver",
-      "metalLabel": "Silver",
-      "purity": "925 Sterling Silver",
-      "category": "Silver Purses & Clutches",
-      "occasion": "Bridal",
-      "badge": "Bridal",
-      "isLatest": true,
-      "containFit": false,
-      "image": "New_imgs/silver_purse/purse_02.webp",
-      "modelImage": "",
-      "modelPosition": "center center",
-      "weightGrams": "453.4 g",
-      "certification": "925 Sterling Silver Stamped",
-      "craftStyle": "Embossed Royal Elephants & Scrollwork",
-      "finishes": [
-        "Antique Oxidised 925 Silver"
-      ],
-      "sizes": [
-        "Bridal & Trousseau Handbag Size"
-      ],
-      "description": "Heritage trapezoid 925 silver top-handle purse richly carved with regal elephants amidst swirling floral vines.",
-      "highlights": [
-        "925 Sterling Silver heritage craftsmanship",
-        "Lined interior suited for weddings, gifting & trousseau",
-        "Available for viewing at R. D. Jewellers, Rajkot"
-      ]
-    },
-    {
-      "id": "rd-slv-p05",
-      "sku": "RDS-PR-0005",
-      "collection": "silver-purse",
-      "name": "Gold-Ribbed & Jhumka-Drop Cylindrical 925 Silver Purse",
-      "metal": "silver",
-      "metalLabel": "Silver",
-      "purity": "925 Sterling Silver",
-      "category": "Silver Purses & Clutches",
-      "occasion": "Bridal",
-      "badge": "Bridal",
-      "isLatest": true,
-      "containFit": false,
-      "image": "New_imgs/silver_purse/purse_05.webp",
-      "modelImage": "",
-      "modelPosition": "center center",
-      "weightGrams": "Showroom Verified",
-      "certification": "925 Sterling Silver Stamped",
-      "craftStyle": "Ganga-Jamuni Gold Ribs & Pearl Jhumka Drops",
-      "finishes": [
-        "Oxidised 925 Silver",
-        "Dual-Tone Gold & Silver"
-      ],
-      "sizes": [
-        "Bridal & Trousseau Handbag Size"
-      ],
-      "description": "Festive barrel 925 silver purse embellished with gold-plated vertical bands, miniature jhumka drops, and a sculpted handle crest.",
-      "highlights": [
-        "925 Sterling Silver heritage craftsmanship",
-        "Lined interior suited for weddings, gifting & trousseau",
-        "Available for viewing at R. D. Jewellers, Rajkot"
-      ]
-    },
-    {
-      "id": "rd-slv-p07",
-      "sku": "RDS-PR-0007",
-      "collection": "silver-purse",
-      "name": "Gold-Border Elephant & Floral 925 Silver Purse",
-      "metal": "silver",
-      "metalLabel": "Silver",
-      "purity": "925 Sterling Silver",
-      "category": "Silver Purses & Clutches",
-      "occasion": "Bridal",
-      "badge": "Bridal",
-      "isLatest": true,
-      "containFit": false,
-      "image": "New_imgs/silver_purse/purse_07.webp",
-      "modelImage": "",
-      "modelPosition": "center center",
-      "weightGrams": "Showroom Verified",
-      "certification": "925 Sterling Silver Stamped",
-      "craftStyle": "Ganga-Jamuni Gold Frame & Twin Elephants",
-      "finishes": [
-        "Oxidised 925 Silver",
-        "Dual-Tone Gold & Silver"
-      ],
-      "sizes": [
-        "Bridal & Trousseau Handbag Size"
-      ],
-      "description": "Showstopping dual-tone 925 silver bridal purse framed with gold-plated borders, carved elephants, and a golden circular handle.",
-      "highlights": [
-        "925 Sterling Silver heritage craftsmanship",
-        "Lined interior suited for weddings, gifting & trousseau",
-        "Available for viewing at R. D. Jewellers, Rajkot"
-      ]
-    },
-    {
-      "id": "rd-slv-p03",
-      "sku": "RDS-PR-0003",
-      "collection": "silver-purse",
-      "name": "Lattice Jaali Filigree 925 Silver Bridal Clutch",
-      "metal": "silver",
-      "metalLabel": "Silver",
-      "purity": "925 Sterling Silver",
-      "category": "Silver Purses & Clutches",
-      "occasion": "Festive",
-      "badge": "Silverware",
-      "isLatest": true,
-      "containFit": false,
-      "image": "New_imgs/silver_purse/purse_03.webp",
-      "modelImage": "",
-      "modelPosition": "center center",
-      "weightGrams": "372 g",
-      "certification": "925 Sterling Silver Stamped",
-      "craftStyle": "Geometric Open-Jaali Filigree Clasp",
-      "finishes": [
-        "Antique Oxidised 925 Silver"
-      ],
-      "sizes": [
-        "Bridal & Trousseau Handbag Size"
-      ],
-      "description": "Architectural cylindrical 925 silver bridal clutch sculpted with crisp geometric jaali lattice and a gemstone clasp.",
-      "highlights": [
-        "925 Sterling Silver heritage craftsmanship",
-        "Lined interior suited for weddings, gifting & trousseau",
-        "Available for viewing at R. D. Jewellers, Rajkot"
-      ]
-    },
-    {
-      "id": "rd-slv-p04",
-      "sku": "RDS-PR-0004",
-      "collection": "silver-purse",
-      "name": "Ribbed & Floral Engraved Barrel 925 Silver Purse",
-      "metal": "silver",
-      "metalLabel": "Silver",
-      "purity": "925 Sterling Silver",
-      "category": "Silver Purses & Clutches",
-      "occasion": "Festive",
-      "badge": "Silverware",
-      "isLatest": true,
-      "containFit": false,
-      "image": "New_imgs/silver_purse/purse_04.webp",
-      "modelImage": "",
-      "modelPosition": "center center",
-      "weightGrams": "448.4 g",
-      "certification": "925 Sterling Silver Stamped",
-      "craftStyle": "Fluted Vertical Ribs & Botanical Relief",
-      "finishes": [
-        "Antique Oxidised 925 Silver"
-      ],
-      "sizes": [
-        "Bridal & Trousseau Handbag Size"
-      ],
-      "description": "Classic round-handle 925 sterling silver purse combining bold fluted vertical panels with fine botanical engraving.",
-      "highlights": [
-        "925 Sterling Silver heritage craftsmanship",
-        "Lined interior suited for weddings, gifting & trousseau",
-        "Available for viewing at R. D. Jewellers, Rajkot"
-      ]
-    },
-    {
-      "id": "rd-slv-p06",
-      "sku": "RDS-PR-0006",
-      "collection": "silver-purse",
-      "name": "Navratna Stone & Lattice Dual-Tone 925 Silver Clutch",
-      "metal": "silver",
-      "metalLabel": "Silver",
-      "purity": "925 Sterling Silver",
-      "category": "Silver Purses & Clutches",
-      "occasion": "Festive",
-      "badge": "Silverware",
-      "isLatest": true,
-      "containFit": false,
-      "image": "New_imgs/silver_purse/purse_06.webp",
-      "modelImage": "",
-      "modelPosition": "center center",
-      "weightGrams": "Showroom Verified",
-      "certification": "925 Sterling Silver Stamped",
-      "craftStyle": "Multi-Gemstone Floral Crest & Gold Trim",
-      "finishes": [
-        "Oxidised 925 Silver",
-        "Dual-Tone Gold & Silver"
-      ],
-      "sizes": [
-        "Bridal & Trousseau Handbag Size"
-      ],
-      "description": "Luminous dual-tone lattice 925 silver clutch crowned with colourful Navratna stone flowers along the scalloped flap.",
-      "highlights": [
-        "925 Sterling Silver heritage craftsmanship",
-        "Lined interior suited for weddings, gifting & trousseau",
-        "Available for viewing at R. D. Jewellers, Rajkot"
-      ]
-    },
-    {
       "id": "rd-mgs-11",
       "sku": "RDG-MS-11",
       "collection": "mangalsutras",
@@ -2074,6 +1522,558 @@ window.RD_CATALOG = {
         "BIS HUID Hallmarked 18K Rose Gold",
         "Approximate Reference Weight: 12.8 g",
         "Refined single-strand black-bead collar drape"
+      ]
+    },
+    {
+      "id": "rd-dmk-01",
+      "sku": "RDD-NK-0001",
+      "collection": "diamond-necklaces",
+      "name": "Emerald Bead Multi-Strand & Diamond Medallion Necklace",
+      "metal": "diamond",
+      "metalLabel": "Diamond",
+      "purity": "18K Gold, Diamonds & Emeralds",
+      "category": "Necklaces",
+      "occasion": "Bridal",
+      "badge": "Bridal",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/other_new/clean/07.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Approx. 74.2 g",
+      "certification": "IGI Certified Diamonds & BIS Hallmark",
+      "craftStyle": "Multi-Strand Emerald-Pearl Mala & Diamond Tassel Medallion",
+      "finishes": [
+        "18K White & Yellow Gold"
+      ],
+      "sizes": [
+        "18–20 in Bridal Length"
+      ],
+      "description": "Opulent bridal necklace pairing five strands of natural emerald beads and seed pearls with a grand diamond lattice medallion and five emerald tassel drops.",
+      "highlights": [
+        "IGI Certified EF-VVS Natural Diamonds",
+        "Approximate Reference Weight: 74.2 g",
+        "Hand-knotted emerald & pearl strands with sculptural diamond centerpiece"
+      ]
+    },
+    {
+      "id": "rd-dmk-02",
+      "sku": "RDD-NK-0002",
+      "collection": "diamond-necklaces",
+      "name": "Pearl & Emerald Triple-Strand Kite-Emerald Diamond Necklace",
+      "metal": "diamond",
+      "metalLabel": "Diamond",
+      "purity": "18K Rose Gold, Diamonds & Emeralds",
+      "category": "Necklaces",
+      "occasion": "Bridal",
+      "badge": "Bridal",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/other_new/clean/08.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Approx. 46.5 g",
+      "certification": "IGI Certified Diamonds & BIS Hallmark",
+      "craftStyle": "Triple Pearl-Emerald Strand & Kite-Emerald Paisley Pendant",
+      "finishes": [
+        "18K Rose Gold"
+      ],
+      "sizes": [
+        "18 in Statement Length"
+      ],
+      "description": "Luminous triple-strand freshwater pearl and emerald necklace crowned with an architectural rose-gold diamond paisley pendant centering a kite-cut emerald.",
+      "highlights": [
+        "IGI Certified Natural Diamonds",
+        "Approximate Reference Weight: 46.5 g",
+        "Articulated pear-diamond drop fringe around kite emerald"
+      ]
+    },
+    {
+      "id": "rd-dmk-04",
+      "sku": "RDD-NK-0004",
+      "collection": "diamond-necklaces",
+      "name": "Marquise Diamond Floral Leaf Collar & Triple-Emerald Necklace",
+      "metal": "diamond",
+      "metalLabel": "Diamond",
+      "purity": "18K Gold, Diamonds & Emeralds",
+      "category": "Necklaces",
+      "occasion": "Bridal",
+      "badge": "Bridal",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/other_new/clean/10.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Approx. 42.8 g",
+      "certification": "IGI Certified Diamonds & BIS Hallmark",
+      "craftStyle": "Marquise Leaf Pavé Vine & Triple Pear-Emerald Drops",
+      "finishes": [
+        "18K Gold & Rhodium Finish"
+      ],
+      "sizes": [
+        "16 in Collar Fit"
+      ],
+      "description": "Sculpted botanical diamond collar woven with marquise and pear diamond foliage, accented by three vivid haloed pear-cut emerald drops.",
+      "highlights": [
+        "IGI Certified EF-VVS Diamonds",
+        "Approximate Reference Weight: 42.8 g",
+        "Contoured collar engineered to sit effortlessly on the collarbone"
+      ]
+    },
+    {
+      "id": "rd-dmk-07",
+      "sku": "RDD-NK-0007",
+      "collection": "diamond-necklaces",
+      "name": "Royal Cushion-Ruby & Pear-Drop Diamond Fringe Choker",
+      "metal": "diamond",
+      "metalLabel": "Diamond",
+      "purity": "18K White Gold, Diamonds & Rubies",
+      "category": "Necklaces",
+      "occasion": "Bridal",
+      "badge": "Bridal",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/other_new/clean/s31.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Approx. 48.5 g",
+      "certification": "IGI Certified Diamonds (8.25 ct) & Rubies (14.50 ct)",
+      "craftStyle": "Cushion-Ruby Rivière Line & Cascading Pear-Diamond Fringe",
+      "finishes": [
+        "18K White Gold"
+      ],
+      "sizes": [
+        "16 in Collar Choker"
+      ],
+      "description": "Red-carpet 18K white gold choker centering a line of vibrant cushion-cut rubies framed by twin diamond rows and a sweeping cascade of pear-shaped diamond drops.",
+      "highlights": [
+        "8.25 ct IGI Certified Diamonds & 14.50 ct Rubies",
+        "Approximate Reference Weight: 48.5 g",
+        "18K White Gold articulated bridal rivière setting"
+      ]
+    },
+    {
+      "id": "rd-dmk-06",
+      "sku": "RDD-NK-0006",
+      "collection": "diamond-necklaces",
+      "name": "Asymmetric Graduated Pear-Drop Diamond Tennis Necklace",
+      "metal": "diamond",
+      "metalLabel": "Diamond",
+      "purity": "18K Gold & Diamonds",
+      "category": "Necklaces",
+      "occasion": "Bridal",
+      "badge": "Bridal",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/other_new/clean/13.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Approx. 19.8 g",
+      "certification": "IGI Certified Diamonds & BIS Hallmark",
+      "craftStyle": "Bezel Teardrop Diamonds & Single-Line Tennis Half",
+      "finishes": [
+        "18K Yellow Gold"
+      ],
+      "sizes": [
+        "16 in Collar Fit"
+      ],
+      "description": "Contemporary asymmetric 18K gold tennis necklace uniting crisp round diamonds on one side with graduated gold-bezel pear diamond drops culminating in a teardrop solitaire.",
+      "highlights": [
+        "IGI Certified EF-VVS Diamonds",
+        "Approximate Reference Weight: 19.8 g",
+        "Modern asymmetric couture profile in 18K hallmarked gold"
+      ]
+    },
+    {
+      "id": "rd-dmk-03",
+      "sku": "RDD-NK-0003",
+      "collection": "diamond-necklaces",
+      "name": "Diamond Tennis Lariat Necklace with Emerald & Blue Tassels",
+      "metal": "diamond",
+      "metalLabel": "Diamond",
+      "purity": "18K Gold, Diamonds & Emerald",
+      "category": "Necklaces",
+      "occasion": "Festive",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/other_new/clean/09.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Approx. 38.6 g",
+      "certification": "IGI Certified Diamonds & BIS Hallmark",
+      "craftStyle": "Diamond Tennis Chain, Octagonal Emerald & Sapphire Tassels",
+      "finishes": [
+        "18K Yellow & White Gold"
+      ],
+      "sizes": [
+        "18 in Lariat Drape"
+      ],
+      "description": "High-fashion diamond tennis lariat anchored by an octagonal step-cut emerald and twin articulated diamond chains cascading into sapphire-blue beaded tassels.",
+      "highlights": [
+        "IGI Certified Natural Diamonds",
+        "Approximate Reference Weight: 38.6 g",
+        "Dramatic Y-silhouette sculpted for cocktail & reception evenings"
+      ]
+    },
+    {
+      "id": "rd-dmk-05",
+      "sku": "RDD-NK-0005",
+      "collection": "diamond-necklaces",
+      "name": "Geometric Diamond-Link & Emerald Rosette Pendant Necklace",
+      "metal": "diamond",
+      "metalLabel": "Diamond",
+      "purity": "18K Gold, Diamonds & Emerald",
+      "category": "Necklaces",
+      "occasion": "Festive",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/other_new/clean/11.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Approx. 28.4 g",
+      "certification": "IGI Certified Diamonds & BIS Hallmark",
+      "craftStyle": "Open-Rhombus Diamond Chain & Swirl Rosette Medallion",
+      "finishes": [
+        "18K Gold"
+      ],
+      "sizes": [
+        "17 in Medium Drape"
+      ],
+      "description": "Refined diamond-studded geometric rhombus chain suspending a swirling concentric diamond rosette medallion set with a central cushion emerald.",
+      "highlights": [
+        "IGI Certified Natural Diamonds",
+        "Approximate Reference Weight: 28.4 g",
+        "Balanced festive elegance from reception to sangeet"
+      ]
+    },
+    {
+      "id": "rd-dmc-01",
+      "sku": "RDD-CL-0001",
+      "collection": "diamond-classics",
+      "name": "Graduated Tennis & Pear-Drop Solitaire Diamond Necklace",
+      "metal": "diamond",
+      "metalLabel": "Diamond",
+      "purity": "18K White Gold & IGI Diamonds",
+      "category": "Necklaces",
+      "occasion": "Bridal",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "assets/images/studio-diamond-necklace.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "IGI Certified EF-VVS Diamonds",
+      "craftStyle": "Graduated Four-Prong Rivière & Center Pear Drop",
+      "finishes": [
+        "18K White Gold"
+      ],
+      "sizes": [
+        "16 in Collar Fit"
+      ],
+      "description": "Graduated round brilliant IGI-certified diamond tennis necklace tapering gracefully along the collarbone into a sparkling pear-cut center drop.",
+      "highlights": [
+        "IGI Certified EF-VVS Natural Diamonds",
+        "Graduated four-prong 18K white gold setting",
+        "Available for custom ordering & viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-dmc-03",
+      "sku": "RDD-RG-0001",
+      "collection": "diamond-classics",
+      "name": "Classic Cathedral Solitaire 18K Diamond Ring",
+      "metal": "diamond",
+      "metalLabel": "Diamond",
+      "purity": "18K White Gold & IGI Diamonds",
+      "category": "Rings",
+      "occasion": "Bridal",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "assets/images/studio-diamond-ring.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "IGI Certified EF-VVS Diamonds",
+      "craftStyle": "Cathedral Gallery & Prong-Set Round Brilliant Solitaire",
+      "finishes": [
+        "18K White Gold"
+      ],
+      "sizes": [
+        "10",
+        "12",
+        "14",
+        "16",
+        "Custom Sizing"
+      ],
+      "description": "Timeless solitaire diamond engagement ring featuring a mirror-polished 18K white gold cathedral band elevating a brilliant round-cut solitaire.",
+      "highlights": [
+        "IGI Certified EF-VVS Natural Solitaire Diamond",
+        "Raised cathedral gallery maximising light return",
+        "Custom ring sizing available at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-dmc-02",
+      "sku": "RDD-ER-0001",
+      "collection": "diamond-classics",
+      "name": "Oval-Stud & Pear-Drop Solitaire Diamond Earrings",
+      "metal": "diamond",
+      "metalLabel": "Diamond",
+      "purity": "18K White Gold & IGI Diamonds",
+      "category": "Earrings",
+      "occasion": "Festive",
+      "badge": "Latest",
+      "isLatest": true,
+      "containFit": false,
+      "image": "assets/images/studio-diamond-earrings.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "IGI Certified EF-VVS Diamonds",
+      "craftStyle": "Articulated Oval Diamond Stud & Pear Solitaire Drop",
+      "finishes": [
+        "18K White Gold"
+      ],
+      "sizes": [
+        "Standard Push-Back Post Pair"
+      ],
+      "description": "Matched pair of solitaire diamond drop earrings uniting an oval-cut diamond top post with a luminous articulated pear-shaped diamond drop.",
+      "highlights": [
+        "IGI Certified EF-VVS Natural Diamonds",
+        "Articulated drop link for subtle movement",
+        "Available for viewing & bespoke sizing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-slv-p01",
+      "sku": "RDS-PR-0001",
+      "collection": "silver-purse",
+      "name": "Dual-Tone Peacock & Floral Oxidised 925 Silver Purse",
+      "metal": "silver",
+      "metalLabel": "Silver",
+      "purity": "925 Sterling Silver",
+      "category": "Silver Purses & Clutches",
+      "occasion": "Bridal",
+      "badge": "Bridal",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/silver_purse/purse_01.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "461.8 g",
+      "certification": "925 Sterling Silver Stamped",
+      "craftStyle": "Ganga-Jamuni Peacock Handle & Floral Engraving",
+      "finishes": [
+        "Oxidised 925 Silver",
+        "Dual-Tone Gold & Silver"
+      ],
+      "sizes": [
+        "Bridal & Trousseau Handbag Size"
+      ],
+      "description": "Statement handcrafted 925 sterling silver bridal purse featuring twin peacock motifs on the ring handle and dual-tone floral nakshi work.",
+      "highlights": [
+        "925 Sterling Silver heritage craftsmanship",
+        "Lined interior suited for weddings, gifting & trousseau",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-slv-p02",
+      "sku": "RDS-PR-0002",
+      "collection": "silver-purse",
+      "name": "Royal Elephant & Vine Trapezoid 925 Silver Purse",
+      "metal": "silver",
+      "metalLabel": "Silver",
+      "purity": "925 Sterling Silver",
+      "category": "Silver Purses & Clutches",
+      "occasion": "Bridal",
+      "badge": "Bridal",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/silver_purse/purse_02.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "453.4 g",
+      "certification": "925 Sterling Silver Stamped",
+      "craftStyle": "Embossed Royal Elephants & Scrollwork",
+      "finishes": [
+        "Antique Oxidised 925 Silver"
+      ],
+      "sizes": [
+        "Bridal & Trousseau Handbag Size"
+      ],
+      "description": "Heritage trapezoid 925 silver top-handle purse richly carved with regal elephants amidst swirling floral vines.",
+      "highlights": [
+        "925 Sterling Silver heritage craftsmanship",
+        "Lined interior suited for weddings, gifting & trousseau",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-slv-p05",
+      "sku": "RDS-PR-0005",
+      "collection": "silver-purse",
+      "name": "Gold-Ribbed & Jhumka-Drop Cylindrical 925 Silver Purse",
+      "metal": "silver",
+      "metalLabel": "Silver",
+      "purity": "925 Sterling Silver",
+      "category": "Silver Purses & Clutches",
+      "occasion": "Bridal",
+      "badge": "Bridal",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/silver_purse/purse_05.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "925 Sterling Silver Stamped",
+      "craftStyle": "Ganga-Jamuni Gold Ribs & Pearl Jhumka Drops",
+      "finishes": [
+        "Oxidised 925 Silver",
+        "Dual-Tone Gold & Silver"
+      ],
+      "sizes": [
+        "Bridal & Trousseau Handbag Size"
+      ],
+      "description": "Festive barrel 925 silver purse embellished with gold-plated vertical bands, miniature jhumka drops, and a sculpted handle crest.",
+      "highlights": [
+        "925 Sterling Silver heritage craftsmanship",
+        "Lined interior suited for weddings, gifting & trousseau",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-slv-p07",
+      "sku": "RDS-PR-0007",
+      "collection": "silver-purse",
+      "name": "Gold-Border Elephant & Floral 925 Silver Purse",
+      "metal": "silver",
+      "metalLabel": "Silver",
+      "purity": "925 Sterling Silver",
+      "category": "Silver Purses & Clutches",
+      "occasion": "Bridal",
+      "badge": "Bridal",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/silver_purse/purse_07.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "925 Sterling Silver Stamped",
+      "craftStyle": "Ganga-Jamuni Gold Frame & Twin Elephants",
+      "finishes": [
+        "Oxidised 925 Silver",
+        "Dual-Tone Gold & Silver"
+      ],
+      "sizes": [
+        "Bridal & Trousseau Handbag Size"
+      ],
+      "description": "Showstopping dual-tone 925 silver bridal purse framed with gold-plated borders, carved elephants, and a golden circular handle.",
+      "highlights": [
+        "925 Sterling Silver heritage craftsmanship",
+        "Lined interior suited for weddings, gifting & trousseau",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-slv-p03",
+      "sku": "RDS-PR-0003",
+      "collection": "silver-purse",
+      "name": "Lattice Jaali Filigree 925 Silver Bridal Clutch",
+      "metal": "silver",
+      "metalLabel": "Silver",
+      "purity": "925 Sterling Silver",
+      "category": "Silver Purses & Clutches",
+      "occasion": "Festive",
+      "badge": "Silverware",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/silver_purse/purse_03.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "372 g",
+      "certification": "925 Sterling Silver Stamped",
+      "craftStyle": "Geometric Open-Jaali Filigree Clasp",
+      "finishes": [
+        "Antique Oxidised 925 Silver"
+      ],
+      "sizes": [
+        "Bridal & Trousseau Handbag Size"
+      ],
+      "description": "Architectural cylindrical 925 silver bridal clutch sculpted with crisp geometric jaali lattice and a gemstone clasp.",
+      "highlights": [
+        "925 Sterling Silver heritage craftsmanship",
+        "Lined interior suited for weddings, gifting & trousseau",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-slv-p04",
+      "sku": "RDS-PR-0004",
+      "collection": "silver-purse",
+      "name": "Ribbed & Floral Engraved Barrel 925 Silver Purse",
+      "metal": "silver",
+      "metalLabel": "Silver",
+      "purity": "925 Sterling Silver",
+      "category": "Silver Purses & Clutches",
+      "occasion": "Festive",
+      "badge": "Silverware",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/silver_purse/purse_04.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "448.4 g",
+      "certification": "925 Sterling Silver Stamped",
+      "craftStyle": "Fluted Vertical Ribs & Botanical Relief",
+      "finishes": [
+        "Antique Oxidised 925 Silver"
+      ],
+      "sizes": [
+        "Bridal & Trousseau Handbag Size"
+      ],
+      "description": "Classic round-handle 925 sterling silver purse combining bold fluted vertical panels with fine botanical engraving.",
+      "highlights": [
+        "925 Sterling Silver heritage craftsmanship",
+        "Lined interior suited for weddings, gifting & trousseau",
+        "Available for viewing at R. D. Jewellers, Rajkot"
+      ]
+    },
+    {
+      "id": "rd-slv-p06",
+      "sku": "RDS-PR-0006",
+      "collection": "silver-purse",
+      "name": "Navratna Stone & Lattice Dual-Tone 925 Silver Clutch",
+      "metal": "silver",
+      "metalLabel": "Silver",
+      "purity": "925 Sterling Silver",
+      "category": "Silver Purses & Clutches",
+      "occasion": "Festive",
+      "badge": "Silverware",
+      "isLatest": true,
+      "containFit": false,
+      "image": "New_imgs/silver_purse/purse_06.webp",
+      "modelImage": "",
+      "modelPosition": "center center",
+      "weightGrams": "Showroom Verified",
+      "certification": "925 Sterling Silver Stamped",
+      "craftStyle": "Multi-Gemstone Floral Crest & Gold Trim",
+      "finishes": [
+        "Oxidised 925 Silver",
+        "Dual-Tone Gold & Silver"
+      ],
+      "sizes": [
+        "Bridal & Trousseau Handbag Size"
+      ],
+      "description": "Luminous dual-tone lattice 925 silver clutch crowned with colourful Navratna stone flowers along the scalloped flap.",
+      "highlights": [
+        "925 Sterling Silver heritage craftsmanship",
+        "Lined interior suited for weddings, gifting & trousseau",
+        "Available for viewing at R. D. Jewellers, Rajkot"
       ]
     },
     {

@@ -105,7 +105,7 @@
             <div class="header-right-slot">
               <nav class="nav-group nav-right" aria-label="Primary Navigation Right">
                 <div class="nav-item">
-                  <a href="catalogue.html" class="nav-link ${activePage === "catalogue" ? "active" : ""}">Catalogue</a>
+                  <a href="catalogue.html?collection=gold-pendants" class="nav-link ${activePage === "catalogue" ? "active" : ""}">Catalogue</a>
                   <div class="mega-dropdown">
                     <div class="mega-col">
                       <h4>Precious Metals</h4>
@@ -237,7 +237,7 @@
           </div>
           <a href="index.html" class="nav-link">Home</a>
           <a href="catalogue.html?filter=latest" class="nav-link">New &amp; Latest Arrivals</a>
-          <a href="catalogue.html" class="nav-link">Full Catalogue</a>
+          <a href="catalogue.html?collection=gold-pendants" class="nav-link">Full Catalogue</a>
           <a href="catalogue.html?metal=gold" class="nav-link">22K & 18K Gold</a>
           <a href="catalogue.html?metal=silver" class="nav-link">925 Sterling Silver</a>
           <a href="catalogue.html?metal=diamond" class="nav-link">Certified Diamonds</a>
