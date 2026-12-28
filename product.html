@@ -199,8 +199,6 @@
       document.title = `${product.name} — R. D. Jewellers`;
       document.getElementById("pdpBreadcrumb").textContent = product.name;
 
-      const modelPos = RD_APP.getModelPosition(product);
-      const hasAlternate = Boolean(product.modelImage && product.modelImage !== product.image);
       const pdpContainClass = product.containFit ? " pdp-main-img--contain" : "";
       const pdpImgFit = product.containFit ? "object-fit: contain; " : "";
 
@@ -210,23 +208,6 @@
             <div class="pdp-main-img${pdpContainClass}">
               <img id="pdpMainImg" src="${product.image}" alt="${product.name}" style="${pdpImgFit}object-position: center center;">
             </div>
-            ${hasAlternate ? `
-            <div class="pdp-thumbs">
-              <button type="button" class="pdp-thumb active" data-img="${product.image}" data-pos="center center">
-                <img src="${product.image}" alt="${product.name} studio view" style="object-position: center center;">
-                <div>
-                  <strong style="display:block; font-size:0.86rem;">Studio Close-Up</strong>
-                  <span style="font-size:0.75rem; color:var(--ink-muted);">Craft & stone detail</span>
-                </div>
-              </button>
-              <button type="button" class="pdp-thumb" data-img="${product.modelImage}" data-pos="${modelPos}">
-                <img src="${product.modelImage}" alt="${product.name} worn on model" style="object-position: ${modelPos};">
-                <div>
-                  <strong style="display:block; font-size:0.86rem;">On Model View</strong>
-                  <span style="font-size:0.75rem; color:var(--ink-muted);">Scale & drape preview</span>
-                </div>
-              </button>
-            </div>` : ""}
           </div>
 
           <div>
@@ -235,94 +216,26 @@
               <span class="eyebrow">${product.purity}</span>
             </div>
             <h1 class="section-title" style="margin-top:10px;">${product.name}</h1>
-            <div style="display:flex; align-items:center; gap:14px; flex-wrap:wrap; margin:10px 0 18px; font-size:0.86rem; color:var(--ink-secondary);">
-              <span>Design Code: <strong>${product.sku}</strong></span>
-              <span>•</span>
-              <span>Category: <strong>${product.category}</strong></span>
-              <span>•</span>
-              <span>Occasion: <strong>${product.occasion}</strong></span>
-            </div>
 
-            <p style="color:var(--ink-secondary); margin-bottom:22px; font-size:1rem;">${product.description}</p>
+            <p style="color:var(--ink-secondary); margin:12px 0 22px; font-size:1rem; line-height:1.7;">${product.description}</p>
 
-            <div style="margin-bottom:18px;">
-              <div style="font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em;">Available Metal Finishes</div>
-              <div class="option-chips" id="pdpFinishes">
-                ${product.finishes
-                  .map((f, idx) => `<button type="button" class="option-chip ${idx === 0 ? "active" : ""}" data-finish="${f}">${f}</button>`)
-                  .join("")}
-              </div>
-            </div>
-
-            <div style="margin-bottom:24px;">
-              <div style="font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em;">Crafted Proportions & Sizing</div>
-              <div class="option-chips" id="pdpSizes">
-                ${product.sizes
-                  .map((s, idx) => `<button type="button" class="option-chip ${idx === 0 ? "active" : ""}" data-size="${s}">${s}</button>`)
-                  .join("")}
-              </div>
+            <div class="breakup-card" style="margin-top:0; margin-bottom:22px;">
+              <strong style="font-family:var(--font-serif); font-size:1.25rem; display:block; margin-bottom:8px;">Product Details</strong>
+              <div class="breakup-row"><span>Category</span><span>${product.category}</span></div>
+              <div class="breakup-row"><span>Occasion</span><span>${product.occasion}</span></div>
+              <div class="breakup-row"><span>Precious Metal Purity</span><span>${product.purity}</span></div>
+              <div class="breakup-row"><span>Craftsmanship Detail</span><span>${product.craftStyle}</span></div>
+              <div class="breakup-row"><span>Certification</span><span>${product.certification}</span></div>
+              <div class="breakup-row"><span>Weight</span><span>${product.weightGrams}</span></div>
             </div>
 
             <div class="pdp-cta-row">
-              <a href="contact.html?piece=${encodeURIComponent(product.name + " (" + product.sku + ")")}" class="btn btn-primary pdp-cta-primary">Request Showroom Viewing</a>
+              <a href="${RD_APP.buildWhatsAppInquiryUrl(product)}" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp pdp-cta-primary" data-whatsapp-inquiry="true">Inquiry on WhatsApp</a>
               <a href="catalogue.html?metal=${product.metal}" class="btn btn-outline">More ${product.metalLabel} Designs</a>
             </div>
-
-            <div class="promise-list" style="margin:0 0 22px;">
-              <div class="promise-box">
-                <h4>Purity Certification</h4>
-                <p>${product.certification}</p>
-              </div>
-              <div class="promise-box">
-                <h4>Gross / Net Weight</h4>
-                <p>${product.weightGrams}</p>
-              </div>
-            </div>
-
-            <div class="breakup-card">
-              <strong style="font-family:var(--font-serif); font-size:1.25rem; display:block; margin-bottom:8px;">Craftsmanship & Specification Dossier</strong>
-              <div class="breakup-row"><span>Precious Metal Purity</span><span>${product.purity}</span></div>
-              <div class="breakup-row"><span>Artisan Technique</span><span>${product.craftStyle}</span></div>
-              <div class="breakup-row"><span>Hallmark & Grading</span><span>${product.certification}</span></div>
-              <div class="breakup-row"><span>Reference Weight</span><span>${product.weightGrams}</span></div>
-            </div>
-
-            <ul style="margin-top:20px; display:flex; flex-direction:column; gap:8px;">
-              ${product.highlights
-                .map((h) => `<li style="font-size:0.88rem; color:var(--ink-secondary);">✓ ${h}</li>`)
-                .join("")}
-            </ul>
           </div>
         </div>
       `;
-
-      /* Gallery Switcher (auto-enabled when a separate modelImage is provided) */
-      const mainImg = document.getElementById("pdpMainImg");
-      document.querySelectorAll(".pdp-thumb").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          const isModel = btn.getAttribute("data-img") === product.modelImage;
-          mainImg.src = btn.getAttribute("data-img");
-          mainImg.style.objectFit = isModel ? "cover" : (product.containFit ? "contain" : "cover");
-          mainImg.style.objectPosition = btn.getAttribute("data-pos") || "center center";
-          document.querySelectorAll(".pdp-thumb").forEach((b) => b.classList.remove("active"));
-          btn.classList.add("active");
-        });
-      });
-
-      /* Finish & Size Visual Selection */
-      document.querySelectorAll("#pdpFinishes [data-finish]").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          document.querySelectorAll("#pdpFinishes .option-chip").forEach((b) => b.classList.remove("active"));
-          btn.classList.add("active");
-        });
-      });
-
-      document.querySelectorAll("#pdpSizes [data-size]").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          document.querySelectorAll("#pdpSizes .option-chip").forEach((b) => b.classList.remove("active"));
-          btn.classList.add("active");
-        });
-      });
 
       /* Related designs (prefer same collection or category, only real catalog pieces) */
       const sameGroup = products.filter((p) => p.id !== product.id && (p.collection === product.collection || p.category === product.category));

@@ -295,6 +295,20 @@ ol {
   color: var(--ink-primary);
 }
 
+.btn-whatsapp {
+  background: linear-gradient(135deg, #1b7a46, #135c34);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  gap: 6px;
+}
+
+.btn-whatsapp:hover {
+  background: linear-gradient(135deg, #218f53, #176c3d);
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.45);
+  box-shadow: 0 10px 24px rgba(19, 92, 52, 0.28);
+}
+
 .btn-sm {
   padding: 9px 18px;
   font-size: 0.8rem;
@@ -304,6 +318,7 @@ ol {
   display: inline-flex;
   align-items: center;
   gap: 6px;
+  padding: 0;
   font-size: 0.88rem;
   font-weight: 600;
   color: var(--gold-dark);
@@ -1217,7 +1232,7 @@ ol {
   background-color: var(--bg-surface);
   border: 1px solid var(--border-subtle);
   color: var(--ink-secondary);
-  transition: border-color var(--transition), color 0.14s ease, background-color 0.14s ease, box-shadow var(--transition);
+  transition: border-color var(--transition), box-shadow var(--transition);
 }
 
 .filter-pill:hover {
@@ -1256,6 +1271,10 @@ ol {
   transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
 }
 
+.product-card[data-product-id]:not(.product-card--placeholder) {
+  cursor: pointer;
+}
+
 .product-card:hover {
   transform: translateY(-4px);
   box-shadow: var(--shadow-md);
@@ -1281,30 +1300,73 @@ ol {
 
 .collection-filter-strip {
   display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
+  flex-direction: column;
+  gap: 6px;
   max-width: 100%;
   min-width: 0;
-  margin-bottom: 18px;
+  margin-bottom: 0;
 }
 
-.collection-filter-strip::-webkit-scrollbar {
-  display: none;
+.filter-sidebar .collection-filter-strip .filter-pill {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  line-height: 1.3;
+  text-align: left;
+}
+
+.filter-sidebar .collection-filter-strip .filter-pill.active {
+  font-weight: 600;
+}
+
+.filter-pill-name {
+  min-width: 0;
+}
+
+.filter-pill-count {
+  flex-shrink: 0;
+  font-size: 0.78rem;
+  opacity: 0.85;
+  font-variant-numeric: tabular-nums;
+}
+
+.active-filter-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: 10px;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  font-size: 0.78rem;
+  font-weight: 600;
+  background-color: #3d0912;
+  border: 1px solid var(--gold);
+  color: var(--ink-inverse);
+  cursor: pointer;
+}
+
+.active-filter-chip[hidden],
+.filter-count-badge[hidden] {
+  display: none !important;
 }
 
 @media (max-width: 768px) {
-  .collection-filter-strip {
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    scrollbar-width: none;
-    padding-bottom: 4px;
-    -webkit-overflow-scrolling: touch;
+  .filter-sidebar .collection-filter-strip {
+    display: flex;
+    flex-direction: column;
+    overflow: visible;
+    padding-bottom: 0;
   }
 
-  .collection-filter-strip .filter-pill {
-    flex-shrink: 0;
-    padding: 8px 15px;
-    font-size: 0.78rem;
+  .filter-sidebar .collection-filter-strip .filter-pill {
+    padding: 9px 14px;
+    font-size: 0.84rem;
   }
 }
 
@@ -1335,10 +1397,14 @@ ol {
   position: absolute;
   top: 12px;
   left: 12px;
+  right: 12px;
   display: flex;
-  flex-direction: column;
-  gap: 6px;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
   z-index: 2;
+  pointer-events: none;
 }
 
 .badge-pill {
@@ -1412,10 +1478,10 @@ ol {
 }
 
 .product-info {
-  padding: 16px;
+  padding: 12px 14px;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 4px;
   flex: 1;
 }
 
@@ -1424,16 +1490,16 @@ ol {
   align-items: center;
   justify-content: space-between;
   gap: 8px;
-  font-size: 0.73rem;
+  font-size: 0.68rem;
   color: var(--ink-muted);
   font-weight: 600;
 }
 
 .product-title {
   font-family: var(--font-serif);
-  font-size: 1.18rem;
+  font-size: 0.96rem;
   font-weight: 600;
-  line-height: 1.25;
+  line-height: 1.26;
   color: var(--ink-primary);
 }
 
@@ -1442,7 +1508,8 @@ ol {
 }
 
 .product-purity {
-  font-size: 0.78rem;
+  font-size: 0.72rem;
+  line-height: 1.35;
   color: var(--ink-secondary);
 }
 
@@ -1452,9 +1519,9 @@ ol {
   justify-content: space-between;
   gap: 8px;
   margin-top: auto;
-  padding-top: 10px;
+  padding-top: 8px;
   border-top: 1px solid var(--border-subtle);
-  font-size: 0.76rem;
+  font-size: 0.69rem;
   color: var(--ink-muted);
 }
 
@@ -1472,8 +1539,8 @@ ol {
 .product-mobile-actions .btn {
   flex: 1;
   min-width: 0;
-  padding: 9px 10px;
-  font-size: 0.76rem;
+  padding: 8px 10px;
+  font-size: 0.74rem;
 }
 
 @media (hover: none), (max-width: 900px) {
@@ -2153,7 +2220,8 @@ ol {
 }
 
 .pdp-cta-primary,
-.qv-cta-row .btn-primary {
+.qv-cta-row .btn-primary,
+.qv-cta-row .btn-whatsapp {
   flex: 1 1 220px;
 }
 

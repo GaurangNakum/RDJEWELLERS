@@ -32,19 +32,26 @@
     return "center 18%";
   }
 
+  const WA_ICON_SVG = `<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.51 2 2.02 6.49 2.02 12.02c0 1.97.57 3.88 1.65 5.52L2.5 21.8l4.38-1.15a9.97 9.97 0 0 0 5.16 1.43h.01c5.53 0 10.02-4.49 10.02-10.02S17.57 2 12.04 2zm5.82 14.23c-.25.7-1.45 1.34-2.01 1.42-.53.08-1.2.11-1.94-.12-.45-.14-1.03-.33-1.77-.65-3.12-1.35-5.15-4.49-5.31-4.7-.15-.21-1.27-1.69-1.27-3.22s.8-2.28 1.09-2.59c.29-.31.63-.39.84-.39.21 0 .42 0 .6.01.19.01.45-.07.7.54.26.62.88 2.15.96 2.3.08.15.13.34.03.55-.11.21-.16.34-.31.52-.16.18-.33.41-.47.55-.16.16-.32.33-.14.65.18.31.82 1.35 1.76 2.19 1.21 1.08 2.23 1.41 2.54 1.57.31.15.49.13.68-.08.18-.21.78-.91.99-1.22.21-.31.42-.26.7-.16.29.11 1.82.86 2.13 1.01.31.16.52.23.6.36.07.14.07.77-.18 1.47z"/></svg>`;
+
+  function buildWhatsAppInquiryUrl(product) {
+    const lines = [
+      "Hello R. D. Jewellers,",
+      "I would like to inquire about this piece:",
+      "",
+      "Product: " + (product.name || ""),
+      "Category: " + (product.category || ""),
+      "Purity: " + (product.purity || ""),
+      "Weight: " + (product.weightGrams || "")
+    ];
+    return "https://wa.me/919998403173?text=" + encodeURIComponent(lines.join("\n"));
+  }
+
   /* ---- Shared Showcase Card Template (Zero Price, Zero Cart, Zero Reviews) ---- */
   function createProductCardHTML(product, options = {}) {
-    const hasAlternate = Boolean(product.modelImage && product.modelImage !== product.image);
-    const modelFirst = Boolean(options.modelFirst) && hasAlternate;
-    const primarySrc = modelFirst ? product.modelImage : product.image;
-    const hoverSrc = modelFirst ? product.image : product.modelImage;
-    const modelPos = getModelPosition(product);
-    const primaryPos = modelFirst ? `object-position: ${modelPos};` : "object-position: center center;";
-    const hoverPos = modelFirst ? "object-position: center center;" : `object-position: ${modelPos};`;
-    const hintText = modelFirst ? "Hover: Studio Detail" : "Hover: On Model";
-
     const containClass = product.containFit ? " product-media--contain" : "";
     const imgFitStyle = product.containFit ? " object-fit: contain;" : "";
+    const waUrl = buildWhatsAppInquiryUrl(product);
 
     return `
       <article class="product-card" data-product-id="${product.id}">
@@ -53,14 +60,12 @@
             <span class="badge-pill ${product.metal}">${product.metalLabel}</span>
             ${product.badge ? `<span class="badge-pill">${product.badge}</span>` : ""}
           </div>
-          <a href="product.html?id=${product.id}">
-            <img class="primary-img" style="${primaryPos}${imgFitStyle}" src="${primarySrc}" alt="${product.name}" loading="lazy">
-            ${hasAlternate ? `<img class="model-hover" style="${hoverPos}" src="${hoverSrc}" alt="${product.name} alternate view" loading="lazy">` : ""}
+          <a href="#preview-${product.id}" data-quick-view="${product.id}" aria-label="Preview ${product.name}">
+            <img class="primary-img" style="object-position: center center;${imgFitStyle}" src="${product.image}" alt="${product.name}" loading="lazy">
           </a>
-          ${hasAlternate ? `<span class="model-pill-hint">${hintText}</span>` : ""}
           <div class="quick-actions-bar">
-            <button type="button" class="btn btn-outline-light" style="background: rgba(255,253,248,0.94); color: #2a1014; border-color: transparent;" data-quick-view="${product.id}">Quick Preview</button>
-            <a href="product.html?id=${product.id}" class="btn btn-primary">View Details</a>
+            <button type="button" class="btn btn-outline-light" style="background: rgba(255,253,248,0.94); color: #2a1014; border-color: transparent;" data-quick-view="${product.id}">Preview</button>
+            <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" data-whatsapp-inquiry="true">${WA_ICON_SVG}<span>WhatsApp</span></a>
           </div>
         </div>
         <div class="product-info">
@@ -68,15 +73,11 @@
             <span>${product.category}</span>
             <span>${product.occasion}</span>
           </div>
-          <a class="product-title" href="product.html?id=${product.id}">${product.name}</a>
+          <a class="product-title" href="#preview-${product.id}" data-quick-view="${product.id}">${product.name}</a>
           <div class="product-purity">${product.purity} • ${product.weightGrams}</div>
-          <div class="product-craft-row">
-            <span>${product.certification}</span>
-            <a href="product.html?id=${product.id}" class="text-link" style="font-size:0.78rem;">Inspect Piece →</a>
-          </div>
           <div class="product-mobile-actions">
-            <button type="button" class="btn btn-outline btn-sm" data-quick-view="${product.id}">Quick Preview</button>
-            <a href="product.html?id=${product.id}" class="btn btn-primary btn-sm">View Details</a>
+            <button type="button" class="btn btn-outline btn-sm" data-quick-view="${product.id}">Preview</button>
+            <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm" data-whatsapp-inquiry="true">${WA_ICON_SVG}<span>WhatsApp</span></a>
           </div>
         </div>
       </article>
@@ -270,6 +271,13 @@
     }
 
     bindGlobalEvents();
+
+    if (window.location.hash && window.location.hash.startsWith("#preview-")) {
+      const targetId = window.location.hash.slice("#preview-".length);
+      if (getProductById(targetId)) {
+        openQuickView(targetId);
+      }
+    }
   }
 
   function closeAllOverlays() {
@@ -286,53 +294,41 @@
     document.body.style.overflow = "";
   }
 
-  /* ---- Quick Preview Modal (Studio / Model View + Showroom Viewing Link) ---- */
+  /* ---- Product Preview Modal (Product Details Only — No Dummy Sizes or Finishes) ---- */
   function openQuickView(productId) {
     const p = getProductById(productId);
     const modal = document.getElementById("quickViewModal");
     const content = document.getElementById("quickViewContent");
     if (!p || !modal || !content) return;
 
-    const hasAlternate = Boolean(p.modelImage && p.modelImage !== p.image);
     const qvFit = p.containFit ? "contain" : "cover";
     const qvBg = p.containFit ? "linear-gradient(180deg, #f7f1e5 0%, #eee4d2 100%)" : "var(--bg-warm)";
+    const waUrl = buildWhatsAppInquiryUrl(p);
 
     content.innerHTML = `
       <div class="quickview-grid">
         <div>
-          <div style="border-radius:var(--radius-md); overflow:hidden; background:${qvBg}; aspect-ratio:1/1.05; margin-bottom:10px;">
-            <img id="qvMainImg" src="${p.image}" alt="${p.name}" style="width:100%; height:100%; object-fit:${qvFit};">
+          <div style="border-radius:var(--radius-md); overflow:hidden; background:${qvBg}; aspect-ratio:1/1.05;">
+            <img id="qvMainImg" src="${p.image}" alt="${p.name}" style="width:100%; height:100%; object-fit:${qvFit}; object-position:center center;">
           </div>
-          ${hasAlternate ? `
-          <div style="display:flex; gap:8px;">
-            <button type="button" id="qvShowProduct" class="btn btn-primary btn-sm" style="flex:1;">Studio Close-Up</button>
-            <button type="button" id="qvShowModel" class="btn btn-outline btn-sm" style="flex:1;">View On Model</button>
-          </div>` : ""}
         </div>
         <div>
-          <span class="eyebrow">${p.purity}</span>
-          <h2 style="font-family:var(--font-serif); font-size:1.95rem; line-height:1.15; margin:8px 0;">${p.name}</h2>
-          <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:14px; font-size:0.84rem; color:var(--ink-secondary);">
-            <span>Design Code: <strong>${p.sku}</strong></span>
-            <span>•</span>
-            <span>Weight: <strong>${p.weightGrams}</strong></span>
+          <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+            <span class="badge-pill ${p.metal}">${p.metalLabel}</span>
+            <span class="eyebrow">${p.purity}</span>
           </div>
-          <p style="font-size:0.92rem; color:var(--ink-secondary); margin-bottom:16px;">${p.description}</p>
-          <div style="margin-bottom:14px;">
-            <div style="font-size:0.76rem; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; color:var(--ink-muted);">Available Metal Finishes</div>
-            <div class="option-chips">
-              ${p.finishes.map((f, i) => `<span class="option-chip ${i === 0 ? "active" : ""}">${f}</span>`).join("")}
-            </div>
-          </div>
-          <div style="margin-bottom:20px;">
-            <div style="font-size:0.76rem; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; color:var(--ink-muted);">Crafted Proportions</div>
-            <div class="option-chips">
-              ${p.sizes.map((s, i) => `<span class="option-chip ${i === 0 ? "active" : ""}">${s}</span>`).join("")}
-            </div>
+          <h2 style="font-family:var(--font-serif); font-size:1.7rem; line-height:1.2; margin:10px 0 10px;">${p.name}</h2>
+          <p style="font-size:0.88rem; color:var(--ink-secondary); line-height:1.6; margin-bottom:14px;">${p.description}</p>
+          <div class="breakup-card" style="margin-top:0; margin-bottom:18px; padding:14px 16px;">
+            <div class="breakup-row"><span>Category</span><span>${p.category}</span></div>
+            <div class="breakup-row"><span>Occasion</span><span>${p.occasion}</span></div>
+            <div class="breakup-row"><span>Precious Metal Purity</span><span>${p.purity}</span></div>
+            <div class="breakup-row"><span>Certification</span><span>${p.certification}</span></div>
+            <div class="breakup-row"><span>Craftsmanship Detail</span><span>${p.craftStyle}</span></div>
+            <div class="breakup-row"><span>Weight</span><span>${p.weightGrams}</span></div>
           </div>
           <div class="qv-cta-row">
-            <a href="contact.html?piece=${encodeURIComponent(p.name + " (" + p.sku + ")")}" class="btn btn-primary">Request Showroom Viewing</a>
-            <a href="product.html?id=${p.id}" class="btn btn-outline">Full Dossier</a>
+            <a href="${waUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp" data-whatsapp-inquiry="true">${WA_ICON_SVG}<span>Inquiry on WhatsApp</span></a>
           </div>
         </div>
       </div>
@@ -342,25 +338,6 @@
     modal.classList.add("open");
     modal.setAttribute("aria-hidden", "false");
     document.body.style.overflow = "hidden";
-
-    const mainImg = document.getElementById("qvMainImg");
-    const btnStudio = document.getElementById("qvShowProduct");
-    const btnModel = document.getElementById("qvShowModel");
-
-    btnStudio?.addEventListener("click", () => {
-      mainImg.src = p.image;
-      mainImg.style.objectFit = qvFit;
-      mainImg.style.objectPosition = "center center";
-      btnStudio.className = "btn btn-primary btn-sm";
-      btnModel.className = "btn btn-outline btn-sm";
-    });
-    btnModel?.addEventListener("click", () => {
-      mainImg.src = p.modelImage;
-      mainImg.style.objectFit = "cover";
-      mainImg.style.objectPosition = getModelPosition(p);
-      btnModel.className = "btn btn-primary btn-sm";
-      btnStudio.className = "btn btn-outline btn-sm";
-    });
   }
 
   /* ---- Global Event Delegation ---- */
@@ -394,9 +371,23 @@
         return;
       }
 
+      if (target.closest('a[href^="https://wa.me/"], [data-whatsapp-inquiry]')) {
+        document.getElementById("globalSearchResults")?.classList.remove("open");
+        return;
+      }
+
       const qvBtn = target.closest("[data-quick-view]");
       if (qvBtn) {
+        e.preventDefault();
+        document.getElementById("globalSearchResults")?.classList.remove("open");
         openQuickView(qvBtn.getAttribute("data-quick-view"));
+        return;
+      }
+
+      const card = target.closest(".product-card[data-product-id]:not(.product-card--placeholder)");
+      if (card && card.dataset.placeholder !== "true") {
+        e.preventDefault();
+        openQuickView(card.getAttribute("data-product-id"));
         return;
       }
 
@@ -433,7 +424,7 @@
           searchDropdown.innerHTML = matches
             .map(
               (p) => `
-              <a href="product.html?id=${p.id}" class="search-result-item">
+              <a href="#preview-${p.id}" class="search-result-item" data-quick-view="${p.id}">
                 <img src="${p.image}" alt="${p.name}">
                 <div>
                   <div style="font-size:0.86rem; font-weight:600;">${p.name}</div>
@@ -453,6 +444,7 @@
     renderGlobalChrome,
     createProductCardHTML,
     openQuickView,
+    buildWhatsAppInquiryUrl,
     showToast,
     getProductById,
     getModelPosition
