@@ -13,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261228d">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261228f">
 </head>
 <body>
   <div class="announcement-bar">
@@ -128,7 +128,7 @@
             <h4>Men's &amp; Kids'</h4>
             <label class="filter-check">
               <span><input type="checkbox" name="audience" value="Men's Jewellery"> Men's Jewellery</span>
-              <span id="countMens">32</span>
+              <span id="countMens">37</span>
             </label>
             <label class="filter-check">
               <span><input type="checkbox" name="audience" value="Kids' Jewellery"> Kids' Jewellery</span>
@@ -4114,20 +4114,16 @@
       let activeCollection = "all";
       let activeCategoryFilter = "";
 
+      function cardMatchesAudience(card, audience) {
+        return (card.dataset.category || "") === audience || (card.dataset.subCategory || "") === audience;
+      }
+
       document.getElementById("countLatest").textContent = allCards.filter((c) => c.dataset.latest === "true").length;
       document.getElementById("countGold").textContent = allCards.filter((c) => c.dataset.metal === "gold").length;
       document.getElementById("countSilver").textContent = allCards.filter((c) => c.dataset.metal === "silver").length;
       document.getElementById("countDiamond").textContent = allCards.filter((c) => c.dataset.metal === "diamond").length;
-      document.getElementById("countMens").textContent = allCards.filter((c) => c.dataset.category === "Men's Jewellery").length;
-      document.getElementById("countKids").textContent = allCards.filter((c) => c.dataset.category === "Kids' Jewellery").length;
-
-      const params = new URLSearchParams(window.location.search);
-      const initialFilter = params.get("filter");
-      const initialMetal = params.get("metal");
-      const initialCat = params.get("category");
-      const initialGroup = params.get("group");
-      const initialOccasion = params.get("occasion");
-      const initialCol = params.get("collection");
+      document.getElementById("countMens").textContent = allCards.filter((c) => cardMatchesAudience(c, "Men's Jewellery")).length;
+      document.getElementById("countKids").textContent = allCards.filter((c) => cardMatchesAudience(c, "Kids' Jewellery")).length;
 
       function setAudienceSelection(values) {
         document.querySelectorAll('input[name="audience"]').forEach((cb) => {
@@ -4135,29 +4131,18 @@
         });
       }
 
-      if (initialFilter === "latest") {
-        document.querySelectorAll('input[name="latest"]').forEach((cb) => {
-          if (cb.value === "latest") cb.checked = true;
+      function setCollectionPillActive(colValue, scrollInstant) {
+        let matchedPill = null;
+        document.querySelectorAll("#collectionFilterStrip .filter-pill").forEach((pill) => {
+          const isMatch = pill.dataset.collection === colValue;
+          pill.classList.toggle("active", isMatch);
+          if (isMatch) matchedPill = pill;
         });
+        if (matchedPill && scrollInstant !== null) {
+          scrollCollectionPillIntoView(matchedPill, Boolean(scrollInstant));
+        }
       }
 
-      if (initialMetal) {
-        document.querySelectorAll('input[name="metal"]').forEach((cb) => {
-          if (cb.value === initialMetal) cb.checked = true;
-        });
-      }
-      if (initialGroup === "mens-kids") {
-        setAudienceSelection(["Men's Jewellery", "Kids' Jewellery"]);
-      } else if (initialCat === "Men's Jewellery" || initialCat === "Kids' Jewellery") {
-        setAudienceSelection([initialCat]);
-      } else if (initialCat) {
-        activeCategoryFilter = initialCat;
-      }
-      if (initialOccasion) {
-        document.querySelectorAll('input[name="occasion"]').forEach((cb) => {
-          if (cb.value === initialOccasion) cb.checked = true;
-        });
-      }
       function scrollCollectionPillIntoView(pill, instant) {
         const sidebar = document.getElementById("filterSidebar");
         if (!sidebar || !pill || sidebar.scrollHeight <= sidebar.clientHeight) return;
@@ -4170,15 +4155,61 @@
         });
       }
 
-      if (initialCol) {
-        activeCollection = initialCol;
-        let matchedPill = null;
-        document.querySelectorAll("#collectionFilterStrip .filter-pill").forEach((pill) => {
-          const isMatch = pill.dataset.collection === activeCollection;
-          pill.classList.toggle("active", isMatch);
-          if (isMatch) matchedPill = pill;
+      function applyParamsFromUrl(searchString) {
+        const params = new URLSearchParams(searchString);
+        const paramFilter = params.get("filter");
+        const paramMetals = params.getAll("metal").flatMap((m) => m.split(",")).map((m) => m.trim()).filter(Boolean);
+        const paramCat = params.get("category");
+        const paramGroup = params.get("group");
+        const paramOccasions = params.getAll("occasion").flatMap((o) => o.split(",")).map((o) => o.trim()).filter(Boolean);
+        const paramCol = params.get("collection");
+
+        document.querySelectorAll('.filter-sidebar input[type="checkbox"]').forEach((cb) => {
+          cb.checked = false;
         });
-        if (matchedPill) scrollCollectionPillIntoView(matchedPill, true);
+        activeCollection = "all";
+        activeCategoryFilter = "";
+
+        if (paramFilter === "latest") {
+          document.querySelectorAll('input[name="latest"]').forEach((cb) => {
+            if (cb.value === "latest") cb.checked = true;
+          });
+        }
+
+        if (paramMetals.length) {
+          document.querySelectorAll('input[name="metal"]').forEach((cb) => {
+            if (paramMetals.includes(cb.value)) cb.checked = true;
+          });
+        }
+
+        if (paramGroup === "mens-kids") {
+          setAudienceSelection(["Men's Jewellery", "Kids' Jewellery"]);
+        } else if (paramGroup === "mens") {
+          setAudienceSelection(["Men's Jewellery"]);
+        } else if (paramGroup === "kids") {
+          setAudienceSelection(["Kids' Jewellery"]);
+        }
+
+        if (paramCat === "Men's Jewellery" || paramCat === "Kids' Jewellery") {
+          if (!paramGroup) setAudienceSelection([paramCat]);
+        } else if (paramCat) {
+          activeCategoryFilter = paramCat;
+        }
+
+        if (paramOccasions.length) {
+          document.querySelectorAll('input[name="occasion"]').forEach((cb) => {
+            if (paramOccasions.includes(cb.value)) cb.checked = true;
+          });
+        }
+
+        if (paramCol) {
+          const exists = Array.from(document.querySelectorAll("#collectionFilterStrip .filter-pill")).some(
+            (pill) => pill.dataset.collection === paramCol
+          );
+          if (exists) activeCollection = paramCol;
+        }
+
+        setCollectionPillActive(activeCollection, activeCollection !== "all" ? true : null);
       }
 
       const metalHeadings = {
@@ -4187,41 +4218,146 @@
         diamond: "IGI Certified Natural Diamonds"
       };
 
-      function updateBannerTitle(metals, onlyLatest, audiences) {
-        const titleEl = document.getElementById("catalogueTitle");
-        const crumbEl = document.getElementById("crumbCurrent");
+      const occasionHeadings = {
+        Bridal: "Bridal Trousseau",
+        Festive: "Festive & Wedding",
+        "Daily Wear": "Everyday Elegance",
+        Gifting: "Milestone Creations"
+      };
+
+      function getActiveCollectionLabel() {
+        if (activeCollection === "all") return "";
+        const pill = document.querySelector(`#collectionFilterStrip .filter-pill[data-collection="${activeCollection}"] .filter-pill-name`);
+        return pill ? pill.textContent.trim() : "";
+      }
+
+      function updateNavHighlight(metals, onlyLatest, audiences) {
+        const navLatest = document.querySelector('.nav-left a[href="catalogue.html?filter=latest"]');
+        const navGold = document.querySelector('.nav-left a[href="catalogue.html?metal=gold"]');
+        const navSilver = document.querySelector('.nav-left a[href="catalogue.html?metal=silver"]');
+        const navDiamond = document.querySelector('.nav-left a[href="catalogue.html?metal=diamond"]');
         const navMensKids = document.getElementById("navMensKids");
         const navCatalogue = document.getElementById("navCatalogue");
-        if (navMensKids && navCatalogue) {
-          const isMkActive = audiences.length > 0;
-          navMensKids.classList.toggle("active", isMkActive);
-          navCatalogue.classList.toggle("active", !isMkActive);
+
+        [navLatest, navGold, navSilver, navDiamond, navMensKids, navCatalogue].forEach((el) => {
+          if (el) el.classList.remove("active");
+        });
+
+        const hasSubFilter = activeCollection !== "all" || Boolean(activeCategoryFilter);
+        if (audiences.length > 0 && metals.length === 0 && !onlyLatest && !hasSubFilter) {
+          navMensKids?.classList.add("active");
+        } else if (onlyLatest && metals.length === 0 && audiences.length === 0 && !hasSubFilter) {
+          navLatest?.classList.add("active");
+        } else if (metals.length === 1 && !onlyLatest && audiences.length === 0 && !hasSubFilter) {
+          if (metals[0] === "gold") navGold?.classList.add("active");
+          else if (metals[0] === "silver") navSilver?.classList.add("active");
+          else if (metals[0] === "diamond") navDiamond?.classList.add("active");
+        } else {
+          navCatalogue?.classList.add("active");
         }
-        if (audiences.length === 2 && metals.length === 0 && !onlyLatest) {
+      }
+
+      function updateBannerTitle(metals, onlyLatest, audiences, occs) {
+        const titleEl = document.getElementById("catalogueTitle");
+        const crumbEl = document.getElementById("crumbCurrent");
+        updateNavHighlight(metals, onlyLatest, audiences);
+
+        const collectionLabel = getActiveCollectionLabel();
+        if (collectionLabel && metals.length === 0 && !onlyLatest && audiences.length === 0 && occs.length === 0) {
+          titleEl.textContent = collectionLabel;
+          crumbEl.textContent = collectionLabel;
+        } else if (audiences.length === 2 && metals.length === 0 && !onlyLatest && !activeCategoryFilter) {
           titleEl.textContent = "Men's & Kids' Jewellery";
           crumbEl.textContent = "Men's & Kids'";
-        } else if (audiences.length === 1 && metals.length === 0 && !onlyLatest) {
+        } else if (audiences.length === 1 && metals.length === 0 && !onlyLatest && !activeCategoryFilter) {
           titleEl.textContent = audiences[0];
           crumbEl.textContent = audiences[0];
-        } else if (onlyLatest && metals.length === 0) {
+        } else if (activeCategoryFilter && metals.length === 0 && !onlyLatest && audiences.length === 0) {
+          titleEl.textContent = activeCategoryFilter;
+          crumbEl.textContent = activeCategoryFilter;
+        } else if (onlyLatest && metals.length === 0 && audiences.length === 0 && !activeCategoryFilter) {
           titleEl.textContent = "New & Latest Arrivals";
           crumbEl.textContent = "New & Latest";
-        } else if (metals.length === 1 && metalHeadings[metals[0]]) {
+        } else if (metals.length === 1 && metalHeadings[metals[0]] && audiences.length === 0 && !activeCategoryFilter) {
           titleEl.textContent = metalHeadings[metals[0]];
           crumbEl.textContent = metalHeadings[metals[0]];
+        } else if (occs.length === 1 && occasionHeadings[occs[0]] && metals.length === 0 && audiences.length === 0 && !onlyLatest && !activeCategoryFilter) {
+          titleEl.textContent = occasionHeadings[occs[0]];
+          crumbEl.textContent = occasionHeadings[occs[0]];
         } else {
           titleEl.textContent = "R. D. Jewellers Fine & Demi-Fine Catalogue";
           crumbEl.textContent = "Catalogue";
         }
       }
 
-      function applyFilters() {
+      function syncUrlWithFilters(onlyLatest, metals, audiences, occs) {
+        const nextParams = new URLSearchParams();
+        if (onlyLatest) nextParams.set("filter", "latest");
+        if (metals.length) nextParams.set("metal", metals.join(","));
+
+        if (audiences.length === 2) {
+          nextParams.set("group", "mens-kids");
+        } else if (audiences.length === 1) {
+          if (activeCategoryFilter) {
+            nextParams.set("group", audiences[0] === "Men's Jewellery" ? "mens" : "kids");
+          } else {
+            nextParams.set("category", audiences[0]);
+          }
+        }
+
+        if (activeCategoryFilter) nextParams.set("category", activeCategoryFilter);
+        if (occs.length) nextParams.set("occasion", occs.join(","));
+        if (activeCollection !== "all") nextParams.set("collection", activeCollection);
+
+        const qs = nextParams.toString();
+        const currentQs = new URLSearchParams(window.location.search).toString();
+        if (qs !== currentQs) {
+          const nextUrl = window.location.pathname + (qs ? "?" + qs : "") + window.location.hash;
+          try {
+            window.history.replaceState(null, "", nextUrl);
+          } catch (e) {
+            // Ignore history restriction on restricted protocols
+          }
+        }
+      }
+
+      function resolveAudienceConflicts() {
+        const audiences = Array.from(document.querySelectorAll('input[name="audience"]:checked')).map((i) => i.value);
+        if (!audiences.length) return;
+
+        if (activeCollection !== "all") {
+          const hasColMatch = allCards.some(
+            (card) => (card.dataset.collection || "") === activeCollection && audiences.some((aud) => cardMatchesAudience(card, aud))
+          );
+          if (!hasColMatch) {
+            activeCollection = "all";
+            setCollectionPillActive("all", null);
+          }
+        }
+
+        if (activeCategoryFilter) {
+          const hasCatMatch = allCards.some((card) => {
+            const cat = card.dataset.category || "";
+            const sub = card.dataset.subCategory || "";
+            const catMatch = cat === activeCategoryFilter || sub === activeCategoryFilter;
+            return catMatch && audiences.some((aud) => cardMatchesAudience(card, aud));
+          });
+          if (!hasCatMatch) {
+            activeCategoryFilter = "";
+          }
+        }
+      }
+
+      function applyFilters(options = {}) {
         const onlyLatest = Array.from(document.querySelectorAll('input[name="latest"]:checked')).length > 0;
         const metals = Array.from(document.querySelectorAll('input[name="metal"]:checked')).map((i) => i.value);
         const audiences = Array.from(document.querySelectorAll('input[name="audience"]:checked')).map((i) => i.value);
         const occs = Array.from(document.querySelectorAll('input[name="occasion"]:checked')).map((i) => i.value);
 
-        updateBannerTitle(metals, onlyLatest, audiences);
+        updateBannerTitle(metals, onlyLatest, audiences, occs);
+        if (!options.skipUrlSync) {
+          syncUrlWithFilters(onlyLatest, metals, audiences, occs);
+        }
 
         const mkBar = document.getElementById("mensKidsQuickbar");
         if (mkBar) {
@@ -4261,7 +4397,7 @@
           if (activeCollection !== "all" && col !== activeCollection) show = false;
           if (onlyLatest && !isLatest) show = false;
           if (metals.length && !metals.includes(metal)) show = false;
-          if (audiences.length && !audiences.includes(category)) show = false;
+          if (audiences.length && !audiences.some((aud) => cardMatchesAudience(card, aud))) show = false;
           if (activeCategoryFilter && category !== activeCategoryFilter && subCategory !== activeCategoryFilter) show = false;
           if (occs.length && !occs.includes(occasion)) show = false;
 
@@ -4302,9 +4438,7 @@
         activeCollection = pill.getAttribute("data-collection");
         activeCategoryFilter = "";
         setAudienceSelection([]);
-        document.querySelectorAll("#collectionFilterStrip .filter-pill").forEach((p) => p.classList.remove("active"));
-        pill.classList.add("active");
-        scrollCollectionPillIntoView(pill, false);
+        setCollectionPillActive(activeCollection, false);
         applyFilters();
       });
 
@@ -4326,6 +4460,7 @@
         } else if (mode === "clear") {
           setAudienceSelection([]);
         }
+        resolveAudienceConflicts();
         applyFilters();
       });
 
@@ -4333,18 +4468,17 @@
         document.querySelectorAll('.filter-sidebar input[type="checkbox"]').forEach((cb) => (cb.checked = false));
         activeCollection = "all";
         activeCategoryFilter = "";
-        let allPill = null;
-        document.querySelectorAll("#collectionFilterStrip .filter-pill").forEach((p) => {
-          const isAll = p.dataset.collection === "all";
-          p.classList.toggle("active", isAll);
-          if (isAll) allPill = p;
-        });
-        if (allPill) scrollCollectionPillIntoView(allPill, false);
+        setCollectionPillActive("all", false);
         applyFilters();
       }
 
       document.querySelectorAll(".filter-sidebar input").forEach((el) => {
-        el.addEventListener("change", applyFilters);
+        el.addEventListener("change", () => {
+          if (el.name === "audience" && el.checked) {
+            resolveAudienceConflicts();
+          }
+          applyFilters();
+        });
       });
       document.getElementById("resetFiltersBtn").addEventListener("click", resetAll);
       document.getElementById("emptyResetBtn").addEventListener("click", resetAll);
@@ -4384,6 +4518,12 @@
         }
       });
 
+      window.addEventListener("popstate", () => {
+        applyParamsFromUrl(window.location.search);
+        applyFilters({ skipUrlSync: true });
+      });
+
+      applyParamsFromUrl(window.location.search);
       applyFilters();
     })();
   </script>
